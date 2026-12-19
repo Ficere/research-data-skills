@@ -1,0 +1,219 @@
+{
+ "status": "PASS",
+ "errors": [],
+ "checks": [
+  {
+   "code": "E_ERRORS_LISTED",
+   "ok": true,
+   "detail": "0 error results vs 0 entries in errors[]"
+  },
+  {
+   "code": "E_REQUEST_COUNT",
+   "ok": true,
+   "detail": "n_requests=12 results=12"
+  },
+  {
+   "code": "E_OK_COUNT",
+   "ok": true,
+   "detail": "n_ok mismatch"
+  },
+  {
+   "code": "E_DETERMINISM_FLAG",
+   "ok": true,
+   "detail": "results must be flagged deterministic with no random seed"
+  },
+  {
+   "code": "E_NUMERIC_PROFILE",
+   "ok": true,
+   "detail": "R1: []"
+  },
+  {
+   "code": "E_MISSING_ZERO_GUARD",
+   "ok": true,
+   "detail": "R1: []"
+  },
+  {
+   "code": "E_GROUP_SET",
+   "ok": true,
+   "detail": "R2: groups ['setosa', 'versicolor', 'virginica'] != ['setosa', 'versicolor', 'virginica']"
+  },
+  {
+   "code": "E_GROUP_STATS",
+   "ok": true,
+   "detail": "R2: []"
+  },
+  {
+   "code": "E_GROUP_COUNTS_SUM",
+   "ok": true,
+   "detail": "R2: group counts sum mismatch"
+  },
+  {
+   "code": "E_GROUP_WEIGHTED_MEAN",
+   "ok": true,
+   "detail": "R2: weighted mean mismatch"
+  },
+  {
+   "code": "E_TEST_RECOMPUTE",
+   "ok": true,
+   "detail": "R2: anova F 3091.323880314525 vs 3091.323880314525, p 7.878213105348785e-121 vs 7.878213105348785e-121"
+  },
+  {
+   "code": "E_TEST_RANGE",
+   "ok": true,
+   "detail": "R2: p out of [0,1]"
+  },
+  {
+   "code": "E_CORRELATION_RECOMPUTE",
+   "ok": true,
+   "detail": "R3: []"
+  },
+  {
+   "code": "E_REG_N",
+   "ok": true,
+   "detail": "R4: n_used 1030 != 1030"
+  },
+  {
+   "code": "E_REG_R2",
+   "ok": true,
+   "detail": "R4: r2 0.9998041985 vs 0.9998041984825486"
+  },
+  {
+   "code": "E_REG_RMSE",
+   "ok": true,
+   "detail": "R4: rmse 4.162792071 vs 4.162792071106217"
+  },
+  {
+   "code": "E_REG_NORMAL_EQUATIONS",
+   "ok": true,
+   "detail": "R4: worst gradient 0.00430285518568585 (scale 1161362.357)"
+  },
+  {
+   "code": "E_REG_R2_RANGE",
+   "ok": true,
+   "detail": "R4: r2 out of range"
+  },
+  {
+   "code": "E_REG_N",
+   "ok": true,
+   "detail": "R5: n_used 178 != 178"
+  },
+  {
+   "code": "E_REG_R2",
+   "ok": true,
+   "detail": "R5: r2 0.7647221657 vs 0.7647221656839657"
+  },
+  {
+   "code": "E_REG_RMSE",
+   "ok": true,
+   "detail": "R5: rmse 0.4167116435 vs 0.41671164354576073"
+  },
+  {
+   "code": "E_REG_NORMAL_EQUATIONS",
+   "ok": true,
+   "detail": "R5: worst gradient 0.00034164536472935936 (scale 2403.439)"
+  },
+  {
+   "code": "E_REG_R2_RANGE",
+   "ok": true,
+   "detail": "R5: r2 out of range"
+  },
+  {
+   "code": "E_GROUP_SET",
+   "ok": true,
+   "detail": "R6: groups ['setosa', 'versicolor'] != ['setosa', 'versicolor']"
+  },
+  {
+   "code": "E_GROUP_STATS",
+   "ok": true,
+   "detail": "R6: []"
+  },
+  {
+   "code": "E_GROUP_COUNTS_SUM",
+   "ok": true,
+   "detail": "R6: group counts sum mismatch"
+  },
+  {
+   "code": "E_GROUP_WEIGHTED_MEAN",
+   "ok": true,
+   "detail": "R6: weighted mean mismatch"
+  },
+  {
+   "code": "E_TEST_RECOMPUTE",
+   "ok": true,
+   "detail": "R6: welch t -67.44891128348439 vs -67.44891128348439, p 6.8952306117266025e-84 vs 6.8952306117266025e-84"
+  },
+  {
+   "code": "E_TEST_RANGE",
+   "ok": true,
+   "detail": "R6: p out of [0,1]"
+  },
+  {
+   "code": "E_MISSING_COUNTS",
+   "ok": true,
+   "detail": "R7: []"
+  },
+  {
+   "code": "E_MISSING_TOTAL",
+   "ok": true,
+   "detail": "R7: total_missing 2 != 2"
+  },
+  {
+   "code": "E_SQL_QUERY",
+   "ok": true,
+   "detail": "R8: rows 3 vs 3"
+  },
+  {
+   "code": "E_CATEGORICAL_PROFILE",
+   "ok": true,
+   "detail": "R9: []"
+  },
+  {
+   "code": "E_OVERVIEW_ROWS",
+   "ok": true,
+   "detail": "R10: rows 178 != 178"
+  },
+  {
+   "code": "E_OVERVIEW_COLS",
+   "ok": true,
+   "detail": "R10: cols mismatch"
+  },
+  {
+   "code": "E_OVERVIEW_DUPES",
+   "ok": true,
+   "detail": "R10: duplicate_rows 0 != 0"
+  },
+  {
+   "code": "E_OVERVIEW_MISSING",
+   "ok": true,
+   "detail": "R10: []"
+  },
+  {
+   "code": "E_CORRELATION_RECOMPUTE",
+   "ok": true,
+   "detail": "R11: []"
+  },
+  {
+   "code": "E_SQL_OVERVIEW",
+   "ok": true,
+   "detail": "R12: []"
+  },
+  {
+   "code": "E_SQLITE_CSV_CROSSCHECK",
+   "ok": true,
+   "detail": "wine.sqlite::wine vs wine.csv: rows_equal=True sums_equal=True []"
+  }
+ ],
+ "n_checks": 40,
+ "failed": 0,
+ "skipped_requests": [],
+ "n_results_checked": 13,
+ "crosschecks": [
+  {
+   "database_table": "wine.sqlite::wine",
+   "csv": "wine.csv",
+   "rows_equal": true,
+   "sums_equal": true
+  }
+ ],
+ "verified_against": "raw inputs re-read from /input"
+}

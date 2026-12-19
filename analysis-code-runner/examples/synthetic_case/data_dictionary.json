@@ -1,0 +1,93 @@
+{
+ "fields": [
+  {
+   "name": "sepal_length",
+   "type": "float",
+   "unit": "cm",
+   "description": "Iris sepal length"
+  },
+  {
+   "name": "sepal_width",
+   "type": "float",
+   "unit": "cm",
+   "description": "Iris sepal width"
+  },
+  {
+   "name": "petal_length",
+   "type": "float",
+   "unit": "cm",
+   "description": "Iris petal length"
+  },
+  {
+   "name": "petal_width",
+   "type": "float",
+   "unit": "cm",
+   "description": "Iris petal width"
+  },
+  {
+   "name": "species",
+   "type": "string",
+   "description": "Iris species (bezdek source variant)",
+   "role": "target"
+  },
+  {
+   "name": "alcohol",
+   "type": "float",
+   "description": "Wine alcohol"
+  },
+  {
+   "name": "flavanoids",
+   "type": "float",
+   "description": "Wine flavanoids"
+  },
+  {
+   "name": "proline",
+   "type": "float",
+   "description": "Wine proline"
+  },
+  {
+   "name": "cultivar",
+   "type": "int",
+   "description": "Wine cultivar class",
+   "role": "target"
+  },
+  {
+   "name": "cement",
+   "type": "float",
+   "description": "Concrete cement ingredient"
+  },
+  {
+   "name": "compressive_strength",
+   "type": "float",
+   "description": "Concrete compressive strength",
+   "role": "target"
+  },
+  {
+   "name": "sample_id",
+   "type": "string",
+   "description": "Sensor sample id"
+  },
+  {
+   "name": "temperature",
+   "type": "float",
+   "unit": "C",
+   "description": "Sensor temperature",
+   "missing_codes": [
+    "",
+    "NA",
+    "?"
+   ]
+  },
+  {
+   "name": "pressure",
+   "type": "float",
+   "unit": "kPa",
+   "description": "Sensor pressure",
+   "missing_codes": [
+    "",
+    "NA",
+    "?"
+   ]
+  }
+ ]
+}

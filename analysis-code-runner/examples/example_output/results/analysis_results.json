@@ -1,0 +1,694 @@
+{
+ "case_id": "SYN-ANALYSIS-01",
+ "plan_id": "SYN-ANALYSIS-01-plan-v1",
+ "results": [
+  {
+   "id": "R1",
+   "type": "numeric_profile",
+   "request": {
+    "id": "R1",
+    "type": "numeric_profile",
+    "dataset": "iris.csv",
+    "columns": [
+     "sepal_length",
+     "sepal_width",
+     "petal_width"
+    ]
+   },
+   "dataset": "iris.csv",
+   "result": {
+    "columns": {
+     "sepal_length": {
+      "n_used": 150,
+      "mean": 5.791973333333334,
+      "median": 5.854,
+      "stdev": 0.6710610545110123,
+      "min": 4.311,
+      "max": 7.193,
+      "q1": 5.2145,
+      "q3": 6.335,
+      "sum": 868.796,
+      "column": "sepal_length",
+      "n_total": 150,
+      "n_missing": 0,
+      "n_zero": 0
+     },
+     "sepal_width": {
+      "n_used": 148,
+      "mean": 3.0770202702702703,
+      "median": 3.0175,
+      "stdev": 0.33050473603066866,
+      "min": 2.149,
+      "max": 3.913,
+      "q1": 2.8377499999999998,
+      "q3": 3.326,
+      "sum": 455.399,
+      "column": "sepal_width",
+      "n_total": 150,
+      "n_missing": 2,
+      "n_zero": 0
+     },
+     "petal_width": {
+      "n_used": 150,
+      "mean": 1.1745133333333333,
+      "median": 1.323,
+      "stdev": 0.7340702902966424,
+      "min": 0.05,
+      "max": 2.205,
+      "q1": 0.2725,
+      "q3": 1.9205,
+      "sum": 176.177,
+      "column": "petal_width",
+      "n_total": 150,
+      "n_missing": 0,
+      "n_zero": 0
+     }
+    },
+    "n_rows": 150
+   },
+   "status": "ok"
+  },
+  {
+   "id": "R2",
+   "type": "group_compare",
+   "request": {
+    "id": "R2",
+    "type": "group_compare",
+    "dataset": "iris.csv",
+    "column": "petal_length",
+    "group_by": "species",
+    "method": "anova"
+   },
+   "dataset": "iris.csv",
+   "result": {
+    "column": "petal_length",
+    "group_by": "species",
+    "groups": [
+     {
+      "n_used": 50,
+      "mean": 1.44286,
+      "median": 1.416,
+      "stdev": 0.2546133531294789,
+      "min": 1.064,
+      "max": 2.099,
+      "q1": 1.263,
+      "q3": 1.5945,
+      "sum": 72.143,
+      "group": "setosa"
+     },
+     {
+      "n_used": 50,
+      "mean": 4.20164,
+      "median": 4.182,
+      "stdev": 0.2444786840171869,
+      "min": 3.631,
+      "max": 4.729,
+      "q1": 4.03,
+      "q3": 4.3665,
+      "sum": 210.082,
+      "group": "versicolor"
+     },
+     {
+      "n_used": 50,
+      "mean": 5.52246,
+      "median": 5.471500000000001,
+      "stdev": 0.29267138429247486,
+      "min": 5.042,
+      "max": 6.219,
+      "q1": 5.2885,
+      "q3": 5.69125,
+      "sum": 276.123,
+      "group": "virginica"
+     }
+    ],
+    "test": {
+     "test": "oneway_anova",
+     "F": 3091.323880314525,
+     "df_between": 2,
+     "df_within": 147,
+     "p_value": 7.878213105348785e-121,
+     "ss_between": 433.3094786799999,
+     "ss_within": 10.302461960000002,
+     "n_groups": 3,
+     "n_total": 150,
+     "skipped": false
+    },
+    "method": "anova",
+    "n_groups": 3,
+    "n_total": 150,
+    "group_counts_sum": 150
+   },
+   "status": "ok"
+  },
+  {
+   "id": "R3",
+   "type": "correlation",
+   "request": {
+    "id": "R3",
+    "type": "correlation",
+    "dataset": "iris.csv",
+    "columns": [
+     "sepal_length",
+     "petal_width"
+    ]
+   },
+   "dataset": "iris.csv",
+   "result": {
+    "pairs": [
+     {
+      "x": "sepal_length",
+      "y": "petal_width",
+      "pearson_r": 0.8859074338,
+      "p_value": 3.114930537e-51,
+      "n": 150,
+      "spearman_rho": 0.8248817039,
+      "spearman_p": 1.722805316e-38
+     }
+    ],
+    "n_pairs_total": 1,
+    "n_rows": 150
+   },
+   "status": "ok"
+  },
+  {
+   "id": "R4",
+   "type": "regression",
+   "request": {
+    "id": "R4",
+    "type": "regression",
+    "dataset": "concrete.csv",
+    "response": "compressive_strength",
+    "predictors": [
+     "cement",
+     "slag",
+     "fly_ash",
+     "water",
+     "superplasticizer",
+     "coarse_aggregate",
+     "fine_aggregate",
+     "age"
+    ]
+   },
+   "dataset": "concrete.csv",
+   "result": {
+    "response": "compressive_strength",
+    "predictors": [
+     "cement",
+     "slag",
+     "fly_ash",
+     "water",
+     "superplasticizer",
+     "coarse_aggregate",
+     "fine_aggregate",
+     "age"
+    ],
+    "intercept": 10.26009777,
+    "coefficients": {
+     "cement": 2.2011747319349784,
+     "slag": 1.002496980907871,
+     "fly_ash": 0.8023439748573727,
+     "water": -1.4009967544611048,
+     "superplasticizer": 0.5977024874143755,
+     "coarse_aggregate": 0.2987628149099736,
+     "fine_aggregate": 0.20006295200542276,
+     "age": 0.14947165476442464
+    },
+    "r2": 0.9998041985,
+    "adj_r2": 0.9998026643,
+    "rmse": 4.162792071,
+    "n_used": 1030,
+    "n_params": 9,
+    "n_total": 1030,
+    "n_dropped_missing": 0,
+    "residual_norm": 133.599038,
+    "dataset": "concrete.csv",
+    "method": "OLS via normal equations (Gaussian elimination), complete cases only"
+   },
+   "status": "ok"
+  },
+  {
+   "id": "R5",
+   "type": "regression",
+   "request": {
+    "id": "R5",
+    "type": "regression",
+    "dataset": "wine.csv",
+    "response": "alcohol",
+    "predictors": [
+     "flavanoids",
+     "proline"
+    ]
+   },
+   "dataset": "wine.csv",
+   "result": {
+    "response": "alcohol",
+    "predictors": [
+     "flavanoids",
+     "proline"
+    ],
+    "intercept": 10.27333203,
+    "coefficients": {
+     "flavanoids": 1.19306758662122,
+     "proline": 0.0015237197935105086
+    },
+    "r2": 0.7647221657,
+    "adj_r2": 0.7620332761,
+    "rmse": 0.4167116435,
+    "n_used": 178,
+    "n_params": 3,
+    "n_total": 178,
+    "n_dropped_missing": 0,
+    "residual_norm": 5.55962676,
+    "dataset": "wine.csv",
+    "method": "OLS via normal equations (Gaussian elimination), complete cases only"
+   },
+   "status": "ok"
+  },
+  {
+   "id": "R6",
+   "type": "group_compare",
+   "request": {
+    "id": "R6",
+    "type": "group_compare",
+    "dataset": "iris.csv",
+    "column": "petal_width",
+    "group_by": "species",
+    "groups": [
+     "setosa",
+     "versicolor"
+    ],
+    "method": "welch_t"
+   },
+   "dataset": "iris.csv",
+   "result": {
+    "column": "petal_width",
+    "group_by": "species",
+    "groups": [
+     {
+      "n_used": 50,
+      "mean": 0.22382000000000002,
+      "median": 0.2165,
+      "stdev": 0.07938068700501247,
+      "min": 0.05,
+      "max": 0.391,
+      "q1": 0.17225,
+      "q3": 0.2695,
+      "sum": 11.191,
+      "group": "setosa"
+     },
+     {
+      "n_used": 50,
+      "mean": 1.31054,
+      "median": 1.323,
+      "stdev": 0.0817198324790755,
+      "min": 1.083,
+      "max": 1.514,
+      "q1": 1.26275,
+      "q3": 1.358,
+      "sum": 65.527,
+      "group": "versicolor"
+     }
+    ],
+    "test": {
+     "test": "welch_t",
+     "t": -67.44891128348439,
+     "df": 97.91746130118283,
+     "p_value": 6.8952306117266025e-84,
+     "mean_a": 0.22382000000000002,
+     "mean_b": 1.31054,
+     "var_a": 0.006301293469387756,
+     "var_b": 0.006678131020408162,
+     "n_a": 50,
+     "n_b": 50,
+     "skipped": false,
+     "groups": [
+      "setosa",
+      "versicolor"
+     ]
+    },
+    "method": "welch_t",
+    "n_groups": 2,
+    "n_total": 100,
+    "group_counts_sum": 100
+   },
+   "status": "ok"
+  },
+  {
+   "id": "R7",
+   "type": "missing_report",
+   "request": {
+    "id": "R7",
+    "type": "missing_report",
+    "dataset": "lab.db::sensors"
+   },
+   "dataset": "lab.db::sensors",
+   "result": {
+    "n_rows": 6,
+    "n_columns": 3,
+    "total_cells": 18,
+    "total_missing": 2,
+    "missing_pct": 11.1111,
+    "duplicate_rows": 1,
+    "columns": [
+     {
+      "column": "sample_id",
+      "missing": 0,
+      "missing_pct": 0.0
+     },
+     {
+      "column": "temperature",
+      "missing": 1,
+      "missing_pct": 16.6667
+     },
+     {
+      "column": "pressure",
+      "missing": 1,
+      "missing_pct": 16.6667
+     }
+    ],
+    "policy": "missing cells are excluded from statistics, never replaced by zero"
+   },
+   "status": "ok"
+  },
+  {
+   "id": "R8",
+   "type": "sql_query",
+   "request": {
+    "id": "R8",
+    "type": "sql_query",
+    "dataset": "wine.sqlite::wine",
+    "sql": "SELECT cultivar, COUNT(*) AS n FROM wine GROUP BY cultivar ORDER BY cultivar"
+   },
+   "result": {
+    "database": "wine.sqlite",
+    "sql": "SELECT cultivar, COUNT(*) AS n FROM wine GROUP BY cultivar ORDER BY cultivar",
+    "columns": [
+     "cultivar",
+     "n"
+    ],
+    "n_rows": 3,
+    "rows": [
+     {
+      "cultivar": 1.0,
+      "n": 59
+     },
+     {
+      "cultivar": 2.0,
+      "n": 71
+     },
+     {
+      "cultivar": 3.0,
+      "n": 48
+     }
+    ]
+   },
+   "status": "ok"
+  },
+  {
+   "id": "R9",
+   "type": "categorical_profile",
+   "request": {
+    "id": "R9",
+    "type": "categorical_profile",
+    "dataset": "iris.csv",
+    "column": "species"
+   },
+   "dataset": "iris.csv",
+   "result": {
+    "columns": {
+     "species": {
+      "n_unique": 3,
+      "counts": [
+       {
+        "value": "setosa",
+        "n": 50
+       },
+       {
+        "value": "versicolor",
+        "n": 50
+       },
+       {
+        "value": "virginica",
+        "n": 50
+       }
+      ],
+      "n_rows": 150
+     }
+    }
+   },
+   "status": "ok"
+  },
+  {
+   "id": "R10",
+   "type": "dataset_overview",
+   "request": {
+    "id": "R10",
+    "type": "dataset_overview",
+    "dataset": "wine.csv"
+   },
+   "dataset": "wine.csv",
+   "result": {
+    "n_rows": 178,
+    "n_columns": 14,
+    "kind": "csv",
+    "columns": [
+     {
+      "name": "alcohol",
+      "inferred_type": "number",
+      "missing": 0,
+      "n_unique": 175,
+      "mean": 13.49684831
+     },
+     {
+      "name": "malic_acid",
+      "inferred_type": "number",
+      "missing": 0,
+      "n_unique": 175,
+      "mean": 2.037550562
+     },
+     {
+      "name": "ash",
+      "inferred_type": "number",
+      "missing": 0,
+      "n_unique": 167,
+      "mean": 2.395483146
+     },
+     {
+      "name": "alcalinity_of_ash",
+      "inferred_type": "number",
+      "missing": 0,
+      "n_unique": 176,
+      "mean": 19.83660674
+     },
+     {
+      "name": "magnesium",
+      "inferred_type": "number",
+      "missing": 0,
+      "n_unique": 178,
+      "mean": 99.26385393
+     },
+     {
+      "name": "total_phenols",
+      "inferred_type": "number",
+      "missing": 0,
+      "n_unique": 165,
+      "mean": 2.313039326
+     },
+     {
+      "name": "flavanoids",
+      "inferred_type": "number",
+      "missing": 0,
+      "n_unique": 170,
+      "mean": 2.015702247
+     },
+     {
+      "name": "nonflavanoid_phenols",
+      "inferred_type": "number",
+      "missing": 0,
+      "n_unique": 131,
+      "mean": 0.3574438202
+     },
+     {
+      "name": "proanthocyanins",
+      "inferred_type": "number",
+      "missing": 0,
+      "n_unique": 163,
+      "mean": 1.646803371
+     },
+     {
+      "name": "color_intensity",
+      "inferred_type": "number",
+      "missing": 0,
+      "n_unique": 174,
+      "mean": 5.052179775
+     },
+     {
+      "name": "hue",
+      "inferred_type": "number",
+      "missing": 0,
+      "n_unique": 154,
+      "mean": 0.9863314607
+     },
+     {
+      "name": "od280_od315",
+      "inferred_type": "number",
+      "missing": 0,
+      "n_unique": 172,
+      "mean": 2.59797191
+     },
+     {
+      "name": "proline",
+      "inferred_type": "number",
+      "missing": 0,
+      "n_unique": 178,
+      "mean": 537.2689101
+     },
+     {
+      "name": "cultivar",
+      "inferred_type": "number",
+      "missing": 0,
+      "n_unique": 3,
+      "mean": 1.938202247
+     }
+    ],
+    "duplicate_rows": 0,
+    "encoding": "utf-8",
+    "delimiter": ","
+   },
+   "status": "ok"
+  },
+  {
+   "id": "R11",
+   "type": "correlation",
+   "request": {
+    "id": "R11",
+    "type": "correlation",
+    "dataset": "wine.csv",
+    "columns": [
+     "alcohol",
+     "proline",
+     "flavanoids"
+    ]
+   },
+   "dataset": "wine.csv",
+   "result": {
+    "pairs": [
+     {
+      "x": "alcohol",
+      "y": "proline",
+      "pearson_r": 0.2180957262,
+      "p_value": 0.003449560113,
+      "n": 178,
+      "spearman_rho": 0.2149144482,
+      "spearman_p": 0.003965964654
+     },
+     {
+      "x": "alcohol",
+      "y": "flavanoids",
+      "pearson_r": 0.853512304,
+      "p_value": 1.048467644e-51,
+      "n": 178,
+      "spearman_rho": 0.8402641279,
+      "spearman_p": 1.153483418e-48
+     },
+     {
+      "x": "proline",
+      "y": "flavanoids",
+      "pearson_r": 0.03260849734,
+      "p_value": 0.6656676389,
+      "n": 178,
+      "spearman_rho": 0.07050456153,
+      "spearman_p": 0.3496927329
+     }
+    ],
+    "n_pairs_total": 3,
+    "n_rows": 178
+   },
+   "status": "ok"
+  },
+  {
+   "id": "R12",
+   "type": "sql_overview",
+   "request": {
+    "id": "R12",
+    "type": "sql_overview",
+    "dataset": "wine.sqlite::wine"
+   },
+   "result": {
+    "database": "wine.sqlite",
+    "tables": [
+     {
+      "table": "wine",
+      "rows": 178,
+      "columns": [
+       {
+        "name": "alcohol",
+        "type": "REAL"
+       },
+       {
+        "name": "malic_acid",
+        "type": "REAL"
+       },
+       {
+        "name": "ash",
+        "type": "REAL"
+       },
+       {
+        "name": "alcalinity_of_ash",
+        "type": "REAL"
+       },
+       {
+        "name": "magnesium",
+        "type": "REAL"
+       },
+       {
+        "name": "total_phenols",
+        "type": "REAL"
+       },
+       {
+        "name": "flavanoids",
+        "type": "REAL"
+       },
+       {
+        "name": "nonflavanoid_phenols",
+        "type": "REAL"
+       },
+       {
+        "name": "proanthocyanins",
+        "type": "REAL"
+       },
+       {
+        "name": "color_intensity",
+        "type": "REAL"
+       },
+       {
+        "name": "hue",
+        "type": "REAL"
+       },
+       {
+        "name": "od280_od315",
+        "type": "REAL"
+       },
+       {
+        "name": "proline",
+        "type": "REAL"
+       },
+       {
+        "name": "cultivar",
+        "type": "REAL"
+       }
+      ]
+     }
+    ]
+   },
+   "status": "ok"
+  }
+ ],
+ "errors": [],
+ "n_requests": 12,
+ "n_ok": 12,
+ "n_error": 0,
+ "deterministic": true,
+ "seed": null,
+ "method": "python3 standard library; complete-case analysis; missing values are never treated as zero"
+}

@@ -1,0 +1,287 @@
+{
+ "case_id": "SYN-ANALYSIS-01",
+ "plan_id": "SYN-ANALYSIS-01-plan-v1",
+ "mode": "explicit_requests",
+ "dictionary": {
+  "fields": {
+   "sepal_length": {
+    "name": "sepal_length",
+    "type": "number",
+    "description": "Iris sepal length",
+    "unit": "cm",
+    "missing_codes": [],
+    "synonyms": [],
+    "role": ""
+   },
+   "sepal_width": {
+    "name": "sepal_width",
+    "type": "number",
+    "description": "Iris sepal width",
+    "unit": "cm",
+    "missing_codes": [],
+    "synonyms": [],
+    "role": ""
+   },
+   "petal_length": {
+    "name": "petal_length",
+    "type": "number",
+    "description": "Iris petal length",
+    "unit": "cm",
+    "missing_codes": [],
+    "synonyms": [],
+    "role": ""
+   },
+   "petal_width": {
+    "name": "petal_width",
+    "type": "number",
+    "description": "Iris petal width",
+    "unit": "cm",
+    "missing_codes": [],
+    "synonyms": [],
+    "role": ""
+   },
+   "species": {
+    "name": "species",
+    "type": "string",
+    "description": "Iris species (bezdek source variant)",
+    "unit": null,
+    "missing_codes": [],
+    "synonyms": [],
+    "role": "target"
+   },
+   "alcohol": {
+    "name": "alcohol",
+    "type": "number",
+    "description": "Wine alcohol",
+    "unit": null,
+    "missing_codes": [],
+    "synonyms": [],
+    "role": ""
+   },
+   "flavanoids": {
+    "name": "flavanoids",
+    "type": "number",
+    "description": "Wine flavanoids",
+    "unit": null,
+    "missing_codes": [],
+    "synonyms": [],
+    "role": ""
+   },
+   "proline": {
+    "name": "proline",
+    "type": "number",
+    "description": "Wine proline",
+    "unit": null,
+    "missing_codes": [],
+    "synonyms": [],
+    "role": ""
+   },
+   "cultivar": {
+    "name": "cultivar",
+    "type": "number",
+    "description": "Wine cultivar class",
+    "unit": null,
+    "missing_codes": [],
+    "synonyms": [],
+    "role": "target"
+   },
+   "cement": {
+    "name": "cement",
+    "type": "number",
+    "description": "Concrete cement ingredient",
+    "unit": null,
+    "missing_codes": [],
+    "synonyms": [],
+    "role": ""
+   },
+   "compressive_strength": {
+    "name": "compressive_strength",
+    "type": "number",
+    "description": "Concrete compressive strength",
+    "unit": null,
+    "missing_codes": [],
+    "synonyms": [],
+    "role": "target"
+   },
+   "sample_id": {
+    "name": "sample_id",
+    "type": "string",
+    "description": "Sensor sample id",
+    "unit": null,
+    "missing_codes": [],
+    "synonyms": [],
+    "role": ""
+   },
+   "temperature": {
+    "name": "temperature",
+    "type": "number",
+    "description": "Sensor temperature",
+    "unit": "C",
+    "missing_codes": [
+     "",
+     "NA",
+     "?"
+    ],
+    "synonyms": [],
+    "role": ""
+   },
+   "pressure": {
+    "name": "pressure",
+    "type": "number",
+    "description": "Sensor pressure",
+    "unit": "kPa",
+    "missing_codes": [
+     "",
+     "NA",
+     "?"
+    ],
+    "synonyms": [],
+    "role": ""
+   }
+  },
+  "missing_codes": [
+   "",
+   "?",
+   "NA"
+  ],
+  "order": [
+   "sepal_length",
+   "sepal_width",
+   "petal_length",
+   "petal_width",
+   "species",
+   "alcohol",
+   "flavanoids",
+   "proline",
+   "cultivar",
+   "cement",
+   "compressive_strength",
+   "sample_id",
+   "temperature",
+   "pressure"
+  ]
+ },
+ "requests": [
+  {
+   "id": "R1",
+   "type": "numeric_profile",
+   "dataset": "iris.csv",
+   "columns": [
+    "sepal_length",
+    "sepal_width",
+    "petal_width"
+   ]
+  },
+  {
+   "id": "R2",
+   "type": "group_compare",
+   "dataset": "iris.csv",
+   "column": "petal_length",
+   "group_by": "species",
+   "method": "anova"
+  },
+  {
+   "id": "R3",
+   "type": "correlation",
+   "dataset": "iris.csv",
+   "columns": [
+    "sepal_length",
+    "petal_width"
+   ]
+  },
+  {
+   "id": "R4",
+   "type": "regression",
+   "dataset": "concrete.csv",
+   "response": "compressive_strength",
+   "predictors": [
+    "cement",
+    "slag",
+    "fly_ash",
+    "water",
+    "superplasticizer",
+    "coarse_aggregate",
+    "fine_aggregate",
+    "age"
+   ]
+  },
+  {
+   "id": "R5",
+   "type": "regression",
+   "dataset": "wine.csv",
+   "response": "alcohol",
+   "predictors": [
+    "flavanoids",
+    "proline"
+   ]
+  },
+  {
+   "id": "R6",
+   "type": "group_compare",
+   "dataset": "iris.csv",
+   "column": "petal_width",
+   "group_by": "species",
+   "groups": [
+    "setosa",
+    "versicolor"
+   ],
+   "method": "welch_t"
+  },
+  {
+   "id": "R7",
+   "type": "missing_report",
+   "dataset": "lab.db::sensors"
+  },
+  {
+   "id": "R8",
+   "type": "sql_query",
+   "dataset": "wine.sqlite::wine",
+   "sql": "SELECT cultivar, COUNT(*) AS n FROM wine GROUP BY cultivar ORDER BY cultivar"
+  },
+  {
+   "id": "R9",
+   "type": "categorical_profile",
+   "dataset": "iris.csv",
+   "column": "species"
+  },
+  {
+   "id": "R10",
+   "type": "dataset_overview",
+   "dataset": "wine.csv"
+  },
+  {
+   "id": "R11",
+   "type": "correlation",
+   "dataset": "wine.csv",
+   "columns": [
+    "alcohol",
+    "proline",
+    "flavanoids"
+   ]
+  },
+  {
+   "id": "R12",
+   "type": "sql_overview",
+   "dataset": "wine.sqlite::wine"
+  }
+ ],
+ "datasets": [
+  "lab.db::sensors",
+  "wine.sqlite::wine",
+  "concrete.csv",
+  "iris.csv",
+  "wine.csv"
+ ],
+ "databases": [
+  "lab.db",
+  "wine.sqlite"
+ ],
+ "request_sources": [
+  "analysis_requests.json"
+ ],
+ "notes": [
+  "missing values are excluded (never treated as zero, never imputed)",
+  "regression uses complete cases across response and predictors",
+  "per-request errors are recorded in results/analysis_results.json.errors and the run continues"
+ ]
+}

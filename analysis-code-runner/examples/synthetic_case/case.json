@@ -1,0 +1,13 @@
+{
+ "case_id": "SYN-ANALYSIS-01",
+ "topic": "科研代码生成与执行（合成示例，非正式案例）",
+ "task_instruction": "Read the data dictionary and analysis requests; generate and run analysis code on the CSV snapshots and SQLite databases; verify the numbers against the raw data; leave the generated code, execution log, verification and result.json.",
+ "output_contract": {
+  "case_id": "原样保留",
+  "code": "生成的分析代码",
+  "results": "分析结果（逐请求）",
+  "verification": "独立重算验证",
+  "report": "分析报告",
+  "execution_log": "执行日志"
+ }
+}

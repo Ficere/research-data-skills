@@ -1,0 +1,346 @@
+{
+ "dictionary": {
+  "fields": {
+   "sepal_length": {
+    "name": "sepal_length",
+    "type": "number",
+    "description": "Iris sepal length",
+    "unit": "cm",
+    "missing_codes": [],
+    "synonyms": [],
+    "role": ""
+   },
+   "sepal_width": {
+    "name": "sepal_width",
+    "type": "number",
+    "description": "Iris sepal width",
+    "unit": "cm",
+    "missing_codes": [],
+    "synonyms": [],
+    "role": ""
+   },
+   "petal_length": {
+    "name": "petal_length",
+    "type": "number",
+    "description": "Iris petal length",
+    "unit": "cm",
+    "missing_codes": [],
+    "synonyms": [],
+    "role": ""
+   },
+   "petal_width": {
+    "name": "petal_width",
+    "type": "number",
+    "description": "Iris petal width",
+    "unit": "cm",
+    "missing_codes": [],
+    "synonyms": [],
+    "role": ""
+   },
+   "species": {
+    "name": "species",
+    "type": "string",
+    "description": "Iris species (bezdek source variant)",
+    "unit": null,
+    "missing_codes": [],
+    "synonyms": [],
+    "role": "target"
+   },
+   "alcohol": {
+    "name": "alcohol",
+    "type": "number",
+    "description": "Wine alcohol",
+    "unit": null,
+    "missing_codes": [],
+    "synonyms": [],
+    "role": ""
+   },
+   "flavanoids": {
+    "name": "flavanoids",
+    "type": "number",
+    "description": "Wine flavanoids",
+    "unit": null,
+    "missing_codes": [],
+    "synonyms": [],
+    "role": ""
+   },
+   "proline": {
+    "name": "proline",
+    "type": "number",
+    "description": "Wine proline",
+    "unit": null,
+    "missing_codes": [],
+    "synonyms": [],
+    "role": ""
+   },
+   "cultivar": {
+    "name": "cultivar",
+    "type": "number",
+    "description": "Wine cultivar class",
+    "unit": null,
+    "missing_codes": [],
+    "synonyms": [],
+    "role": "target"
+   },
+   "cement": {
+    "name": "cement",
+    "type": "number",
+    "description": "Concrete cement ingredient",
+    "unit": null,
+    "missing_codes": [],
+    "synonyms": [],
+    "role": ""
+   },
+   "compressive_strength": {
+    "name": "compressive_strength",
+    "type": "number",
+    "description": "Concrete compressive strength",
+    "unit": null,
+    "missing_codes": [],
+    "synonyms": [],
+    "role": "target"
+   },
+   "sample_id": {
+    "name": "sample_id",
+    "type": "string",
+    "description": "Sensor sample id",
+    "unit": null,
+    "missing_codes": [],
+    "synonyms": [],
+    "role": ""
+   },
+   "temperature": {
+    "name": "temperature",
+    "type": "number",
+    "description": "Sensor temperature",
+    "unit": "C",
+    "missing_codes": [
+     "",
+     "NA",
+     "?"
+    ],
+    "synonyms": [],
+    "role": ""
+   },
+   "pressure": {
+    "name": "pressure",
+    "type": "number",
+    "description": "Sensor pressure",
+    "unit": "kPa",
+    "missing_codes": [
+     "",
+     "NA",
+     "?"
+    ],
+    "synonyms": [],
+    "role": ""
+   }
+  },
+  "order": [
+   "sepal_length",
+   "sepal_width",
+   "petal_length",
+   "petal_width",
+   "species",
+   "alcohol",
+   "flavanoids",
+   "proline",
+   "cultivar",
+   "cement",
+   "compressive_strength",
+   "sample_id",
+   "temperature",
+   "pressure"
+  ],
+  "aliases": {
+   "sepal_length": "sepal_length",
+   "sepal_width": "sepal_width",
+   "petal_length": "petal_length",
+   "petal_width": "petal_width",
+   "species": "species",
+   "alcohol": "alcohol",
+   "flavanoids": "flavanoids",
+   "proline": "proline",
+   "cultivar": "cultivar",
+   "cement": "cement",
+   "compressive_strength": "compressive_strength",
+   "sample_id": "sample_id",
+   "temperature": "temperature",
+   "pressure": "pressure"
+  },
+  "missing_codes": [
+   "",
+   "?",
+   "NA"
+  ],
+  "sources": [
+   "data_dictionary.json"
+  ]
+ },
+ "datasets": [
+  {
+   "name": "lab.db::sensors",
+   "kind": "sqlite",
+   "n_rows": 6,
+   "columns": [
+    "sample_id",
+    "temperature",
+    "pressure"
+   ],
+   "missing_cells": 2,
+   "duplicate_rows": 1,
+   "source": "lab.db",
+   "table": "sensors"
+  },
+  {
+   "name": "wine.sqlite::wine",
+   "kind": "sqlite",
+   "n_rows": 178,
+   "columns": [
+    "alcohol",
+    "malic_acid",
+    "ash",
+    "alcalinity_of_ash",
+    "magnesium",
+    "total_phenols",
+    "flavanoids",
+    "nonflavanoid_phenols",
+    "proanthocyanins",
+    "color_intensity",
+    "hue",
+    "od280_od315",
+    "proline",
+    "cultivar"
+   ],
+   "missing_cells": 0,
+   "duplicate_rows": 0,
+   "source": "wine.sqlite",
+   "table": "wine"
+  },
+  {
+   "name": "concrete.csv",
+   "kind": "csv",
+   "n_rows": 1030,
+   "columns": [
+    "cement",
+    "slag",
+    "fly_ash",
+    "water",
+    "superplasticizer",
+    "coarse_aggregate",
+    "fine_aggregate",
+    "age",
+    "compressive_strength"
+   ],
+   "missing_cells": 0,
+   "duplicate_rows": 0,
+   "source": "concrete.csv",
+   "table": null
+  },
+  {
+   "name": "iris.csv",
+   "kind": "csv",
+   "n_rows": 150,
+   "columns": [
+    "sample_id",
+    "sepal_length",
+    "sepal_width",
+    "petal_length",
+    "petal_width",
+    "species"
+   ],
+   "missing_cells": 2,
+   "duplicate_rows": 0,
+   "source": "iris.csv",
+   "table": null
+  },
+  {
+   "name": "wine.csv",
+   "kind": "csv",
+   "n_rows": 178,
+   "columns": [
+    "alcohol",
+    "malic_acid",
+    "ash",
+    "alcalinity_of_ash",
+    "magnesium",
+    "total_phenols",
+    "flavanoids",
+    "nonflavanoid_phenols",
+    "proanthocyanins",
+    "color_intensity",
+    "hue",
+    "od280_od315",
+    "proline",
+    "cultivar"
+   ],
+   "missing_cells": 0,
+   "duplicate_rows": 0,
+   "source": "wine.csv",
+   "table": null
+  }
+ ],
+ "databases": [
+  "lab.db",
+  "wine.sqlite"
+ ],
+ "inferred_columns": {
+  "lab.db::sensors": {
+   "sample_id": "string",
+   "temperature": "number",
+   "pressure": "number"
+  },
+  "wine.sqlite::wine": {
+   "alcohol": "number",
+   "malic_acid": "number",
+   "ash": "number",
+   "alcalinity_of_ash": "number",
+   "magnesium": "number",
+   "total_phenols": "number",
+   "flavanoids": "number",
+   "nonflavanoid_phenols": "number",
+   "proanthocyanins": "number",
+   "color_intensity": "number",
+   "hue": "number",
+   "od280_od315": "number",
+   "proline": "number",
+   "cultivar": "number"
+  },
+  "concrete.csv": {
+   "cement": "number",
+   "slag": "number",
+   "fly_ash": "number",
+   "water": "number",
+   "superplasticizer": "number",
+   "coarse_aggregate": "number",
+   "fine_aggregate": "number",
+   "age": "number",
+   "compressive_strength": "number"
+  },
+  "iris.csv": {
+   "sample_id": "string",
+   "sepal_length": "number",
+   "sepal_width": "number",
+   "petal_length": "number",
+   "petal_width": "number",
+   "species": "string"
+  },
+  "wine.csv": {
+   "alcohol": "number",
+   "malic_acid": "number",
+   "ash": "number",
+   "alcalinity_of_ash": "number",
+   "magnesium": "number",
+   "total_phenols": "number",
+   "flavanoids": "number",
+   "nonflavanoid_phenols": "number",
+   "proanthocyanins": "number",
+   "color_intensity": "number",
+   "hue": "number",
+   "od280_od315": "number",
+   "proline": "number",
+   "cultivar": "number"
+  }
+ },
+ "missing_policy": "missing cells are counted and excluded; never replaced by zero"
+}

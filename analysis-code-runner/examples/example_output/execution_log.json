@@ -1,0 +1,55 @@
+{
+ "command": [
+  "python3",
+  "generated/analysis.py",
+  "--plan",
+  "analysis_plan.json",
+  "--data-dir",
+  "/input",
+  "--out",
+  "results"
+ ],
+ "command_argv_template": [
+  "<python3>",
+  "generated/analysis.py",
+  "--plan",
+  "analysis_plan.json",
+  "--data-dir",
+  "<input>",
+  "--out",
+  "results"
+ ],
+ "cwd": "/app/output",
+ "exit_code": 0,
+ "stdout": "requests=12 ok=12 errors=0",
+ "stderr": "",
+ "status": "ok",
+ "environment": {
+  "python": "3.14.6",
+  "python_implementation": "CPython",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "executable": "/Users/dp/.pixi/envs/python/bin/python3",
+  "packages": "standard library only (no third-party dependencies)",
+  "seed": null,
+  "deterministic": true,
+  "pythonhashseed": "0",
+  "subset_of_requests": 12,
+  "randomised": false
+ },
+ "code": {
+  "generated_script": "generated/analysis.py",
+  "generated_script_sha256": "044839994247be51d5e3888d60eafbb3d53be8f8b47b0ec4ef10a7012b491286",
+  "analysis_lib": "generated/lib/analysis_lib.py",
+  "analysis_lib_sha256": "19f31271ec4b677623bfaa9bf93e52faf9cf99346185a55fe209a8f8402dc6e1",
+  "common_lib": "generated/lib/common.py",
+  "common_lib_sha256": "3d2f531bea01737627ad6838aaddc0c12a8eabdeccc8e3506ddee74aee9f458f",
+  "plan_sha256": "9a911f2372d67e30a06dba864aeb2ae2d973e705a3524ba6f4ee3e2d6461bf85",
+  "requirements": "generated/requirements.txt",
+  "entrypoint": "python3 generated/analysis.py --plan analysis_plan.json --data-dir <input> --out results"
+ },
+ "plan_mode": "explicit_requests",
+ "n_requests": 12,
+ "n_ok": 12,
+ "n_error": 0
+}

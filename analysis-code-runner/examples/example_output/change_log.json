@@ -1,0 +1,45 @@
+{
+ "case_id": "SYN-ANALYSIS-01",
+ "decisions": [
+  {
+   "what": "missing values",
+   "choice": "excluded from statistics and complete-case analysis; never replaced by zero or imputed",
+   "why": "avoid silent bias; each result reports n_used and n_missing"
+  },
+  {
+   "what": "code generation",
+   "choice": "declarative analysis_plan.json -> generated/analysis.py + pinned lib copies",
+   "why": "runnable, hash-pinned, rerunnable without the skill directory"
+  },
+  {
+   "what": "execution",
+   "choice": "subprocess with captured command, exit code, stdout/stderr, environment; per-request errors isolated",
+   "why": "failures stay visible; one bad request does not discard the others"
+  },
+  {
+   "what": "verification",
+   "choice": "independent recomputation from raw inputs (means, medians, sums, group counts, t/F from summaries, correlation, regression normal equations, SQL re-run, SQLite vs CSV cross-check)",
+   "why": "catch 'ran but computed wrong' silent errors"
+  },
+  {
+   "what": "default plan",
+   "choice": "when no requests are given: overview, missing report, numeric/categorical profiles, group comparison for small categoricals, top correlations, regression of the last numeric column on the other numeric columns",
+   "why": "deterministic sensible baseline; requests from case/workorder override it"
+  },
+  {
+   "what": "randomness",
+   "choice": "none (deterministic statistics, seed=None, PYTHONHASHSEED=0)",
+   "why": "same input -> same output"
+  }
+ ],
+ "warnings": [],
+ "errors": [],
+ "skipped": [],
+ "limitations": [
+  "complete-case regression drops rows with missing response/predictors (n_dropped_missing reported)",
+  "no normality/variance-homogeneity tests before t/ANOVA; p-values are indicative",
+  "no causal claims: correlations/group differences are statistical associations only",
+  "SQLite is opened read-only and only SELECT/WITH statements are allowed"
+ ],
+ "generated_by": "run_analysis.py"
+}

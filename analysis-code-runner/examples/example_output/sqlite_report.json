@@ -1,0 +1,102 @@
+{
+ "databases": [
+  {
+   "path": "lab.db",
+   "tables": {
+    "sensors": {
+     "rows": 6,
+     "columns": [
+      {
+       "name": "sample_id",
+       "type": "TEXT"
+      },
+      {
+       "name": "temperature",
+       "type": "REAL"
+      },
+      {
+       "name": "pressure",
+       "type": "REAL"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "path": "wine.sqlite",
+   "tables": {
+    "wine": {
+     "rows": 178,
+     "columns": [
+      {
+       "name": "alcohol",
+       "type": "REAL"
+      },
+      {
+       "name": "malic_acid",
+       "type": "REAL"
+      },
+      {
+       "name": "ash",
+       "type": "REAL"
+      },
+      {
+       "name": "alcalinity_of_ash",
+       "type": "REAL"
+      },
+      {
+       "name": "magnesium",
+       "type": "REAL"
+      },
+      {
+       "name": "total_phenols",
+       "type": "REAL"
+      },
+      {
+       "name": "flavanoids",
+       "type": "REAL"
+      },
+      {
+       "name": "nonflavanoid_phenols",
+       "type": "REAL"
+      },
+      {
+       "name": "proanthocyanins",
+       "type": "REAL"
+      },
+      {
+       "name": "color_intensity",
+       "type": "REAL"
+      },
+      {
+       "name": "hue",
+       "type": "REAL"
+      },
+      {
+       "name": "od280_od315",
+       "type": "REAL"
+      },
+      {
+       "name": "proline",
+       "type": "REAL"
+      },
+      {
+       "name": "cultivar",
+       "type": "REAL"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "crosschecks": [
+  {
+   "database_table": "wine.sqlite::wine",
+   "csv": "wine.csv",
+   "rows_equal": true,
+   "sums_equal": true,
+   "mismatches": []
+  }
+ ],
+ "policy": "SQLite opened read-only; only SELECT queries are allowed; row counts and numeric sums are compared with CSV snapshots when both exist"
+}

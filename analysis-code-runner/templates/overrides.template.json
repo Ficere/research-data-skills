@@ -1,0 +1,6 @@
+{
+  "_comment": "Copy to /app/work/overrides.json to fix role detection. Keys are POSIX paths relative to /input. Allowed roles: dataset, database, dictionary, requests, workorder, binary, other.",
+  "admin/lab_spec.tsv": "dataset",
+  "admin/requests_extra.json": "requests",
+  "admin/codebook.json": "dictionary"
+}

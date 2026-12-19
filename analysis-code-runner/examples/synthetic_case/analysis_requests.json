@@ -1,0 +1,106 @@
+{
+ "requests": [
+  {
+   "id": "R1",
+   "type": "numeric_profile",
+   "dataset": "iris.csv",
+   "columns": [
+    "sepal_length",
+    "sepal_width",
+    "petal_width"
+   ]
+  },
+  {
+   "id": "R2",
+   "type": "group_compare",
+   "dataset": "iris.csv",
+   "column": "petal_length",
+   "group_by": "species",
+   "method": "anova"
+  },
+  {
+   "id": "R3",
+   "type": "correlation",
+   "dataset": "iris.csv",
+   "columns": [
+    "sepal_length",
+    "petal_width"
+   ]
+  },
+  {
+   "id": "R4",
+   "type": "regression",
+   "dataset": "concrete.csv",
+   "response": "compressive_strength",
+   "predictors": [
+    "cement",
+    "slag",
+    "fly_ash",
+    "water",
+    "superplasticizer",
+    "coarse_aggregate",
+    "fine_aggregate",
+    "age"
+   ]
+  },
+  {
+   "id": "R5",
+   "type": "regression",
+   "dataset": "wine.csv",
+   "response": "alcohol",
+   "predictors": [
+    "flavanoids",
+    "proline"
+   ]
+  },
+  {
+   "id": "R6",
+   "type": "group_compare",
+   "dataset": "iris.csv",
+   "column": "petal_width",
+   "group_by": "species",
+   "groups": [
+    "setosa",
+    "versicolor"
+   ],
+   "method": "welch_t"
+  },
+  {
+   "id": "R7",
+   "type": "missing_report",
+   "dataset": "lab.db::sensors"
+  },
+  {
+   "id": "R8",
+   "type": "sql_query",
+   "dataset": "wine.sqlite",
+   "sql": "SELECT cultivar, COUNT(*) AS n FROM wine GROUP BY cultivar ORDER BY cultivar"
+  },
+  {
+   "id": "R9",
+   "type": "categorical_profile",
+   "dataset": "iris.csv",
+   "column": "species"
+  },
+  {
+   "id": "R10",
+   "type": "dataset_overview",
+   "dataset": "wine.csv"
+  },
+  {
+   "id": "R11",
+   "type": "correlation",
+   "dataset": "wine.csv",
+   "columns": [
+    "alcohol",
+    "proline",
+    "flavanoids"
+   ]
+  },
+  {
+   "id": "R12",
+   "type": "sql_overview",
+   "dataset": "wine.sqlite"
+  }
+ ]
+}

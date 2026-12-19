@@ -1,0 +1,114 @@
+{
+ "case_id": "SYN-ANALYSIS-01",
+ "status": "ok",
+ "topic": "科研代码生成与执行：科研数据分析：给出结果，也保留计算依据",
+ "summary": {
+  "datasets": 5,
+  "databases": 2,
+  "requests": 12,
+  "ok": 12,
+  "errors": 0,
+  "verification_status": "PASS",
+  "verification_checks": 40,
+  "verification_failed": 0,
+  "exit_code": 0,
+  "plan_mode": "explicit_requests"
+ },
+ "analysis_plan": "analysis_plan.json",
+ "generated_code": "generated/analysis.py",
+ "generated_lib": "generated/lib/analysis_lib.py",
+ "results": "results/analysis_results.json",
+ "execution_log": "execution_log.json",
+ "environment": "environment.json",
+ "verification": "verification.json",
+ "schema": "schema.json",
+ "sqlite_report": "sqlite_report.json",
+ "report": "report.md",
+ "change_log": "change_log.json",
+ "validation": "validation.json",
+ "output_contract": {
+  "case_id": "原样保留",
+  "code": "生成的分析代码",
+  "results": "分析结果（逐请求）",
+  "verification": "独立重算验证",
+  "report": "分析报告",
+  "execution_log": "执行日志"
+ },
+ "contract_fields": {
+  "case_id": "SYN-ANALYSIS-01",
+  "code": "generated/analysis.py",
+  "results": "results/analysis_results.json",
+  "verification": "verification.json",
+  "report": "report.md",
+  "execution_log": "execution_log.json"
+ },
+ "deliverables": {
+  "analysis_plan.json": "分析计划：请求清单（id/type/dataset/参数）、字典与缺失码、口径说明",
+  "generated/analysis.py": "生成的分析脚本（可执行、可复跑；内嵌 plan/lib 哈希）",
+  "generated/lib/analysis_lib.py": "本次运行固定的分析核心库副本",
+  "generated/lib/common.py": "解码/解析工具库副本",
+  "generated/requirements.txt": "依赖声明（仅 Python 3 标准库）",
+  "generated/README.md": "复跑命令与产物说明",
+  "results/analysis_results.json": "逐请求结果（含 status/error），以及 errors/skipped 记录",
+  "execution_log.json": "执行日志：命令、退出码、stdout/stderr、环境、代码哈希",
+  "environment.json": "运行环境（Python 版本/平台/依赖/种子/确定性）",
+  "verification.json": "独立重算验证：逐项检查、失败/跳过项",
+  "schema.json": "数据字典解析 + 数据集/表结构、类型推断、缺失/重复统计",
+  "sqlite_report.json": "SQLite 表结构与 CSV 快照交叉核对",
+  "report.md": "分析报告（数据/结果/验证/限制 + SUMMARY_COUNTS 行）",
+  "change_log.json": "决策、告警、错误、跳过、限制",
+  "validation.json": "产物契约与一致性校验",
+  "result.json": "case_id + output_contract 每个键 + summary + 产物路径"
+ },
+ "files": [
+  "analysis_plan.json",
+  "change_log.json",
+  "environment.json",
+  "execution_log.json",
+  "generated/README.md",
+  "generated/analysis.py",
+  "generated/lib/analysis_lib.py",
+  "generated/lib/common.py",
+  "generated/requirements.txt",
+  "report.md",
+  "result.json",
+  "results/analysis_results.json",
+  "schema.json",
+  "sqlite_report.json",
+  "validation.json",
+  "verification.json"
+ ],
+ "sources": {
+  "input_root": "/input",
+  "case_json": "case.json",
+  "task_md": "task.md",
+  "datasets": [
+   "lab.db::sensors",
+   "wine.sqlite::wine",
+   "concrete.csv",
+   "iris.csv",
+   "wine.csv"
+  ],
+  "databases": [
+   "lab.db",
+   "wine.sqlite"
+  ],
+  "dictionary_files": [
+   "data_dictionary.json"
+  ],
+  "request_sources": [
+   "analysis_requests.json"
+  ]
+ },
+ "uncertainty": [],
+ "limitations": [
+  "missing values are excluded (complete-case); never treated as zero or imputed",
+  "no normality/homogeneity checks before t/ANOVA; p-values indicative only",
+  "no causal inference",
+  "SQLite read-only; only SELECT/WITH allowed; binary tables are not parsed",
+  "requests that fail are recorded in results/analysis_results.json.errors and in result.uncertainty"
+ ],
+ "skipped": [],
+ "code": "generated/analysis.py",
+ "validation_status": "PASS"
+}

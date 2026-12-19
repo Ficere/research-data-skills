@@ -1,0 +1,98 @@
+{
+ "status": "PASS",
+ "errors": [],
+ "checks": [
+  {
+   "code": "E_CASE_ID",
+   "ok": true,
+   "detail": "result.case_id='SYN-ANALYSIS-01' case='SYN-ANALYSIS-01'"
+  },
+  {
+   "code": "E_CONTRACT_MISSING",
+   "ok": true,
+   "detail": "contract keys missing: []"
+  },
+  {
+   "code": "E_RESULT_FILES",
+   "ok": true,
+   "detail": "result.files must list deliverables"
+  },
+  {
+   "code": "E_CODE_HASH",
+   "ok": true,
+   "detail": "generated code / library / plan hashes in execution_log must match the files"
+  },
+  {
+   "code": "E_EXECUTION",
+   "ok": true,
+   "detail": "exit_code=0 status=ok"
+  },
+  {
+   "code": "E_ENVIRONMENT",
+   "ok": true,
+   "detail": "environment must record python version and determinism"
+  },
+  {
+   "code": "E_PLAN_REQUESTS",
+   "ok": true,
+   "detail": "plan requests 12 vs results 12 vs n_requests 12"
+  },
+  {
+   "code": "E_REQUEST_IDS",
+   "ok": true,
+   "detail": "request ids must be present and unique"
+  },
+  {
+   "code": "E_ERRORS_LISTED",
+   "ok": true,
+   "detail": "errors[] 0 vs error results 0"
+  },
+  {
+   "code": "E_VERIFICATION_PASS",
+   "ok": true,
+   "detail": "verification status=PASS failed=0"
+  },
+  {
+   "code": "E_VERIFICATION_SHAPE",
+   "ok": true,
+   "detail": "verification checks list / n_checks mismatch"
+  },
+  {
+   "code": "E_REPRODUCIBLE",
+   "ok": true,
+   "detail": "identical"
+  },
+  {
+   "code": "E_RESULT_SUMMARY",
+   "ok": true,
+   "detail": "result.summary mismatch: {}"
+  },
+  {
+   "code": "E_RESULT_STATUS",
+   "ok": true,
+   "detail": "result.status=ok errors=0 verification=PASS"
+  },
+  {
+   "code": "E_REPORT_COUNTS",
+   "ok": true,
+   "detail": "report SUMMARY_COUNTS mismatch: {}"
+  },
+  {
+   "code": "E_REPORT_NONEMPTY",
+   "ok": true,
+   "detail": "report.md too short"
+  },
+  {
+   "code": "E_CHANGE_LOG",
+   "ok": true,
+   "detail": "change_log must record missing/execution decisions"
+  },
+  {
+   "code": "E_RESULT_PATHS",
+   "ok": true,
+   "detail": "result paths missing: []"
+  }
+ ],
+ "n_checks": 18,
+ "failed": 0
+}
