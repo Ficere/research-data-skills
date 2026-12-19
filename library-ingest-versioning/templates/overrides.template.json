@@ -1,0 +1,7 @@
+{
+  "_comment": "Copy to /app/work/overrides.json and set the role for files discover.py classified wrongly. Keys are POSIX paths relative to /input. Allowed roles: document, binary, metadata, version_note, alias, questions, workorder, recovery.",
+  "library/example_notes.md": "document",
+  "admin/version_notes.txt": "version_note",
+  "tables/file_metadata.tsv": "metadata",
+  "qa/requests.csv": "questions"
+}

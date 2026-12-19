@@ -1,0 +1,42 @@
+{
+ "alias_entries": [
+  {
+   "alias": "protocol_2022 (copy).txt",
+   "canonical": "protocol_2022.txt",
+   "basis": "alias_table",
+   "source": "alias_map.csv#row1",
+   "alias_item": "F012",
+   "canonical_item": "F013"
+  },
+  {
+   "alias": "project_notes_old.md",
+   "canonical": "project_notes_v3_final.md",
+   "basis": "alias_table",
+   "source": "alias_map.csv#row2",
+   "alias_item": null,
+   "canonical_item": "F011"
+  }
+ ],
+ "content_alias_groups": [
+  {
+   "alias_item": "F009",
+   "alias_path": "library/project_notes_v1_copy.md",
+   "canonical_item": "F008",
+   "canonical_path": "library/project_notes_v1.md",
+   "basis": "identical_content_same_family",
+   "sha256": "c4ad2ba7ec0a005d8d8726c533c545a7651fde9538b33ccdd205f2582e36ffab"
+  },
+  {
+   "alias_item": "F012",
+   "alias_path": "library/protocol_2022 (copy).txt",
+   "canonical_item": "F013",
+   "canonical_path": "library/protocol_2022.txt",
+   "basis": "identical_content_same_family",
+   "sha256": "bd01e8d2c6a96f3c490cd1a1b3464c7ee58e2515d27441b58fe5fe12ce7a780e"
+  }
+ ],
+ "exact_duplicates_within_family": [],
+ "warnings": [
+  "alias entry unresolved: alias_map.csv#row2 (project_notes_old.md -> project_notes_v3_final.md)"
+ ]
+}

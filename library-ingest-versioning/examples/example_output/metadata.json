@@ -1,0 +1,489 @@
+{
+ "records": {
+  "F007": {
+   "id": "F007",
+   "path": "library/other_lab_notes.md",
+   "sha256": "a71d6603b428f9bfbed598ad396475ecc887784653d13361d5affdaa9836b441",
+   "doc_id": "F007",
+   "fields": {
+    "title": {
+     "value": "Laboratory logistics notes",
+     "source": "library/other_lab_notes.md#L1",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "# Laboratory logistics notes"
+    }
+   },
+   "missing_fields": [
+    "authors",
+    "doc_type",
+    "doi",
+    "project",
+    "venue",
+    "year"
+   ],
+   "metadata_rows": []
+  },
+  "F008": {
+   "id": "F008",
+   "path": "library/project_notes_v1.md",
+   "sha256": "c4ad2ba7ec0a005d8d8726c533c545a7651fde9538b33ccdd205f2582e36ffab",
+   "doc_id": "F008",
+   "fields": {
+    "title": {
+     "value": "Coastal Microbiome Survey",
+     "source": "library/project_notes_v1.md#L1",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "Title: Coastal Microbiome Survey"
+    },
+    "authors": {
+     "value": "Lin Wei",
+     "source": "library/project_notes_v1.md#L2",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "Author: Lin Wei"
+    },
+    "year": {
+     "value": "2023",
+     "source": "library/project_notes_v1.md#L3",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "Year: 2023"
+    },
+    "project": {
+     "value": "PRJ-01",
+     "source": "library/project_notes_v1.md#L4",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "Project: PRJ-01"
+    }
+   },
+   "missing_fields": [
+    "doc_type",
+    "doi",
+    "venue"
+   ],
+   "metadata_rows": []
+  },
+  "F009": {
+   "id": "F009",
+   "path": "library/project_notes_v1_copy.md",
+   "sha256": "c4ad2ba7ec0a005d8d8726c533c545a7651fde9538b33ccdd205f2582e36ffab",
+   "doc_id": "F009",
+   "fields": {
+    "title": {
+     "value": "Coastal Microbiome Survey",
+     "source": "library/project_notes_v1_copy.md#L1",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "Title: Coastal Microbiome Survey"
+    },
+    "authors": {
+     "value": "Lin Wei",
+     "source": "library/project_notes_v1_copy.md#L2",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "Author: Lin Wei"
+    },
+    "year": {
+     "value": "2023",
+     "source": "library/project_notes_v1_copy.md#L3",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "Year: 2023"
+    },
+    "project": {
+     "value": "PRJ-01",
+     "source": "library/project_notes_v1_copy.md#L4",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "Project: PRJ-01"
+    }
+   },
+   "missing_fields": [
+    "doc_type",
+    "doi",
+    "venue"
+   ],
+   "metadata_rows": []
+  },
+  "F010": {
+   "id": "F010",
+   "path": "library/project_notes_v2.md",
+   "sha256": "1bb5add00eab699e3aad518f7872b6081467e9975d453ae6a8a8e2296b5f5158",
+   "doc_id": "F010",
+   "fields": {
+    "title": {
+     "value": "Coastal Microbiome Survey",
+     "source": "metadata.csv#row2",
+     "confidence": "high",
+     "kind": "metadata_table"
+    },
+    "authors": {
+     "value": "Lin Wei",
+     "source": "metadata.csv#row2",
+     "confidence": "high",
+     "kind": "metadata_table"
+    },
+    "year": {
+     "value": "2023",
+     "source": "metadata.csv#row2",
+     "confidence": "high",
+     "kind": "metadata_table"
+    },
+    "project": {
+     "value": "PRJ-01",
+     "source": "metadata.csv#row2",
+     "confidence": "high",
+     "kind": "metadata_table"
+    },
+    "doc_type": {
+     "value": "notes",
+     "source": "metadata.csv#row2",
+     "confidence": "high",
+     "kind": "metadata_table"
+    }
+   },
+   "missing_fields": [
+    "doi",
+    "venue"
+   ],
+   "metadata_rows": [
+    "metadata.csv#row2"
+   ]
+  },
+  "F011": {
+   "id": "F011",
+   "path": "library/project_notes_v3_final.md",
+   "sha256": "7e01f02e75ec3d1bb87fbdd164db6ebf9d7b90247a1fd08209d00310d275bc0a",
+   "doc_id": "F011",
+   "fields": {
+    "title": {
+     "value": "Coastal Microbiome Survey",
+     "source": "library/project_notes_v3_final.md#L1",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "Title: Coastal Microbiome Survey"
+    },
+    "authors": {
+     "value": "Lin Wei",
+     "source": "library/project_notes_v3_final.md#L2",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "Author: Lin Wei"
+    },
+    "year": {
+     "value": "2024",
+     "source": "library/project_notes_v3_final.md#L3",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "Year: 2024"
+    },
+    "project": {
+     "value": "PRJ-01",
+     "source": "library/project_notes_v3_final.md#L4",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "Project: PRJ-01"
+    }
+   },
+   "missing_fields": [
+    "doc_type",
+    "doi",
+    "venue"
+   ],
+   "metadata_rows": []
+  },
+  "F012": {
+   "id": "F012",
+   "path": "library/protocol_2022 (copy).txt",
+   "sha256": "bd01e8d2c6a96f3c490cd1a1b3464c7ee58e2515d27441b58fe5fe12ce7a780e",
+   "doc_id": "F012",
+   "fields": {
+    "title": {
+     "value": "Sampling Protocol",
+     "source": "library/protocol_2022 (copy).txt#L1",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "Title: Sampling Protocol"
+    },
+    "authors": {
+     "value": "CHEN Yu",
+     "source": "library/protocol_2022 (copy).txt#L2",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "Author: CHEN Yu"
+    },
+    "year": {
+     "value": "2022",
+     "source": "library/protocol_2022 (copy).txt#L3",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "Year: 2022"
+    },
+    "doi": {
+     "value": "10.1234/syn.2022.001",
+     "source": "library/protocol_2022 (copy).txt#L4",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "DOI: 10.1234/syn.2022.001"
+    },
+    "venue": {
+     "value": "Journal of Synthetic Tests",
+     "source": "library/protocol_2022 (copy).txt#L5",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "Journal: Journal of Synthetic Tests"
+    },
+    "project": {
+     "value": "PRJ-01",
+     "source": "library/protocol_2022 (copy).txt#L6",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "Project: PRJ-01"
+    }
+   },
+   "missing_fields": [
+    "doc_type"
+   ],
+   "metadata_rows": []
+  },
+  "F013": {
+   "id": "F013",
+   "path": "library/protocol_2022.txt",
+   "sha256": "bd01e8d2c6a96f3c490cd1a1b3464c7ee58e2515d27441b58fe5fe12ce7a780e",
+   "doc_id": "F013",
+   "fields": {
+    "title": {
+     "value": "Sampling Protocol",
+     "source": "metadata.csv#row1",
+     "confidence": "high",
+     "kind": "metadata_table"
+    },
+    "authors": {
+     "value": "CHEN Yu",
+     "source": "metadata.csv#row1",
+     "confidence": "high",
+     "kind": "metadata_table"
+    },
+    "year": {
+     "value": "2022",
+     "source": "metadata.csv#row1",
+     "confidence": "high",
+     "kind": "metadata_table"
+    },
+    "doi": {
+     "value": "10.1234/syn.2022.001",
+     "source": "metadata.csv#row1",
+     "confidence": "high",
+     "kind": "metadata_table"
+    },
+    "venue": {
+     "value": "Journal of Synthetic Tests",
+     "source": "metadata.csv#row1",
+     "confidence": "high",
+     "kind": "metadata_table"
+    },
+    "project": {
+     "value": "PRJ-01",
+     "source": "metadata.csv#row1",
+     "confidence": "high",
+     "kind": "metadata_table"
+    },
+    "doc_type": {
+     "value": "protocol",
+     "source": "metadata.csv#row1",
+     "confidence": "high",
+     "kind": "metadata_table"
+    }
+   },
+   "missing_fields": [],
+   "metadata_rows": [
+    "metadata.csv#row1"
+   ]
+  },
+  "F014": {
+   "id": "F014",
+   "path": "library/protocol_v2.txt",
+   "sha256": "56507ff2c235e974fb6cd174923c399e4dce9a9bc64e9c55107f50ade2e3558b",
+   "doc_id": "F014",
+   "fields": {
+    "title": {
+     "value": "Sampling Protocol",
+     "source": "library/protocol_v2.txt#L1",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "Title: Sampling Protocol"
+    },
+    "authors": {
+     "value": "CHEN Yu",
+     "source": "library/protocol_v2.txt#L2",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "Author: CHEN Yu"
+    },
+    "year": {
+     "value": "2023",
+     "source": "library/protocol_v2.txt#L3",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "Year: 2023"
+    },
+    "doi": {
+     "value": "10.1234/syn.2022.001",
+     "source": "library/protocol_v2.txt#L4",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "DOI: 10.1234/syn.2022.001"
+    },
+    "venue": {
+     "value": "Journal of Synthetic Tests",
+     "source": "library/protocol_v2.txt#L5",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "Journal: Journal of Synthetic Tests"
+    },
+    "project": {
+     "value": "PRJ-01",
+     "source": "library/protocol_v2.txt#L6",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "Project: PRJ-01"
+    }
+   },
+   "missing_fields": [
+    "doc_type"
+   ],
+   "metadata_rows": []
+  },
+  "F015": {
+   "id": "F015",
+   "path": "library/supplement.md",
+   "sha256": "de2cd80c77c19a9eb3f821b8c1ce2a1bb17a6a1aa0d33e42ca4c5b90a7769092",
+   "doc_id": "F015",
+   "fields": {
+    "title": {
+     "value": "Supplementary material index",
+     "source": "library/supplement.md#L1",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "# Supplementary material index"
+    }
+   },
+   "missing_fields": [
+    "authors",
+    "doc_type",
+    "doi",
+    "project",
+    "venue",
+    "year"
+   ],
+   "metadata_rows": []
+  },
+  "F016": {
+   "id": "F016",
+   "path": "library/old/grant_draft_v1.md",
+   "sha256": "ae044cf531f00b6bec96d64641f1fd29297ea1f99cc6f963ac988d4d849a8d91",
+   "doc_id": "F016",
+   "fields": {
+    "title": {
+     "value": "Seed Grant Draft v1",
+     "source": "library/old/grant_draft_v1.md#L1",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "# Seed Grant Draft v1"
+    }
+   },
+   "missing_fields": [
+    "authors",
+    "doc_type",
+    "doi",
+    "project",
+    "venue",
+    "year"
+   ],
+   "metadata_rows": []
+  },
+  "F017": {
+   "id": "F017",
+   "path": "library/old/grant_draft_v2.md",
+   "sha256": "1f83d61d396125dbb27c0ce0ed5204fd2db3ff3ac3e749246a3bbc4e3128befb",
+   "doc_id": "F017",
+   "fields": {
+    "title": {
+     "value": "Seed Grant Draft v2",
+     "source": "library/old/grant_draft_v2.md#L1",
+     "confidence": "medium",
+     "kind": "in_document_header",
+     "quote": "# Seed Grant Draft v2"
+    }
+   },
+   "missing_fields": [
+    "authors",
+    "doc_type",
+    "doi",
+    "project",
+    "venue",
+    "year"
+   ],
+   "metadata_rows": []
+  }
+ },
+ "conflicts": [
+  {
+   "item": "F010",
+   "path": "library/project_notes_v2.md",
+   "field": "year",
+   "values": [
+    {
+     "value": "2023",
+     "source": "metadata.csv#row2",
+     "confidence": "high"
+    },
+    {
+     "value": "2024",
+     "source": "library/project_notes_v2.md#L3",
+     "confidence": "medium",
+     "quote": "Year: 2024"
+    }
+   ],
+   "chosen": "2023",
+   "rule": "metadata_table_over_in_document_header"
+  }
+ ],
+ "unmatched_records": [
+  {
+   "source": "metadata.csv#row3",
+   "reason": "path not found: missing_doc_v9.md",
+   "raw": {
+    "file": "missing_doc_v9.md",
+    "title": "Missing Document",
+    "authors": "LIN Wei",
+    "year": "2021",
+    "project": "PRJ-01",
+    "doc_type": "notes"
+   }
+  }
+ ],
+ "schema_fields": [
+  "authors",
+  "doc_type",
+  "doi",
+  "project",
+  "title",
+  "venue",
+  "year"
+ ],
+ "metadata_files": [
+  "metadata.csv"
+ ],
+ "warnings": [],
+ "table_records": 3,
+ "rules": {
+  "field_value": "value + source + confidence + kind; never guessed without provenance",
+  "precedence": "metadata_table(high) > in_document_header(medium) > first_heading/filename(low)",
+  "conflict": "metadata table wins; both values kept in conflicts[] with sources",
+  "missing": "absent fields are listed in missing_fields, not invented"
+ }
+}

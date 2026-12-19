@@ -1,0 +1,50 @@
+{
+ "exact_groups": [
+  {
+   "sha256": "c4ad2ba7ec0a005d8d8726c533c545a7651fde9538b33ccdd205f2582e36ffab",
+   "size": 352,
+   "files": [
+    "F008",
+    "F009"
+   ],
+   "paths": [
+    "library/project_notes_v1.md",
+    "library/project_notes_v1_copy.md"
+   ],
+   "roles": [
+    "document",
+    "document"
+   ],
+   "canonical": "F008",
+   "canonical_path": "library/project_notes_v1.md",
+   "keep_rule": "non-copy name > referenced by metadata > shallower path > lexicographic",
+   "empty_file": false
+  },
+  {
+   "sha256": "bd01e8d2c6a96f3c490cd1a1b3464c7ee58e2515d27441b58fe5fe12ce7a780e",
+   "size": 352,
+   "files": [
+    "F012",
+    "F013"
+   ],
+   "paths": [
+    "library/protocol_2022 (copy).txt",
+    "library/protocol_2022.txt"
+   ],
+   "roles": [
+    "document",
+    "document"
+   ],
+   "canonical": "F013",
+   "canonical_path": "library/protocol_2022.txt",
+   "keep_rule": "non-copy name > referenced by metadata > shallower path > lexicographic",
+   "empty_file": false
+  }
+ ],
+ "near_groups": [],
+ "criteria": {
+  "exact": "sha256 of raw bytes; identical bytes are the same content regardless of name",
+  "near": "5-token shingle Jaccard >= 0.75 on NFKC-lowercased whitespace-collapsed text",
+  "not_by_filename": "names are never used as duplicate evidence"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "recover_requested": true,
+ "missing_references": [
+  {
+   "ref": "missing_doc_v9.md",
+   "source": "metadata.csv#row3",
+   "status": "unresolved",
+   "candidate": null,
+   "candidate_sha256": null
+  }
+ ],
+ "recovered": [],
+ "needs_review": [],
+ "zero_byte_files": [],
+ "policy": "only content-identical (sha256) or uniquely-named candidates are recovered; missing references without a candidate stay in missing_references and are never fabricated; nothing is deleted, conflicting targets are renamed, every action is logged"
+}

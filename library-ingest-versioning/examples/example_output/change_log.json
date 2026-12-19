@@ -1,0 +1,55 @@
+{
+ "case_id": "SYN-LIB-01",
+ "mode": "audit + organize copies (input tree is never modified)",
+ "decisions": [
+  {
+   "what": "duplicate criterion",
+   "choice": "sha256 for identical content; 5-token shingle Jaccard >= 0.75 for near duplicates",
+   "why": "content, not filenames, decides duplication"
+  },
+  {
+   "what": "keeper rule",
+   "choice": "non-copy name > referenced by metadata > shallower path > lexicographic",
+   "why": "deterministic and explainable"
+  },
+  {
+   "what": "version order",
+   "choice": "admin version note > version/date token > mtime > content similarity",
+   "why": "explicit administrative notes outrank heuristics"
+  },
+  {
+   "what": "metadata precedence",
+   "choice": "metadata table > in-document header > heading/filename",
+   "why": "structured source with row-level provenance is most reliable"
+  },
+  {
+   "what": "missing metadata",
+   "choice": "record null/missing_fields with status; never guess",
+   "why": "uncertainty must stay visible"
+  },
+  {
+   "what": "search answers",
+   "choice": "verbatim passage + file + line range; not found => found=false",
+   "why": "answers must be checkable against source text"
+  },
+  {
+   "what": "organize",
+   "choice": "copy canonical current/superseded/aliases/_admin into library/ with sha256 logs",
+   "why": "hand over the organized tree without mutating the originals"
+  }
+ ],
+ "skipped": [],
+ "warnings": [
+  "alias entry unresolved: alias_map.csv#row2 (project_notes_old.md -> project_notes_v3_final.md)"
+ ],
+ "unresolved": [
+  {
+   "ref": "missing_doc_v9.md",
+   "source": "metadata.csv#row3",
+   "status": "unresolved",
+   "candidate": null,
+   "candidate_sha256": null
+  }
+ ],
+ "generated_by": "library_audit.py"
+}

@@ -1,0 +1,376 @@
+{
+ "chains": [
+  {
+   "family": "fam-001",
+   "family_key": "grant_draft",
+   "item_ids": [
+    "F016",
+    "F017"
+   ],
+   "n_versions": 2,
+   "current": "F017",
+   "current_path": "library/old/grant_draft_v2.md",
+   "current_sha256": "1f83d61d396125dbb27c0ce0ed5204fd2db3ff3ac3e749246a3bbc4e3128befb",
+   "versions": [
+    {
+     "version_index": 1,
+     "path": "library/old/grant_draft_v1.md",
+     "item_id": "F016",
+     "sha256": "ae044cf531f00b6bec96d64641f1fd29297ea1f99cc6f963ac988d4d849a8d91",
+     "size": 179,
+     "mtime": "2026-12-19T00:11:21Z",
+     "aliases": [],
+     "evidence": []
+    },
+    {
+     "version_index": 2,
+     "path": "library/old/grant_draft_v2.md",
+     "item_id": "F017",
+     "sha256": "1f83d61d396125dbb27c0ce0ed5204fd2db3ff3ac3e749246a3bbc4e3128befb",
+     "size": 230,
+     "mtime": "2026-12-19T00:11:21Z",
+     "aliases": [],
+     "evidence": [],
+     "diff_from_previous": {
+      "identical_content": false,
+      "textual_diff": true,
+      "added_lines": 4,
+      "removed_lines": 4,
+      "first_change": {
+       "line": 1,
+       "change": "replace",
+       "old": "# Seed Grant Draft v1",
+       "new": "# Seed Grant Draft v2"
+      },
+      "similarity_ratio": 0.2,
+      "compared_lines": [
+       5,
+       5
+      ]
+     },
+     "basis": [
+      "version_token",
+      "content_changed"
+     ],
+     "current_marked_by": {
+      "kind": "note_line",
+      "file": "version_notes.md",
+      "line": 7,
+      "quote": "- grant_draft_v2.md is the current version of the grant draft."
+     }
+    }
+   ],
+   "basis": [
+    "version_token",
+    "content_changed"
+   ],
+   "evidence": [],
+   "supersedes_edges": []
+  },
+  {
+   "family": "fam-002",
+   "family_key": "other_lab_notes",
+   "item_ids": [
+    "F007"
+   ],
+   "n_versions": 1,
+   "current": "F007",
+   "current_path": "library/other_lab_notes.md",
+   "current_sha256": "a71d6603b428f9bfbed598ad396475ecc887784653d13361d5affdaa9836b441",
+   "versions": [
+    {
+     "version_index": 1,
+     "path": "library/other_lab_notes.md",
+     "item_id": "F007",
+     "sha256": "a71d6603b428f9bfbed598ad396475ecc887784653d13361d5affdaa9836b441",
+     "size": 237,
+     "mtime": "2026-12-19T00:11:21Z",
+     "aliases": [],
+     "evidence": []
+    }
+   ],
+   "basis": [
+    "singleton"
+   ],
+   "evidence": [],
+   "supersedes_edges": []
+  },
+  {
+   "family": "fam-003",
+   "family_key": "project_notes",
+   "item_ids": [
+    "F008",
+    "F009",
+    "F010",
+    "F011"
+   ],
+   "n_versions": 3,
+   "current": "F011",
+   "current_path": "library/project_notes_v3_final.md",
+   "current_sha256": "7e01f02e75ec3d1bb87fbdd164db6ebf9d7b90247a1fd08209d00310d275bc0a",
+   "versions": [
+    {
+     "version_index": 1,
+     "path": "library/project_notes_v1.md",
+     "item_id": "F008",
+     "sha256": "c4ad2ba7ec0a005d8d8726c533c545a7651fde9538b33ccdd205f2582e36ffab",
+     "size": 352,
+     "mtime": "2026-12-19T00:11:21Z",
+     "aliases": [
+      {
+       "item_id": "F009",
+       "path": "library/project_notes_v1_copy.md",
+       "sha256": "c4ad2ba7ec0a005d8d8726c533c545a7651fde9538b33ccdd205f2582e36ffab"
+      }
+     ],
+     "evidence": []
+    },
+    {
+     "version_index": 2,
+     "path": "library/project_notes_v2.md",
+     "item_id": "F010",
+     "sha256": "1bb5add00eab699e3aad518f7872b6081467e9975d453ae6a8a8e2296b5f5158",
+     "size": 416,
+     "mtime": "2026-12-19T00:11:21Z",
+     "aliases": [],
+     "evidence": [
+      {
+       "kind": "note_line",
+       "file": "version_notes.md",
+       "line": 4,
+       "quote": "- project_notes_v2.md replaces project_notes_v1.md."
+      }
+     ],
+     "diff_from_previous": {
+      "identical_content": false,
+      "textual_diff": true,
+      "added_lines": 4,
+      "removed_lines": 3,
+      "first_change": {
+       "line": 3,
+       "change": "replace",
+       "old": "Year: 2023",
+       "new": "Year: 2024"
+      },
+      "similarity_ratio": 0.6957,
+      "compared_lines": [
+       11,
+       12
+      ]
+     },
+     "basis": [
+      "admin_note"
+     ]
+    },
+    {
+     "version_index": 3,
+     "path": "library/project_notes_v3_final.md",
+     "item_id": "F011",
+     "sha256": "7e01f02e75ec3d1bb87fbdd164db6ebf9d7b90247a1fd08209d00310d275bc0a",
+     "size": 455,
+     "mtime": "2026-12-19T00:11:21Z",
+     "aliases": [],
+     "evidence": [
+      {
+       "kind": "note_line",
+       "file": "version_notes.md",
+       "line": 3,
+       "quote": "- project_notes_v3_final.md supersedes project_notes_v2.md (approved 2026-01-10)."
+      }
+     ],
+     "diff_from_previous": {
+      "identical_content": false,
+      "textual_diff": true,
+      "added_lines": 4,
+      "removed_lines": 4,
+      "first_change": {
+       "line": 7,
+       "change": "replace",
+       "old": "# Coastal Microbiome Survey - working notes",
+       "new": "# Coastal Microbiome Survey - final notes"
+      },
+      "similarity_ratio": 0.6667,
+      "compared_lines": [
+       12,
+       12
+      ]
+     },
+     "basis": [
+      "admin_note"
+     ]
+    }
+   ],
+   "basis": [
+    "admin_note"
+   ],
+   "evidence": [
+    {
+     "kind": "note_line",
+     "file": "version_notes.md",
+     "line": 4,
+     "quote": "- project_notes_v2.md replaces project_notes_v1.md."
+    },
+    {
+     "kind": "note_line",
+     "file": "version_notes.md",
+     "line": 3,
+     "quote": "- project_notes_v3_final.md supersedes project_notes_v2.md (approved 2026-01-10)."
+    }
+   ],
+   "supersedes_edges": [
+    {
+     "older": "F010",
+     "newer": "F011",
+     "basis": "admin_note_supersedes",
+     "evidence": {
+      "kind": "note_line",
+      "file": "version_notes.md",
+      "line": 3,
+      "quote": "- project_notes_v3_final.md supersedes project_notes_v2.md (approved 2026-01-10)."
+     }
+    },
+    {
+     "older": "F008",
+     "newer": "F010",
+     "basis": "admin_note_supersedes",
+     "evidence": {
+      "kind": "note_line",
+      "file": "version_notes.md",
+      "line": 4,
+      "quote": "- project_notes_v2.md replaces project_notes_v1.md."
+     }
+    }
+   ]
+  },
+  {
+   "family": "fam-004",
+   "family_key": "protocol",
+   "item_ids": [
+    "F013",
+    "F012",
+    "F014"
+   ],
+   "n_versions": 2,
+   "current": "F014",
+   "current_path": "library/protocol_v2.txt",
+   "current_sha256": "56507ff2c235e974fb6cd174923c399e4dce9a9bc64e9c55107f50ade2e3558b",
+   "versions": [
+    {
+     "version_index": 1,
+     "path": "library/protocol_2022.txt",
+     "item_id": "F013",
+     "sha256": "bd01e8d2c6a96f3c490cd1a1b3464c7ee58e2515d27441b58fe5fe12ce7a780e",
+     "size": 352,
+     "mtime": "2026-12-19T00:11:21Z",
+     "aliases": [
+      {
+       "item_id": "F012",
+       "path": "library/protocol_2022 (copy).txt",
+       "sha256": "bd01e8d2c6a96f3c490cd1a1b3464c7ee58e2515d27441b58fe5fe12ce7a780e"
+      }
+     ],
+     "evidence": []
+    },
+    {
+     "version_index": 2,
+     "path": "library/protocol_v2.txt",
+     "item_id": "F014",
+     "sha256": "56507ff2c235e974fb6cd174923c399e4dce9a9bc64e9c55107f50ade2e3558b",
+     "size": 392,
+     "mtime": "2026-12-19T00:11:21Z",
+     "aliases": [],
+     "evidence": [
+      {
+       "kind": "note_line",
+       "file": "version_notes.md",
+       "line": 5,
+       "quote": "- protocol_v2.txt replaces protocol_2022.txt."
+      }
+     ],
+     "diff_from_previous": {
+      "identical_content": false,
+      "textual_diff": true,
+      "added_lines": 3,
+      "removed_lines": 3,
+      "first_change": {
+       "line": 3,
+       "change": "replace",
+       "old": "Year: 2022",
+       "new": "Year: 2023"
+      },
+      "similarity_ratio": 0.75,
+      "compared_lines": [
+       12,
+       12
+      ]
+     },
+     "basis": [
+      "admin_note"
+     ]
+    }
+   ],
+   "basis": [
+    "admin_note"
+   ],
+   "evidence": [
+    {
+     "kind": "note_line",
+     "file": "version_notes.md",
+     "line": 5,
+     "quote": "- protocol_v2.txt replaces protocol_2022.txt."
+    }
+   ],
+   "supersedes_edges": [
+    {
+     "older": "F013",
+     "newer": "F014",
+     "basis": "admin_note_supersedes",
+     "evidence": {
+      "kind": "note_line",
+      "file": "version_notes.md",
+      "line": 5,
+      "quote": "- protocol_v2.txt replaces protocol_2022.txt."
+     }
+    }
+   ]
+  },
+  {
+   "family": "fam-005",
+   "family_key": "supplement",
+   "item_ids": [
+    "F015"
+   ],
+   "n_versions": 1,
+   "current": "F015",
+   "current_path": "library/supplement.md",
+   "current_sha256": "de2cd80c77c19a9eb3f821b8c1ce2a1bb17a6a1aa0d33e42ca4c5b90a7769092",
+   "versions": [
+    {
+     "version_index": 1,
+     "path": "library/supplement.md",
+     "item_id": "F015",
+     "sha256": "de2cd80c77c19a9eb3f821b8c1ce2a1bb17a6a1aa0d33e42ca4c5b90a7769092",
+     "size": 206,
+     "mtime": "2026-12-19T00:11:21Z",
+     "aliases": [],
+     "evidence": []
+    }
+   ],
+   "basis": [
+    "singleton"
+   ],
+   "evidence": [],
+   "supersedes_edges": []
+  }
+ ],
+ "order_basis_precedence": [
+  "admin_note",
+  "version_token/date_token",
+  "mtime",
+  "content_similarity"
+ ],
+ "note_files": [
+  "version_notes.md"
+ ],
+ "warnings": []
+}

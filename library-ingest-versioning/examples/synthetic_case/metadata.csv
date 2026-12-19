@@ -1,0 +1,4 @@
+file,title,authors,year,doi,journal,project,doc_type
+protocol_2022.txt,Sampling Protocol,CHEN Yu,2022,10.1234/syn.2022.001,Journal of Synthetic Tests,PRJ-01,protocol
+project_notes_v2.md,Coastal Microbiome Survey,Lin Wei,2023,,,PRJ-01,notes
+missing_doc_v9.md,Missing Document,LIN Wei,2021,,,PRJ-01,notes

@@ -1,0 +1,19 @@
+{
+ "status": "PASS",
+ "errors": [],
+ "checks": 20,
+ "failed": 0,
+ "counts": {
+  "files_total": 17,
+  "documents": 11,
+  "exact_duplicate_groups": 2,
+  "near_duplicate_groups": 0,
+  "families": 5,
+  "version_chains": 3,
+  "metadata_records": 11,
+  "questions": 6,
+  "answers_found": 5,
+  "library_files": 17,
+  "operations": 17
+ }
+}
