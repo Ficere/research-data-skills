@@ -1,0 +1,234 @@
+{
+  "case_id": "SELF-LIB-01",
+  "rule": "answers cite verbatim quotes (line locators) or sha256 equality; unanswerable -> not_found; no invention",
+  "n_questions": 5,
+  "n_answered": 5,
+  "answers": [
+    {
+      "query_id": "Q1",
+      "question": "What is the latest version of the Smith 2023 protocol?",
+      "intent": "latest_version",
+      "status": "answered",
+      "answer": "最新版是 smith2023_protocol_v2.docx（smith2023_protocol_v2.docx）→ 库内位置 library/protocols/2023_smith-j_smith-2023-dna-extraction-protocol_v2.docx；版本族 FAM04，顺序 ['F09', 'F08']。",
+      "evidence": [
+        {
+          "file_id": "F09",
+          "library_path": "library/protocols/2023_smith-j_smith-2023-dna-extraction-protocol_v2.docx",
+          "source_path": "smith2023_protocol_v2.docx",
+          "locator": "line 1",
+          "quote": "Smith 2023 DNA extraction protocol — version 2\nUse 20 mL lysis buffer and magnetic beads for DNA extraction.\nIncubate at 56 C for 45 minutes; added a wash step.",
+          "sha256": "cb25f94c6973fe23dd61063583af3c419e514b7d9cd806614fa9557f1ead6c5d"
+        },
+        {
+          "file_id": "F09",
+          "library_path": "library/protocols/2023_smith-j_smith-2023-dna-extraction-protocol_v2.docx",
+          "source_path": "smith2023_protocol_v2.docx",
+          "locator": "version_graph",
+          "role": "current",
+          "version_token": "v2",
+          "sha256": "cb25f94c6973fe23dd61063583af3c419e514b7d9cd806614fa9557f1ead6c5d",
+          "quote": "",
+          "note": "version relation evidence"
+        },
+        {
+          "file_id": "F08",
+          "library_path": "library/protocols/_versions/FAM04/2023_smith-j_smith-2023-dna-extraction-protocol_v1.docx",
+          "source_path": "smith2023_protocol_v1.docx",
+          "locator": "version_graph",
+          "role": "superseded",
+          "version_token": "v1",
+          "sha256": "0dab3dd6139549d29ffc107bb10edaba78addbd448b9667d87aac7f1257d473c",
+          "quote": "",
+          "note": "version relation evidence"
+        }
+      ],
+      "candidates": [
+        {
+          "family_id": "FAM04",
+          "score": 3,
+          "members": [
+            "smith2023_protocol_v2.docx",
+            "smith2023_protocol_v1.docx"
+          ]
+        }
+      ],
+      "confidence": "high",
+      "notes": [
+        "ordering supported by administrative note: - smith2023_protocol_v2.docx supersedes smith2023_protocol_v1.docx (updated lysis volume and incubation time)."
+      ]
+    },
+    {
+      "query_id": "Q2",
+      "question": "Are there duplicate files in the library?",
+      "intent": "duplicates",
+      "status": "answered",
+      "answer": "按 sha256 判定的重复/别名共 1 组：['pilot_data_backup.csv'] == pilot_data.csv",
+      "evidence": [
+        {
+          "file_id": "F06",
+          "library_path": "",
+          "source_path": "pilot_data_backup.csv",
+          "locator": "sha256",
+          "quote": "",
+          "sha256": "3ff21a6877ea0c1467746ca3dc702b26819c1cc78c05c2f4e974c039d97288ba",
+          "note": "identical sha256 to pilot_data.csv"
+        }
+      ],
+      "candidates": [
+        {
+          "family_id": "FAM02",
+          "canonical": {
+            "file_id": "F05",
+            "name": "pilot_data.csv",
+            "sha256": "3ff21a6877ea0c1467746ca3dc702b26819c1cc78c05c2f4e974c039d97288ba",
+            "version_role": "current",
+            "duplicate_of": null,
+            "version_token": "",
+            "library_path": "library/data/2023_smith-j_pilot-data-2023_v1.csv",
+            "source_path": "pilot_data.csv",
+            "is_current": true,
+            "order": 0
+          },
+          "duplicates": [
+            {
+              "file_id": "F06",
+              "name": "pilot_data_backup.csv",
+              "sha256": "3ff21a6877ea0c1467746ca3dc702b26819c1cc78c05c2f4e974c039d97288ba",
+              "version_role": "duplicate",
+              "duplicate_of": "F05",
+              "version_token": "",
+              "library_path": "",
+              "source_path": "pilot_data_backup.csv",
+              "is_current": false,
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "notes": []
+    },
+    {
+      "query_id": "Q3",
+      "question": "Which files are aliases or renamed copies?",
+      "intent": "alias",
+      "status": "answered",
+      "answer": "别名/改名关系：pilot_data_backup.csv → library/data/2023_smith-j_pilot-data-2023_v1.csv; pilot_data_backup.csv → pilot_data.csv",
+      "evidence": [
+        {
+          "file_id": "F06",
+          "library_path": "library/data/2023_smith-j_pilot-data-2023_v1.csv",
+          "source_path": "pilot_data_backup.csv",
+          "locator": "sha256",
+          "quote": "",
+          "sha256": "3ff21a6877ea0c1467746ca3dc702b26819c1cc78c05c2f4e974c039d97288ba",
+          "note": "alias of library/data/2023_smith-j_pilot-data-2023_v1.csv"
+        },
+        {
+          "file_id": "F06",
+          "library_path": "pilot_data.csv",
+          "source_path": "pilot_data_backup.csv",
+          "locator": "metadata",
+          "quote": "",
+          "sha256": "3ff21a6877ea0c1467746ca3dc702b26819c1cc78c05c2f4e974c039d97288ba",
+          "note": "alias of pilot_data.csv"
+        },
+        {
+          "file_id": "F06",
+          "library_path": "pilot_data.csv",
+          "source_path": "pilot_data_backup.csv",
+          "locator": "metadata",
+          "quote": "",
+          "sha256": "3ff21a6877ea0c1467746ca3dc702b26819c1cc78c05c2f4e974c039d97288ba",
+          "note": "alias of pilot_data.csv"
+        }
+      ],
+      "candidates": [],
+      "confidence": "moderate",
+      "notes": []
+    },
+    {
+      "query_id": "Q4",
+      "question": "Which protocol mentions magnetic beads for DNA extraction?",
+      "intent": "content",
+      "status": "answered",
+      "answer": "在库内 3 个文件找到与问题关键词相关的内容（按关键词命中数排序）：smith2023_protocol_v1.docx; smith2023_protocol_v2.docx; results_summary.md",
+      "evidence": [
+        {
+          "file_id": "F08",
+          "library_path": "library/protocols/_versions/FAM04/2023_smith-j_smith-2023-dna-extraction-protocol_v1.docx",
+          "source_path": "smith2023_protocol_v1.docx",
+          "locator": "line 1",
+          "quote": "Smith 2023 DNA extraction protocol — version 1\nUse 10 mL lysis buffer and magnetic beads for DNA extraction.\nIncubate at 56 C for 30 minutes.",
+          "sha256": "0dab3dd6139549d29ffc107bb10edaba78addbd448b9667d87aac7f1257d473c"
+        },
+        {
+          "file_id": "F09",
+          "library_path": "library/protocols/2023_smith-j_smith-2023-dna-extraction-protocol_v2.docx",
+          "source_path": "smith2023_protocol_v2.docx",
+          "locator": "line 1",
+          "quote": "Smith 2023 DNA extraction protocol — version 2\nUse 20 mL lysis buffer and magnetic beads for DNA extraction.\nIncubate at 56 C for 45 minutes; added a wash step.",
+          "sha256": "cb25f94c6973fe23dd61063583af3c419e514b7d9cd806614fa9557f1ead6c5d"
+        },
+        {
+          "file_id": "F07",
+          "library_path": "library/reports/2024_lee-k_results-summary-2024_v1.md",
+          "source_path": "results_summary.md",
+          "locator": "line 3",
+          "quote": "In 2024 we processed 3 pilot samples. Mean yield was 436.7 ng. All samples used the magnetic beads DNA extraction workflow.",
+          "sha256": "3f866a2d9e51c41e49cb55761aaaefa8fb05e1dff85f06cfd9d9dfba30fd235a"
+        }
+      ],
+      "candidates": [
+        {
+          "file_id": "F08",
+          "name": "smith2023_protocol_v1.docx",
+          "score": 5
+        },
+        {
+          "file_id": "F09",
+          "name": "smith2023_protocol_v2.docx",
+          "score": 5
+        },
+        {
+          "file_id": "F07",
+          "name": "results_summary.md",
+          "score": 4
+        },
+        {
+          "file_id": "F04",
+          "name": "metadata.csv",
+          "score": 3
+        },
+        {
+          "file_id": "F01",
+          "name": "admin_version_notes.md",
+          "score": 1
+        }
+      ],
+      "confidence": "moderate",
+      "notes": []
+    },
+    {
+      "query_id": "Q5",
+      "question": "Which files could not be read?",
+      "intent": "unreadable",
+      "status": "answered",
+      "answer": "有 1 个文件无法抽取文本/可能损坏：corrupt_scan.pdf (empty)。已保留原样并记录；未按其内容作答。",
+      "evidence": [
+        {
+          "file_id": "F03",
+          "library_path": "library/_unreadable/nd_corrupt_corrupt-scan_v1.pdf",
+          "source_path": "corrupt_scan.pdf",
+          "locator": "extract_status",
+          "quote": "",
+          "sha256": "efe3d6ef19b2d6f4875316bd573c14f8b2b25142e17e4182121712b6ca8817a8",
+          "note": "empty"
+        }
+      ],
+      "candidates": [],
+      "confidence": "moderate",
+      "notes": []
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "case_id": "SELF-LIB-01",
+  "rules": {
+    "categories": [
+      {
+        "name": "protocols",
+        "keywords": [
+          "protocol",
+          "sop"
+        ]
+      },
+      {
+        "name": "data",
+        "extensions": [
+          "csv"
+        ]
+      },
+      {
+        "name": "reports",
+        "keywords": [
+          "summary",
+          "report"
+        ]
+      }
+    ]
+  },
+  "policy": {
+    "duplicates": "sha256 identical -> one physical copy; others recorded as aliases/dedupe ops",
+    "version_order": "admin supersedes notes > version token (draft<revised<final<accepted<published, vN) > year/date/mtime",
+    "categories": "case organization_rules if provided, else deterministic filename/title heuristics",
+    "naming": "year_author_title_version.ext (keep_names if rules say so)"
+  },
+  "families": [
+    {
+      "family_id": "FAM01",
+      "members": [
+        {
+          "file_id": "F03",
+          "name": "corrupt_scan.pdf",
+          "sha256": "efe3d6ef19b2d6f4875316bd573c14f8b2b25142e17e4182121712b6ca8817a8",
+          "version_token": "",
+          "version_role": "current",
+          "duplicate_of": null,
+          "order": 0
+        }
+      ],
+      "order": [
+        "F03"
+      ],
+      "current": "F03",
+      "supersedes": []
+    },
+    {
+      "family_id": "FAM02",
+      "members": [
+        {
+          "file_id": "F05",
+          "name": "pilot_data.csv",
+          "sha256": "3ff21a6877ea0c1467746ca3dc702b26819c1cc78c05c2f4e974c039d97288ba",
+          "version_token": "",
+          "version_role": "current",
+          "duplicate_of": null,
+          "order": 0
+        },
+        {
+          "file_id": "F06",
+          "name": "pilot_data_backup.csv",
+          "sha256": "3ff21a6877ea0c1467746ca3dc702b26819c1cc78c05c2f4e974c039d97288ba",
+          "version_token": "",
+          "version_role": "duplicate",
+          "duplicate_of": "F05",
+          "order": 1
+        }
+      ],
+      "order": [
+        "F05",
+        "F06"
+      ],
+      "current": "F05",
+      "supersedes": []
+    },
+    {
+      "family_id": "FAM03",
+      "members": [
+        {
+          "file_id": "F07",
+          "name": "results_summary.md",
+          "sha256": "3f866a2d9e51c41e49cb55761aaaefa8fb05e1dff85f06cfd9d9dfba30fd235a",
+          "version_token": "",
+          "version_role": "current",
+          "duplicate_of": null,
+          "order": 0
+        }
+      ],
+      "order": [
+        "F07"
+      ],
+      "current": "F07",
+      "supersedes": []
+    },
+    {
+      "family_id": "FAM04",
+      "members": [
+        {
+          "file_id": "F09",
+          "name": "smith2023_protocol_v2.docx",
+          "sha256": "cb25f94c6973fe23dd61063583af3c419e514b7d9cd806614fa9557f1ead6c5d",
+          "version_token": "v2",
+          "version_role": "current",
+          "duplicate_of": null,
+          "order": 0
+        },
+        {
+          "file_id": "F08",
+          "name": "smith2023_protocol_v1.docx",
+          "sha256": "0dab3dd6139549d29ffc107bb10edaba78addbd448b9667d87aac7f1257d473c",
+          "version_token": "v1",
+          "version_role": "superseded",
+          "duplicate_of": null,
+          "order": 1
+        }
+      ],
+      "order": [
+        "F09",
+        "F08"
+      ],
+      "current": "F09",
+      "supersedes": [
+        {
+          "newer": "F08",
+          "older": "F09",
+          "evidence": "- smith2023_protocol_v2.docx supersedes smith2023_protocol_v1.docx (updated lysis volume and incubation time).",
+          "source": "F01"
+        },
+        {
+          "newer": "F08",
+          "older": "F09",
+          "evidence": "\"smith2023_protocol_v2.docx supersedes smith2023_protocol_v1.docx\"",
+          "source": "F02"
+        },
+        {
+          "newer": "F09",
+          "older": "F08",
+          "evidence": "smith2023_protocol_v2.docx supersedes smith2023_protocol_v1.docx",
+          "source": "case"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "op_id": "OP001",
+      "action": "copy",
+      "file_id": "F01",
+      "source": "admin_version_notes.md",
+      "target": "library/_admin/admin_version_notes.md",
+      "sha256": "7950647623da8374e6a50769d11b6aab2952c3495317676508d3f9a91527c571",
+      "family_id": "",
+      "version_role": "admin",
+      "reason": "administrative/metadata file",
+      "category": "_admin",
+      "canonical_name": "admin_version_notes.md",
+      "original": {
+        "path": "admin_version_notes.md",
+        "name": "admin_version_notes.md"
+      }
+    },
+    {
+      "op_id": "OP002",
+      "action": "skip",
+      "file_id": "F02",
+      "source": "case.json",
+      "target": "",
+      "sha256": "61754a29faed7079d6afd2b84cb646ec99dd2922eb6e4919c07beae858ce6cc1",
+      "family_id": "",
+      "version_role": "input-meta",
+      "reason": "role=case_meta: input metadata, not copied into the library",
+      "original": {
+        "path": "case.json",
+        "name": "case.json"
+      }
+    },
+    {
+      "op_id": "OP003",
+      "action": "copy",
+      "file_id": "F03",
+      "source": "corrupt_scan.pdf",
+      "target": "library/_unreadable/nd_corrupt_corrupt-scan_v1.pdf",
+      "sha256": "efe3d6ef19b2d6f4875316bd573c14f8b2b25142e17e4182121712b6ca8817a8",
+      "family_id": "FAM01",
+      "version_role": "current",
+      "reason": "current version",
+      "category": "_unreadable",
+      "canonical_name": "nd_corrupt_corrupt-scan_v1.pdf",
+      "original": {
+        "path": "corrupt_scan.pdf",
+        "name": "corrupt_scan.pdf"
+      }
+    },
+    {
+      "op_id": "OP004",
+      "action": "copy",
+      "file_id": "F04",
+      "source": "metadata.csv",
+      "target": "library/_admin/metadata.csv",
+      "sha256": "5be4d3275c148c31aa73b23bf3ac76a3f017c1fb6fbf414f51c3a888ac24d902",
+      "family_id": "",
+      "version_role": "admin",
+      "reason": "administrative/metadata file",
+      "category": "data",
+      "canonical_name": "metadata.csv",
+      "original": {
+        "path": "metadata.csv",
+        "name": "metadata.csv"
+      }
+    },
+    {
+      "op_id": "OP005",
+      "action": "copy",
+      "file_id": "F05",
+      "source": "pilot_data.csv",
+      "target": "library/data/2023_smith-j_pilot-data-2023_v1.csv",
+      "sha256": "3ff21a6877ea0c1467746ca3dc702b26819c1cc78c05c2f4e974c039d97288ba",
+      "family_id": "FAM02",
+      "version_role": "current",
+      "reason": "current version",
+      "category": "data",
+      "canonical_name": "2023_smith-j_pilot-data-2023_v1.csv",
+      "original": {
+        "path": "pilot_data.csv",
+        "name": "pilot_data.csv"
+      }
+    },
+    {
+      "op_id": "OP006",
+      "action": "dedupe",
+      "file_id": "F06",
+      "source": "pilot_data_backup.csv",
+      "target": "library/data/2023_smith-j_pilot-data-2023_v1.csv",
+      "sha256": "3ff21a6877ea0c1467746ca3dc702b26819c1cc78c05c2f4e974c039d97288ba",
+      "family_id": "FAM02",
+      "version_role": "duplicate",
+      "reason": "identical sha256 to F05 (pilot_data.csv); recorded as alias, no second copy",
+      "original": {
+        "path": "pilot_data_backup.csv",
+        "name": "pilot_data_backup.csv"
+      }
+    },
+    {
+      "op_id": "OP007",
+      "action": "copy",
+      "file_id": "F07",
+      "source": "results_summary.md",
+      "target": "library/reports/2024_lee-k_results-summary-2024_v1.md",
+      "sha256": "3f866a2d9e51c41e49cb55761aaaefa8fb05e1dff85f06cfd9d9dfba30fd235a",
+      "family_id": "FAM03",
+      "version_role": "current",
+      "reason": "current version",
+      "category": "reports",
+      "canonical_name": "2024_lee-k_results-summary-2024_v1.md",
+      "original": {
+        "path": "results_summary.md",
+        "name": "results_summary.md"
+      }
+    },
+    {
+      "op_id": "OP008",
+      "action": "copy",
+      "file_id": "F08",
+      "source": "smith2023_protocol_v1.docx",
+      "target": "library/protocols/_versions/FAM04/2023_smith-j_smith-2023-dna-extraction-protocol_v1.docx",
+      "sha256": "0dab3dd6139549d29ffc107bb10edaba78addbd448b9667d87aac7f1257d473c",
+      "family_id": "FAM04",
+      "version_role": "superseded",
+      "reason": "superseded version kept for provenance",
+      "category": "protocols",
+      "canonical_name": "2023_smith-j_smith-2023-dna-extraction-protocol_v1.docx",
+      "original": {
+        "path": "smith2023_protocol_v1.docx",
+        "name": "smith2023_protocol_v1.docx"
+      }
+    },
+    {
+      "op_id": "OP009",
+      "action": "copy",
+      "file_id": "F09",
+      "source": "smith2023_protocol_v2.docx",
+      "target": "library/protocols/2023_smith-j_smith-2023-dna-extraction-protocol_v2.docx",
+      "sha256": "cb25f94c6973fe23dd61063583af3c419e514b7d9cd806614fa9557f1ead6c5d",
+      "family_id": "FAM04",
+      "version_role": "current",
+      "reason": "current version",
+      "category": "protocols",
+      "canonical_name": "2023_smith-j_smith-2023-dna-extraction-protocol_v2.docx",
+      "original": {
+        "path": "smith2023_protocol_v2.docx",
+        "name": "smith2023_protocol_v2.docx"
+      }
+    },
+    {
+      "op_id": "OP010",
+      "action": "skip",
+      "file_id": "F10",
+      "source": "task.md",
+      "target": "",
+      "sha256": "e530820db7c182dea5d8747011aa7b44eb8497f0247cfe09be592cbe8d129879",
+      "family_id": "",
+      "version_role": "input-meta",
+      "reason": "role=task: input metadata, not copied into the library",
+      "original": {
+        "path": "task.md",
+        "name": "task.md"
+      }
+    },
+    {
+      "op_id": "OP011",
+      "action": "copy",
+      "file_id": "F11",
+      "source": "workorder.md",
+      "target": "library/_admin/workorder.md",
+      "sha256": "09349c4a0e37c060524f7f91757354be57c6721f114b4df47078d6ab7a31b790",
+      "family_id": "",
+      "version_role": "admin",
+      "reason": "administrative/metadata file",
+      "category": "_admin",
+      "canonical_name": "workorder.md",
+      "original": {
+        "path": "workorder.md",
+        "name": "workorder.md"
+      }
+    }
+  ],
+  "conflicts": [],
+  "near_duplicates": [],
+  "duplicate_groups": [
+    {
+      "sha256": "3ff21a6877ea0c1467746ca3dc702b26819c1cc78c05c2f4e974c039d97288ba",
+      "file_ids": [
+        "F05",
+        "F06"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "kind": "cycle",
+      "message": "version ordering has a cycle in FAM04; resolved deterministically",
+      "family_id": "FAM04"
+    }
+  ],
+  "counts": {
+    "input_files": 11,
+    "copy": 8,
+    "dedupe": 1,
+    "skip": 2,
+    "families": 4,
+    "multi_version_families": 2,
+    "conflicts": 0
+  }
+}

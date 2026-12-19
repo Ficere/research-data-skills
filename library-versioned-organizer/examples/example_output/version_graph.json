@@ -1,0 +1,154 @@
+{
+  "case_id": "SELF-LIB-01",
+  "generated_at": "2026-12-19T01:16:07Z",
+  "rule": "administrative supersedes notes > version token > year/date/mtime; duplicates by sha256; aliases recorded, not duplicated",
+  "families": [
+    {
+      "family_id": "FAM01",
+      "current": "F03",
+      "current_library_path": "library/_unreadable/nd_corrupt_corrupt-scan_v1.pdf",
+      "members": [
+        {
+          "file_id": "F03",
+          "name": "corrupt_scan.pdf",
+          "sha256": "efe3d6ef19b2d6f4875316bd573c14f8b2b25142e17e4182121712b6ca8817a8",
+          "version_role": "current",
+          "duplicate_of": null,
+          "version_token": "",
+          "library_path": "library/_unreadable/nd_corrupt_corrupt-scan_v1.pdf",
+          "source_path": "corrupt_scan.pdf",
+          "is_current": true,
+          "order": 0
+        }
+      ],
+      "order_newest_to_oldest": [
+        "F03"
+      ],
+      "supersedes_evidence": []
+    },
+    {
+      "family_id": "FAM02",
+      "current": "F05",
+      "current_library_path": "library/data/2023_smith-j_pilot-data-2023_v1.csv",
+      "members": [
+        {
+          "file_id": "F05",
+          "name": "pilot_data.csv",
+          "sha256": "3ff21a6877ea0c1467746ca3dc702b26819c1cc78c05c2f4e974c039d97288ba",
+          "version_role": "current",
+          "duplicate_of": null,
+          "version_token": "",
+          "library_path": "library/data/2023_smith-j_pilot-data-2023_v1.csv",
+          "source_path": "pilot_data.csv",
+          "is_current": true,
+          "order": 0
+        },
+        {
+          "file_id": "F06",
+          "name": "pilot_data_backup.csv",
+          "sha256": "3ff21a6877ea0c1467746ca3dc702b26819c1cc78c05c2f4e974c039d97288ba",
+          "version_role": "duplicate",
+          "duplicate_of": "F05",
+          "version_token": "",
+          "library_path": "",
+          "source_path": "pilot_data_backup.csv",
+          "is_current": false,
+          "order": 1
+        }
+      ],
+      "order_newest_to_oldest": [
+        "F05",
+        "F06"
+      ],
+      "supersedes_evidence": []
+    },
+    {
+      "family_id": "FAM03",
+      "current": "F07",
+      "current_library_path": "library/reports/2024_lee-k_results-summary-2024_v1.md",
+      "members": [
+        {
+          "file_id": "F07",
+          "name": "results_summary.md",
+          "sha256": "3f866a2d9e51c41e49cb55761aaaefa8fb05e1dff85f06cfd9d9dfba30fd235a",
+          "version_role": "current",
+          "duplicate_of": null,
+          "version_token": "",
+          "library_path": "library/reports/2024_lee-k_results-summary-2024_v1.md",
+          "source_path": "results_summary.md",
+          "is_current": true,
+          "order": 0
+        }
+      ],
+      "order_newest_to_oldest": [
+        "F07"
+      ],
+      "supersedes_evidence": []
+    },
+    {
+      "family_id": "FAM04",
+      "current": "F09",
+      "current_library_path": "library/protocols/2023_smith-j_smith-2023-dna-extraction-protocol_v2.docx",
+      "members": [
+        {
+          "file_id": "F09",
+          "name": "smith2023_protocol_v2.docx",
+          "sha256": "cb25f94c6973fe23dd61063583af3c419e514b7d9cd806614fa9557f1ead6c5d",
+          "version_role": "current",
+          "duplicate_of": null,
+          "version_token": "v2",
+          "library_path": "library/protocols/2023_smith-j_smith-2023-dna-extraction-protocol_v2.docx",
+          "source_path": "smith2023_protocol_v2.docx",
+          "is_current": true,
+          "order": 0
+        },
+        {
+          "file_id": "F08",
+          "name": "smith2023_protocol_v1.docx",
+          "sha256": "0dab3dd6139549d29ffc107bb10edaba78addbd448b9667d87aac7f1257d473c",
+          "version_role": "superseded",
+          "duplicate_of": null,
+          "version_token": "v1",
+          "library_path": "library/protocols/_versions/FAM04/2023_smith-j_smith-2023-dna-extraction-protocol_v1.docx",
+          "source_path": "smith2023_protocol_v1.docx",
+          "is_current": false,
+          "order": 1
+        }
+      ],
+      "order_newest_to_oldest": [
+        "F09",
+        "F08"
+      ],
+      "supersedes_evidence": [
+        {
+          "newer": "F08",
+          "older": "F09",
+          "evidence": "- smith2023_protocol_v2.docx supersedes smith2023_protocol_v1.docx (updated lysis volume and incubation time).",
+          "source": "F01"
+        },
+        {
+          "newer": "F08",
+          "older": "F09",
+          "evidence": "\"smith2023_protocol_v2.docx supersedes smith2023_protocol_v1.docx\"",
+          "source": "F02"
+        },
+        {
+          "newer": "F09",
+          "older": "F08",
+          "evidence": "smith2023_protocol_v2.docx supersedes smith2023_protocol_v1.docx",
+          "source": "case"
+        }
+      ]
+    }
+  ],
+  "near_duplicates": [],
+  "duplicate_groups": [
+    {
+      "sha256": "3ff21a6877ea0c1467746ca3dc702b26819c1cc78c05c2f4e974c039d97288ba",
+      "file_ids": [
+        "F05",
+        "F06"
+      ]
+    }
+  ]
+}

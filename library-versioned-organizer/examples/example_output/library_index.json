@@ -1,0 +1,241 @@
+{
+  "case_id": "SELF-LIB-01",
+  "generated_at": "2026-12-19T01:16:07Z",
+  "n_files": 8,
+  "n_unique_sha": 8,
+  "by_category": {
+    "_admin": 2,
+    "_unreadable": 1,
+    "data": 2,
+    "protocols": 2,
+    "reports": 1
+  },
+  "entries": [
+    {
+      "file_id": "F01",
+      "library_path": "library/_admin/admin_version_notes.md",
+      "source_path": "admin_version_notes.md",
+      "sha256": "7950647623da8374e6a50769d11b6aab2952c3495317676508d3f9a91527c571",
+      "actual_sha256": "7950647623da8374e6a50769d11b6aab2952c3495317676508d3f9a91527c571",
+      "bytes": 198,
+      "exists": true,
+      "category": "_admin",
+      "family_id": "",
+      "version_role": "admin",
+      "canonical_name": "admin_version_notes.md",
+      "title": "Administrative version notes",
+      "year": null,
+      "authors": "",
+      "identifiers": {},
+      "readable": true,
+      "extract_status": "ok",
+      "aliases": [],
+      "original_name": "admin_version_notes.md",
+      "notes": []
+    },
+    {
+      "file_id": "F11",
+      "library_path": "library/_admin/workorder.md",
+      "source_path": "workorder.md",
+      "sha256": "09349c4a0e37c060524f7f91757354be57c6721f114b4df47078d6ab7a31b790",
+      "actual_sha256": "09349c4a0e37c060524f7f91757354be57c6721f114b4df47078d6ab7a31b790",
+      "bytes": 88,
+      "exists": true,
+      "category": "_admin",
+      "family_id": "",
+      "version_role": "admin",
+      "canonical_name": "workorder.md",
+      "title": "Workorder",
+      "year": null,
+      "authors": "",
+      "identifiers": {},
+      "readable": true,
+      "extract_status": "ok",
+      "aliases": [],
+      "original_name": "workorder.md",
+      "notes": []
+    },
+    {
+      "file_id": "F03",
+      "library_path": "library/_unreadable/nd_corrupt_corrupt-scan_v1.pdf",
+      "source_path": "corrupt_scan.pdf",
+      "sha256": "efe3d6ef19b2d6f4875316bd573c14f8b2b25142e17e4182121712b6ca8817a8",
+      "actual_sha256": "efe3d6ef19b2d6f4875316bd573c14f8b2b25142e17e4182121712b6ca8817a8",
+      "bytes": 34,
+      "exists": true,
+      "category": "_unreadable",
+      "family_id": "FAM01",
+      "version_role": "current",
+      "canonical_name": "nd_corrupt_corrupt-scan_v1.pdf",
+      "title": "corrupt scan",
+      "year": null,
+      "authors": "",
+      "identifiers": {},
+      "readable": false,
+      "extract_status": "empty",
+      "aliases": [],
+      "original_name": "corrupt_scan.pdf",
+      "notes": []
+    },
+    {
+      "file_id": "F04",
+      "library_path": "library/_admin/metadata.csv",
+      "source_path": "metadata.csv",
+      "sha256": "5be4d3275c148c31aa73b23bf3ac76a3f017c1fb6fbf414f51c3a888ac24d902",
+      "actual_sha256": "5be4d3275c148c31aa73b23bf3ac76a3f017c1fb6fbf414f51c3a888ac24d902",
+      "bytes": 291,
+      "exists": true,
+      "category": "data",
+      "family_id": "",
+      "version_role": "admin",
+      "canonical_name": "metadata.csv",
+      "title": "file,title,authors,year,doi",
+      "year": 2023,
+      "authors": "",
+      "identifiers": {
+        "doi": "10.1000/synthetic.protocol"
+      },
+      "readable": true,
+      "extract_status": "ok",
+      "aliases": [],
+      "original_name": "metadata.csv",
+      "notes": []
+    },
+    {
+      "file_id": "F05",
+      "library_path": "library/data/2023_smith-j_pilot-data-2023_v1.csv",
+      "source_path": "pilot_data.csv",
+      "sha256": "3ff21a6877ea0c1467746ca3dc702b26819c1cc78c05c2f4e974c039d97288ba",
+      "actual_sha256": "3ff21a6877ea0c1467746ca3dc702b26819c1cc78c05c2f4e974c039d97288ba",
+      "bytes": 69,
+      "exists": true,
+      "category": "data",
+      "family_id": "FAM02",
+      "version_role": "current",
+      "canonical_name": "2023_smith-j_pilot-data-2023_v1.csv",
+      "title": "Pilot data 2023",
+      "year": 2023,
+      "authors": "Smith J",
+      "identifiers": {},
+      "readable": true,
+      "extract_status": "ok",
+      "aliases": [
+        {
+          "input_path": "pilot_data_backup.csv",
+          "file_id": "F06",
+          "name": "pilot_data_backup.csv"
+        }
+      ],
+      "original_name": "pilot_data.csv",
+      "notes": [
+        {
+          "type": "note",
+          "text": "- pilot_data_backup.csv is an alias of pilot_data.csv.",
+          "source": "F01"
+        }
+      ]
+    },
+    {
+      "file_id": "F09",
+      "library_path": "library/protocols/2023_smith-j_smith-2023-dna-extraction-protocol_v2.docx",
+      "source_path": "smith2023_protocol_v2.docx",
+      "sha256": "cb25f94c6973fe23dd61063583af3c419e514b7d9cd806614fa9557f1ead6c5d",
+      "actual_sha256": "cb25f94c6973fe23dd61063583af3c419e514b7d9cd806614fa9557f1ead6c5d",
+      "bytes": 1038,
+      "exists": true,
+      "category": "protocols",
+      "family_id": "FAM04",
+      "version_role": "current",
+      "canonical_name": "2023_smith-j_smith-2023-dna-extraction-protocol_v2.docx",
+      "title": "Smith 2023 DNA extraction protocol",
+      "year": 2023,
+      "authors": "Smith J; Lee K",
+      "identifiers": {
+        "doi": "10.1000/synthetic.protocol"
+      },
+      "readable": true,
+      "extract_status": "ok",
+      "aliases": [],
+      "original_name": "smith2023_protocol_v2.docx",
+      "notes": [
+        {
+          "type": "note",
+          "text": "- smith2023_protocol_v2.docx supersedes smith2023_protocol_v1.docx (updated lysis volume and incubation time).",
+          "source": "F01"
+        },
+        {
+          "type": "note",
+          "text": "\"smith2023_protocol_v2.docx supersedes smith2023_protocol_v1.docx\"",
+          "source": "F02"
+        },
+        {
+          "type": "admin_note",
+          "text": "smith2023_protocol_v2.docx supersedes smith2023_protocol_v1.docx",
+          "source": "case"
+        }
+      ]
+    },
+    {
+      "file_id": "F08",
+      "library_path": "library/protocols/_versions/FAM04/2023_smith-j_smith-2023-dna-extraction-protocol_v1.docx",
+      "source_path": "smith2023_protocol_v1.docx",
+      "sha256": "0dab3dd6139549d29ffc107bb10edaba78addbd448b9667d87aac7f1257d473c",
+      "actual_sha256": "0dab3dd6139549d29ffc107bb10edaba78addbd448b9667d87aac7f1257d473c",
+      "bytes": 1019,
+      "exists": true,
+      "category": "protocols",
+      "family_id": "FAM04",
+      "version_role": "superseded",
+      "canonical_name": "2023_smith-j_smith-2023-dna-extraction-protocol_v1.docx",
+      "title": "Smith 2023 DNA extraction protocol",
+      "year": 2023,
+      "authors": "Smith J; Lee K",
+      "identifiers": {
+        "doi": "10.1000/synthetic.protocol"
+      },
+      "readable": true,
+      "extract_status": "ok",
+      "aliases": [],
+      "original_name": "smith2023_protocol_v1.docx",
+      "notes": [
+        {
+          "type": "note",
+          "text": "- smith2023_protocol_v2.docx supersedes smith2023_protocol_v1.docx (updated lysis volume and incubation time).",
+          "source": "F01"
+        },
+        {
+          "type": "note",
+          "text": "\"smith2023_protocol_v2.docx supersedes smith2023_protocol_v1.docx\"",
+          "source": "F02"
+        },
+        {
+          "type": "admin_note",
+          "text": "smith2023_protocol_v2.docx supersedes smith2023_protocol_v1.docx",
+          "source": "case"
+        }
+      ]
+    },
+    {
+      "file_id": "F07",
+      "library_path": "library/reports/2024_lee-k_results-summary-2024_v1.md",
+      "source_path": "results_summary.md",
+      "sha256": "3f866a2d9e51c41e49cb55761aaaefa8fb05e1dff85f06cfd9d9dfba30fd235a",
+      "actual_sha256": "3f866a2d9e51c41e49cb55761aaaefa8fb05e1dff85f06cfd9d9dfba30fd235a",
+      "bytes": 143,
+      "exists": true,
+      "category": "reports",
+      "family_id": "FAM03",
+      "version_role": "current",
+      "canonical_name": "2024_lee-k_results-summary-2024_v1.md",
+      "title": "Results summary 2024",
+      "year": 2024,
+      "authors": "Lee K",
+      "identifiers": {},
+      "readable": true,
+      "extract_status": "ok",
+      "aliases": [],
+      "original_name": "results_summary.md",
+      "notes": []
+    }
+  ]
+}

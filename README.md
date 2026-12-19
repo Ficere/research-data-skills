@@ -11,3 +11,4 @@ Reusable Agent Skills for research data operations. Each directory is a self-con
 
 All scripts use the Python standard library only. Examples are synthetic and self-authored;
 they are not official cases or answers.
+| `library-versioned-organizer` | research-materials-versioned-library | Organise a research file library as copies: hash-first dedupe, version chains from administrative notes, metadata with provenance, classification/naming, operation log, evidence-grounded search answers, hash-verified recovery/index rebuild, read-only gate (skill variant with copy-tree library, per-file index, recovery) |

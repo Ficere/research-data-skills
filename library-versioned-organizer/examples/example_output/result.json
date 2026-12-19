@@ -1,0 +1,558 @@
+{
+  "case_id": "SELF-LIB-01",
+  "status": "ok",
+  "skill": "research-materials-versioned-library",
+  "generated_at": "2026-12-19T01:16:07Z",
+  "summary": {
+    "input_files": 11,
+    "unique_input_sha": 10,
+    "library_files": 8,
+    "families": 4,
+    "multi_version_families": 2,
+    "duplicates": 1,
+    "operations": {
+      "operations": 11,
+      "by_status": {
+        "done": 8,
+        "skipped": 3
+      }
+    },
+    "recovery": {
+      "mode": "baseline",
+      "status": "not_run",
+      "restored": 0,
+      "unrecoverable": 0
+    },
+    "questions": 5,
+    "answered": 5,
+    "verification": {
+      "ok": true,
+      "errors": 0,
+      "warnings": 1
+    }
+  },
+  "outputs": {
+    "library_index": "library_index.json",
+    "manifest": "manifest.csv",
+    "operations_log": "operations_log.json",
+    "version_graph": "version_graph.json",
+    "search_answers": "search_answers.json",
+    "handover": "handover.md"
+  },
+  "files": [
+    "handover.md",
+    "index.json",
+    "library_index.json",
+    "manifest.csv",
+    "operations_log.json",
+    "plan.json",
+    "recovery_report.json",
+    "result.json",
+    "search_answers.json",
+    "search_answers.md",
+    "verification.json",
+    "version_graph.json"
+  ],
+  "library_root": "library/",
+  "index_file": "index.json",
+  "manifest_file": "manifest.csv",
+  "operations_log": "operations_log.json",
+  "version_graph": "version_graph.json",
+  "search_answers": "search_answers.json",
+  "recovery_report": "recovery_report.json",
+  "verification_file": "verification.json",
+  "families": [
+    {
+      "family_id": "FAM01",
+      "current": "F03",
+      "current_library_path": "library/_unreadable/nd_corrupt_corrupt-scan_v1.pdf",
+      "members": [
+        {
+          "file_id": "F03",
+          "name": "corrupt_scan.pdf",
+          "version_role": "current",
+          "sha256": "efe3d6ef19b2d6f4875316bd573c14f8b2b25142e17e4182121712b6ca8817a8",
+          "library_path": "library/_unreadable/nd_corrupt_corrupt-scan_v1.pdf"
+        }
+      ]
+    },
+    {
+      "family_id": "FAM02",
+      "current": "F05",
+      "current_library_path": "library/data/2023_smith-j_pilot-data-2023_v1.csv",
+      "members": [
+        {
+          "file_id": "F05",
+          "name": "pilot_data.csv",
+          "version_role": "current",
+          "sha256": "3ff21a6877ea0c1467746ca3dc702b26819c1cc78c05c2f4e974c039d97288ba",
+          "library_path": "library/data/2023_smith-j_pilot-data-2023_v1.csv"
+        },
+        {
+          "file_id": "F06",
+          "name": "pilot_data_backup.csv",
+          "version_role": "duplicate",
+          "sha256": "3ff21a6877ea0c1467746ca3dc702b26819c1cc78c05c2f4e974c039d97288ba",
+          "library_path": ""
+        }
+      ]
+    },
+    {
+      "family_id": "FAM03",
+      "current": "F07",
+      "current_library_path": "library/reports/2024_lee-k_results-summary-2024_v1.md",
+      "members": [
+        {
+          "file_id": "F07",
+          "name": "results_summary.md",
+          "version_role": "current",
+          "sha256": "3f866a2d9e51c41e49cb55761aaaefa8fb05e1dff85f06cfd9d9dfba30fd235a",
+          "library_path": "library/reports/2024_lee-k_results-summary-2024_v1.md"
+        }
+      ]
+    },
+    {
+      "family_id": "FAM04",
+      "current": "F09",
+      "current_library_path": "library/protocols/2023_smith-j_smith-2023-dna-extraction-protocol_v2.docx",
+      "members": [
+        {
+          "file_id": "F09",
+          "name": "smith2023_protocol_v2.docx",
+          "version_role": "current",
+          "sha256": "cb25f94c6973fe23dd61063583af3c419e514b7d9cd806614fa9557f1ead6c5d",
+          "library_path": "library/protocols/2023_smith-j_smith-2023-dna-extraction-protocol_v2.docx"
+        },
+        {
+          "file_id": "F08",
+          "name": "smith2023_protocol_v1.docx",
+          "version_role": "superseded",
+          "sha256": "0dab3dd6139549d29ffc107bb10edaba78addbd448b9667d87aac7f1257d473c",
+          "library_path": "library/protocols/_versions/FAM04/2023_smith-j_smith-2023-dna-extraction-protocol_v1.docx"
+        }
+      ]
+    }
+  ],
+  "answers": [
+    {
+      "query_id": "Q1",
+      "question": "What is the latest version of the Smith 2023 protocol?",
+      "intent": "latest_version",
+      "status": "answered",
+      "answer": "最新版是 smith2023_protocol_v2.docx（smith2023_protocol_v2.docx）→ 库内位置 library/protocols/2023_smith-j_smith-2023-dna-extraction-protocol_v2.docx；版本族 FAM04，顺序 ['F09', 'F08']。",
+      "evidence_count": 3
+    },
+    {
+      "query_id": "Q2",
+      "question": "Are there duplicate files in the library?",
+      "intent": "duplicates",
+      "status": "answered",
+      "answer": "按 sha256 判定的重复/别名共 1 组：['pilot_data_backup.csv'] == pilot_data.csv",
+      "evidence_count": 1
+    },
+    {
+      "query_id": "Q3",
+      "question": "Which files are aliases or renamed copies?",
+      "intent": "alias",
+      "status": "answered",
+      "answer": "别名/改名关系：pilot_data_backup.csv → library/data/2023_smith-j_pilot-data-2023_v1.csv; pilot_data_backup.csv → pilot_data.csv",
+      "evidence_count": 3
+    },
+    {
+      "query_id": "Q4",
+      "question": "Which protocol mentions magnetic beads for DNA extraction?",
+      "intent": "content",
+      "status": "answered",
+      "answer": "在库内 3 个文件找到与问题关键词相关的内容（按关键词命中数排序）：smith2023_protocol_v1.docx; smith2023_protocol_v2.docx; results_summary.md",
+      "evidence_count": 3
+    },
+    {
+      "query_id": "Q5",
+      "question": "Which files could not be read?",
+      "intent": "unreadable",
+      "status": "answered",
+      "answer": "有 1 个文件无法抽取文本/可能损坏：corrupt_scan.pdf (empty)。已保留原样并记录；未按其内容作答。",
+      "evidence_count": 1
+    }
+  ],
+  "recovery": {
+    "case_id": "SELF-LIB-01",
+    "generated_at": "2026-12-19T01:16:07Z",
+    "mode": "baseline",
+    "checked": 0,
+    "intact": 0,
+    "restored": 0,
+    "unrecoverable": 0,
+    "orphans": [],
+    "actions": [],
+    "status": "not_run",
+    "note": "run apply_plan.py --recover to verify/restore targets against the logged sha256"
+  },
+  "verification": {
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      {
+        "code": "RESULT_NOT_YET",
+        "message": "result.json not present (assemble_outputs.py has not run yet)"
+      }
+    ],
+    "checks": [
+      {
+        "code": "PLAN_ACCOUNTING",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "PLAN_SINGLE_OP",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "ALL_INPUTS_INDEXED",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "COPY_TARGET_OP001",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "COPY_TARGET_OP003",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "COPY_TARGET_OP004",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "COPY_TARGET_OP005",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "COPY_TARGET_OP007",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "COPY_TARGET_OP008",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "COPY_TARGET_OP009",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "COPY_TARGET_OP011",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "NO_MISSING_FILES",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "NO_ORPHAN_FILES",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "INDEX_PRESENT",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "INDEX_HASH_F01",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "INDEX_HASH_F11",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "INDEX_HASH_F03",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "INDEX_HASH_F04",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "INDEX_HASH_F05",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "INDEX_HASH_F09",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "INDEX_HASH_F08",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "INDEX_HASH_F07",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "MANIFEST_PRESENT",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "GRAPH_PRESENT",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "FAMILY_CURRENT_FAM01",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "FAMILY_MEMBER_FAM01_F03",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "FAMILY_CURRENT_FAM02",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "FAMILY_MEMBER_FAM02_F05",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "FAMILY_MEMBER_FAM02_F06",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "FAMILY_CURRENT_FAM03",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "FAMILY_MEMBER_FAM03_F07",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "FAMILY_CURRENT_FAM04",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "FAMILY_MEMBER_FAM04_F09",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "FAMILY_MEMBER_FAM04_F08",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "ANSWER_Q1",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "ANSWER_Q2",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "ANSWER_Q3",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "ANSWER_Q4",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "ANSWER_Q5",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "ANSWER_STATUS_Q1",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "EVIDENCE_QUOTE_Q1[0]",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "EVIDENCE_SHA_Q1[1]",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "EVIDENCE_SHA_Q1[2]",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "ANSWER_STATUS_Q2",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "EVIDENCE_SHA_Q2[0]",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "ANSWER_STATUS_Q3",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "EVIDENCE_SHA_Q3[0]",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "EVIDENCE_SHA_Q3[1]",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "EVIDENCE_SHA_Q3[2]",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "ANSWER_STATUS_Q4",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "EVIDENCE_QUOTE_Q4[0]",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "EVIDENCE_QUOTE_Q4[1]",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "EVIDENCE_QUOTE_Q4[2]",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "ANSWER_STATUS_Q5",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "EVIDENCE_SHA_Q5[0]",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "OUTPUT_index_json",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "OUTPUT_manifest_csv",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "OUTPUT_operations_log_json",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "OUTPUT_version_graph_json",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "OUTPUT_search_answers_json",
+        "ok": true,
+        "message": ""
+      },
+      {
+        "code": "OUTPUT_recovery_report_json",
+        "ok": true,
+        "message": ""
+      }
+    ],
+    "stats": {
+      "input_files": 11,
+      "copy_ops": 8,
+      "dedupe_ops": 1,
+      "skip_ops": 2,
+      "library_files": 8,
+      "families": 4,
+      "questions": 5,
+      "answered": 5
+    }
+  },
+  "limitations": [
+    "只读 /input 的副本整理；未修改原文件",
+    "元数据含启发式抽取（标题/年份），无元数据表时可能不准，可在 index.json 回溯来源",
+    "文本抽取失败的文件保留在 _unreadable/ 并标注，不参与内容型回答",
+    "版本顺序在无管理说明时退化为版本标记/日期/mtime，循环/冲突已记录",
+    "不联网；只回答库内可定位的问题"
+  ],
+  "changes": [
+    {
+      "step": "discover",
+      "what": "盘点输入+解析 case.json/workorder/契约"
+    },
+    {
+      "step": "index",
+      "what": "哈希/抽取/元数据/别名/版本说明"
+    },
+    {
+      "step": "plan",
+      "what": "重复/版本族/命名/目标路径计划"
+    },
+    {
+      "step": "apply",
+      "what": "副本落盘+前后哈希日志+索引/版本图"
+    },
+    {
+      "step": "answer",
+      "what": "按问题检索并逐字/哈希给证据"
+    },
+    {
+      "step": "verify+assemble",
+      "what": "只读门禁与 result.json/交接说明"
+    }
+  ],
+  "run": {
+    "work_dir": "work/work",
+    "input": "work/input"
+  },
+  "library_index": "library_index.json",
+  "manifest": "manifest.csv",
+  "handover": "handover.md"
+}

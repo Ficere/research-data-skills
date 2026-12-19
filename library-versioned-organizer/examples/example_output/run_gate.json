@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "errors": [],
+  "status_notes": [],
+  "outputs": {
+    "library_index": "library_index.json",
+    "manifest": "manifest.csv",
+    "operations_log": "operations_log.json",
+    "version_graph": "version_graph.json",
+    "search_answers": "search_answers.json",
+    "handover": "handover.md"
+  },
+  "files": [
+    "handover.md",
+    "index.json",
+    "library_index.json",
+    "manifest.csv",
+    "operations_log.json",
+    "plan.json",
+    "recovery_report.json",
+    "result.json",
+    "search_answers.json",
+    "search_answers.md",
+    "verification.json",
+    "version_graph.json"
+  ]
+}

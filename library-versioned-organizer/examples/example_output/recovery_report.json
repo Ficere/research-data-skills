@@ -1,0 +1,13 @@
+{
+  "case_id": "SELF-LIB-01",
+  "generated_at": "2026-12-19T01:16:07Z",
+  "mode": "baseline",
+  "checked": 0,
+  "intact": 0,
+  "restored": 0,
+  "unrecoverable": 0,
+  "orphans": [],
+  "actions": [],
+  "status": "not_run",
+  "note": "run apply_plan.py --recover to verify/restore targets against the logged sha256"
+}

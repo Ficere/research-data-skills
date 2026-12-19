@@ -1,0 +1,10 @@
+{
+  "case_id": "",
+  "output_contract": {"library_index": "library_index.json", "manifest": "manifest.csv", "operations_log": "operations_log.json", "version_graph": "version_graph.json", "search_answers": "search_answers.json", "handover": "handover.md"},
+  "workorder": "",
+  "organization_rules": {"categories": [{"name": "protocols", "keywords": ["protocol", "sop"]}, {"name": "data", "extensions": ["csv", "tsv"]}], "naming_template": "{year}_{author}_{title}_{version}.{ext}", "keep_names": false},
+  "version_notes": [],
+  "aliases": {},
+  "metadata": [],
+  "questions": []
+}

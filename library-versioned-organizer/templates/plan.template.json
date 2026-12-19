@@ -1,0 +1,12 @@
+{
+  "case_id": "",
+  "rules": {},
+  "policy": {"duplicates": "", "version_order": "", "categories": "", "naming": ""},
+  "families": [{"family_id": "FAM01", "members": [], "order": [], "current": "", "supersedes": []}],
+  "operations": [{"op_id": "OP001", "action": "copy", "file_id": "F01", "source": "", "target": "", "sha256": "", "reason": ""}],
+  "conflicts": [],
+  "near_duplicates": [],
+  "duplicate_groups": [],
+  "notes": [],
+  "counts": {}
+}

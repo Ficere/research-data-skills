@@ -1,0 +1,357 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "checks": [
+    {
+      "code": "PLAN_ACCOUNTING",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "PLAN_SINGLE_OP",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "ALL_INPUTS_INDEXED",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "COPY_TARGET_OP001",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "COPY_TARGET_OP003",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "COPY_TARGET_OP004",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "COPY_TARGET_OP005",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "COPY_TARGET_OP007",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "COPY_TARGET_OP008",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "COPY_TARGET_OP009",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "COPY_TARGET_OP011",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "NO_MISSING_FILES",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "NO_ORPHAN_FILES",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "INDEX_PRESENT",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "INDEX_HASH_F01",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "INDEX_HASH_F11",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "INDEX_HASH_F03",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "INDEX_HASH_F04",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "INDEX_HASH_F05",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "INDEX_HASH_F09",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "INDEX_HASH_F08",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "INDEX_HASH_F07",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "MANIFEST_PRESENT",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "GRAPH_PRESENT",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "FAMILY_CURRENT_FAM01",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "FAMILY_MEMBER_FAM01_F03",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "FAMILY_CURRENT_FAM02",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "FAMILY_MEMBER_FAM02_F05",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "FAMILY_MEMBER_FAM02_F06",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "FAMILY_CURRENT_FAM03",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "FAMILY_MEMBER_FAM03_F07",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "FAMILY_CURRENT_FAM04",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "FAMILY_MEMBER_FAM04_F09",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "FAMILY_MEMBER_FAM04_F08",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "ANSWER_Q1",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "ANSWER_Q2",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "ANSWER_Q3",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "ANSWER_Q4",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "ANSWER_Q5",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "ANSWER_STATUS_Q1",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "EVIDENCE_QUOTE_Q1[0]",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "EVIDENCE_SHA_Q1[1]",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "EVIDENCE_SHA_Q1[2]",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "ANSWER_STATUS_Q2",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "EVIDENCE_SHA_Q2[0]",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "ANSWER_STATUS_Q3",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "EVIDENCE_SHA_Q3[0]",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "EVIDENCE_SHA_Q3[1]",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "EVIDENCE_SHA_Q3[2]",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "ANSWER_STATUS_Q4",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "EVIDENCE_QUOTE_Q4[0]",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "EVIDENCE_QUOTE_Q4[1]",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "EVIDENCE_QUOTE_Q4[2]",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "ANSWER_STATUS_Q5",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "EVIDENCE_SHA_Q5[0]",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "OUTPUT_index_json",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "OUTPUT_manifest_csv",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "OUTPUT_operations_log_json",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "OUTPUT_version_graph_json",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "OUTPUT_search_answers_json",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "OUTPUT_recovery_report_json",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "RESULT_CASE_ID",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "RESULT_FIELD_library_index",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "RESULT_FIELD_manifest",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "RESULT_FIELD_operations_log",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "RESULT_FIELD_version_graph",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "RESULT_FIELD_search_answers",
+      "ok": true,
+      "message": ""
+    },
+    {
+      "code": "RESULT_FIELD_handover",
+      "ok": true,
+      "message": ""
+    }
+  ],
+  "stats": {
+    "input_files": 11,
+    "copy_ops": 8,
+    "dedupe_ops": 1,
+    "skip_ops": 2,
+    "library_files": 8,
+    "families": 4,
+    "questions": 5,
+    "answered": 5
+  }
+}

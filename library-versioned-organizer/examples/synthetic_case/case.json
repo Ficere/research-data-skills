@@ -1,0 +1,94 @@
+{
+  "case_id": "SELF-LIB-01",
+  "output_contract": {
+    "library_index": "library_index.json",
+    "manifest": "manifest.csv",
+    "operations_log": "operations_log.json",
+    "version_graph": "version_graph.json",
+    "search_answers": "search_answers.json",
+    "handover": "handover.md"
+  },
+  "workorder": "Deduplicate, rebuild version chains from admin notes, answer questions.",
+  "organization_rules": {
+    "categories": [
+      {
+        "name": "protocols",
+        "keywords": [
+          "protocol",
+          "sop"
+        ]
+      },
+      {
+        "name": "data",
+        "extensions": [
+          "csv"
+        ]
+      },
+      {
+        "name": "reports",
+        "keywords": [
+          "summary",
+          "report"
+        ]
+      }
+    ]
+  },
+  "version_notes": [
+    "smith2023_protocol_v2.docx supersedes smith2023_protocol_v1.docx"
+  ],
+  "aliases": {
+    "pilot_data.csv": [
+      "pilot_data_backup.csv"
+    ]
+  },
+  "questions": [
+    {
+      "query_id": "Q1",
+      "question": "What is the latest version of the Smith 2023 protocol?"
+    },
+    {
+      "query_id": "Q2",
+      "question": "Are there duplicate files in the library?"
+    },
+    {
+      "query_id": "Q3",
+      "question": "Which files are aliases or renamed copies?"
+    },
+    {
+      "query_id": "Q4",
+      "question": "Which protocol mentions magnetic beads for DNA extraction?"
+    },
+    {
+      "query_id": "Q5",
+      "question": "Which files could not be read?"
+    }
+  ],
+  "metadata": [
+    {
+      "file": "smith2023_protocol_v1.docx",
+      "title": "Smith 2023 DNA extraction protocol",
+      "authors": "Smith J; Lee K",
+      "year": 2023,
+      "doi": "10.1000/synthetic.protocol"
+    },
+    {
+      "file": "smith2023_protocol_v2.docx",
+      "title": "Smith 2023 DNA extraction protocol",
+      "authors": "Smith J; Lee K",
+      "year": 2023,
+      "doi": "10.1000/synthetic.protocol"
+    },
+    {
+      "file": "pilot_data.csv",
+      "title": "Pilot data 2023",
+      "authors": "Smith J",
+      "year": 2023
+    },
+    {
+      "file": "results_summary.md",
+      "title": "Results summary 2024",
+      "authors": "Lee K",
+      "year": 2024
+    }
+  ]
+}
