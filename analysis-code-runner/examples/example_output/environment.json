@@ -3,7 +3,7 @@
  "python_implementation": "CPython",
  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
  "machine": "arm64",
- "executable": "/Users/dp/.pixi/envs/python/bin/python3",
+ "executable": "/usr/bin/python3",
  "packages": "standard library only (no third-party dependencies)",
  "seed": null,
  "deterministic": true,

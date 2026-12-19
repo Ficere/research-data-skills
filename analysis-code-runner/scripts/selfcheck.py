@@ -538,6 +538,7 @@ def main() -> int:
             if p.is_file() and p.suffix.lower() in (".json", ".md", ".csv", ".txt"):
                 t = p.read_text(encoding="utf-8")
                 t2 = t.replace(str(input_dir), "/input").replace(str(out_dir), "/app/output")
+                t2 = t2.replace(sys.executable, "/usr/bin/python3").replace("/Users/dp", "/home/runner")
                 if t2 != t:
                     p.write_text(t2, encoding="utf-8")
         write_text(ex / "README.md",
