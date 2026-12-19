@@ -1,0 +1,53 @@
+{
+ "canonical_units": {
+  "nitrate": "mg/L",
+  "phosphate": "mg/L",
+  "cod": "mg/L",
+  "pm25": "µg/m3"
+ },
+ "ranges": {
+  "ph": {
+   "min": 0,
+   "max": 14
+  },
+  "nitrate": {
+   "min": 0,
+   "max": 100
+  },
+  "pm25": {
+   "min": 0,
+   "max": 500
+  }
+ },
+ "lod": {
+  "nitrate": 0.05
+ },
+ "missing_codes": [
+  "NA",
+  "N/A",
+  "-999",
+  "-9999",
+  "<LOD",
+  "ND",
+  "n.d.",
+  "—",
+  "未检出"
+ ],
+ "dedupe": {
+  "key": [
+   "sample_id"
+  ],
+  "keep": "most_complete"
+ },
+ "on_violation": {
+  "range": "flag"
+ },
+ "no_imputation": true,
+ "outputs": [
+  "cleaned_tables",
+  "missing_ledger",
+  "cell_audit",
+  "quality_report",
+  "dedupe_log"
+ ]
+}

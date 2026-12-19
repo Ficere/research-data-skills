@@ -1,0 +1,10 @@
+table,row_id,field,raw,status,note,row_kept
+air_quality_2023.csv,air_quality_2023:r2,pm25,<LOD,below_lod,below detection '<LOD',true
+soil_leachate_2024.csv,soil_leachate_2024:r2,nitrate,-9999,missing_sentinel,numeric sentinel '-9999',true
+water_quality_2023.csv,water_quality_2023:r2,nitrate,-999,missing_sentinel,numeric sentinel '-999',true
+water_quality_2023.csv,water_quality_2023:r2,phosphate,NA,missing_declared,missing code 'NA',true
+water_quality_2023.csv,water_quality_2023:r2,turbidity,<LOD,below_lod,below detection '<LOD',true
+water_quality_2023.csv,water_quality_2023:r3,phosphate,ND,missing_not_detected,not detected 'ND',true
+water_quality_2023.csv,water_quality_2023:r4,turbidity,,missing_blank,,false
+water_quality_2023.csv,water_quality_2023:r5,phosphate,<LOD,below_lod,below detection '<LOD',true
+water_quality_2023.csv,water_quality_2023:r6,collection_date,2023/13/40,missing_unparseable,date format not recognised,true

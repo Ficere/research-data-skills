@@ -1,0 +1,4 @@
+row_id,sample_id,station,collection_date,pm25,qc_flags,source_row
+air_quality_2023:r1,A-001,A,2023-06-01,12.5,,1
+air_quality_2023:r2,A-002,B,2023-06-02,,,2
+air_quality_2023:r3,A-003,A,2023-06-03,15,number_normalized;text_normalized,3

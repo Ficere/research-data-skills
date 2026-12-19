@@ -1,0 +1,7 @@
+{
+  "_comment": "Copy to /app/work/overrides.json to fix role detection. Keys are POSIX paths relative to /input. Allowed roles: table, dictionary, rules, workorder, binary, other.",
+  "tables/lab_export.tsv": "table",
+  "admin/field_dictionary.csv": "dictionary",
+  "admin/unit_and_qc_limits.yaml": "rules",
+  "admin/README.md": "workorder"
+}

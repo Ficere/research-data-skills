@@ -1,0 +1,150 @@
+{
+ "status": "PASS",
+ "errors": [],
+ "checks": [
+  {
+   "code": "E_CASE_ID",
+   "ok": true,
+   "detail": "result.case_id='SYN-CLEAN-01' case='SYN-CLEAN-01'"
+  },
+  {
+   "code": "E_CONTRACT_MISSING",
+   "ok": true,
+   "detail": "contract keys missing: []"
+  },
+  {
+   "code": "E_RESULT_STATUS",
+   "ok": true,
+   "detail": "status='ok'"
+  },
+  {
+   "code": "E_RESULT_FILES",
+   "ok": true,
+   "detail": "result.files must list deliverables"
+  },
+  {
+   "code": "E_INVENTORY_COVERAGE",
+   "ok": true,
+   "detail": "input files missing from inventory.json: []"
+  },
+  {
+   "code": "E_INVENTORY_HASH",
+   "ok": true,
+   "detail": "inventory sha256 mismatch: []"
+  },
+  {
+   "code": "E_TABLE_COVERAGE",
+   "ok": true,
+   "detail": "manifest tables=['air_quality_2023.csv', 'soil_leachate_2024.csv', 'water_quality_2023.csv'] input tables=['air_quality_2023.csv', 'soil_leachate_2024.csv', 'water_quality_2023.csv']"
+  },
+  {
+   "code": "E_MISSING_SEMANTICS",
+   "ok": true,
+   "detail": "unknown missing statuses: []"
+  },
+  {
+   "code": "E_TABLE_SHAPE",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "code": "E_ENCODING_LOGGED",
+   "ok": true,
+   "detail": "every table manifest entry needs encoding + encoding_repaired"
+  },
+  {
+   "code": "E_NO_IMPUTATION",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "code": "E_VALUE_TRACEABLE",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "code": "E_LEDGER_CONSISTENT",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "code": "E_DEDUPE_ARITHMETIC",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "code": "E_DEDUPE_TOTAL",
+   "ok": true,
+   "detail": "dedupe dropped=2 manifest dropped=2"
+  },
+  {
+   "code": "E_ISSUES_COUNTS",
+   "ok": true,
+   "detail": "issues total=25 declared=25"
+  },
+  {
+   "code": "E_REPORT_CONSISTENCY",
+   "ok": true,
+   "detail": "quality_report.json summary vs recomputed: {}"
+  },
+  {
+   "code": "E_REPORT_MISSING",
+   "ok": true,
+   "detail": "missing_by_status mismatch: {}"
+  },
+  {
+   "code": "E_QC_MD_COUNTS",
+   "ok": true,
+   "detail": "quality_report.md QC_COUNTS mismatch: {}"
+  },
+  {
+   "code": "E_RESULT_SUMMARY",
+   "ok": true,
+   "detail": "result.summary mismatch: {}"
+  },
+  {
+   "code": "E_NO_IMPUTATION_POLICY",
+   "ok": true,
+   "detail": "result.no_imputation must be true"
+  },
+  {
+   "code": "E_CHANGE_LOG",
+   "ok": true,
+   "detail": "change_log must record the no-imputation decision"
+  },
+  {
+   "code": "E_DICTIONARY",
+   "ok": true,
+   "detail": "dictionary_resolved.fields must be an object"
+  },
+  {
+   "code": "E_REQUIRED_COLUMNS",
+   "ok": true,
+   "detail": "required columns missing silently: []"
+  }
+ ],
+ "n_checks": 24,
+ "failed": 0,
+ "counts": {
+  "tables": 3,
+  "rows_in": 15,
+  "rows_out": 13,
+  "rows_dropped": 2,
+  "columns_total": 21,
+  "cells_total": 95,
+  "cells_missing": 8,
+  "cells_audited": 23,
+  "cells_converted": 6,
+  "cells_flagged": 10,
+  "dedupe_groups": 2,
+  "dup_dropped": 2,
+  "issues_total": 25
+ },
+ "missing_by_status": {
+  "below_lod": 3,
+  "missing_sentinel": 2,
+  "missing_declared": 1,
+  "missing_not_detected": 1,
+  "missing_unparseable": 1
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "case_id": "SYN-CLEAN-01",
+ "status": "ok",
+ "topic": "科研数据清洗与处理：给出结果，也保留计算依据",
+ "summary": {
+  "tables": 3,
+  "rows_in": 15,
+  "rows_out": 13,
+  "rows_dropped": 2,
+  "columns_total": 21,
+  "cells_total": 95,
+  "cells_missing": 8,
+  "cells_audited": 23,
+  "cells_converted": 6,
+  "cells_flagged": 10,
+  "dedupe_groups": 2,
+  "dup_dropped": 2,
+  "issues_total": 25
+ },
+ "missing_by_status": {
+  "missing_blank": 0,
+  "missing_not_detected": 1,
+  "below_lod": 3,
+  "missing_sentinel": 2,
+  "missing_declared": 1,
+  "missing_unparseable": 1,
+  "missing_rule": 0,
+  "other": 0
+ },
+ "no_imputation": true,
+ "tables": "tables_manifest.json",
+ "cleaned_tables": "cleaned_tables/",
+ "dictionary": "dictionary_resolved.json",
+ "rules": "rules_applied.json",
+ "issues": "issues.json",
+ "missing_ledger": "missing_ledger.csv",
+ "cell_audit": "cell_audit.csv",
+ "dedupe_log": "dedupe_log.json",
+ "quality_report": "quality_report.md",
+ "quality_report_json": "quality_report.json",
+ "operation_log": "operation_log.json",
+ "change_log": "change_log.json",
+ "validation": "validation.json",
+ "output_contract": {
+  "case_id": "原样保留",
+  "cleaned_tables": "清洗后的表（UTF-8 CSV）",
+  "missing_ledger": "缺失台账（逐单元格，不填补）",
+  "quality_report": "质量报告（数字与结果表一致）",
+  "dedupe_log": "重复记录处置记录"
+ },
+ "contract_fields": {
+  "case_id": "SYN-CLEAN-01",
+  "cleaned_tables": "cleaned_tables/",
+  "missing_ledger": "missing_ledger.csv",
+  "quality_report": "quality_report.md",
+  "dedupe_log": "dedupe_log.json"
+ },
+ "deliverables": {
+  "cleaned_tables/": "每张输入表一份 UTF-8 清洗后 CSV（row_id + 规范列 + qc_flags + source_row）",
+  "tables_manifest.json": "输入表→清洗表、编码/分隔符/行列数/列映射/字段类型/主键/QC 标记统计",
+  "dictionary_resolved.json": "解析后的数据字典（字段、类型、单位、缺失码、范围、允许值、别名、主键）",
+  "rules_applied.json": "解析并应用的指标级单位/QC 规则、来源与决策",
+  "issues.json": "问题清单（文件级/单元格级/行级），含原始值、规则与严重度",
+  "missing_ledger.csv": "每个缺失单元格：表、行、字段、原始值、缺失语义、说明（不填补）",
+  "cell_audit.csv": "每个被规范化/换算/标注/置缺失的单元格：原值→清洗值、动作、规则、标记",
+  "dedupe_log.json": "重复组：主键值、保留行、丢弃行、原因、差异字段",
+  "quality_report.md": "给人看的质量报告（含 QC_COUNTS 行）",
+  "quality_report.json": "机器可读质量报告（与结果表一致）",
+  "operation_log.json": "处理步骤日志",
+  "change_log.json": "决策、告警、跳过、未解决项、局限",
+  "validation.json": "独立复核结果",
+  "result.json": "case_id + output_contract 每个键 + summary + 产物路径"
+ },
+ "files": [
+  "cell_audit.csv",
+  "change_log.json",
+  "cleaned_tables/air_quality_2023.csv",
+  "cleaned_tables/soil_leachate_2024.csv",
+  "cleaned_tables/water_quality_2023.csv",
+  "dedupe_log.json",
+  "dictionary_resolved.json",
+  "inventory.json",
+  "issues.json",
+  "missing_ledger.csv",
+  "operation_log.json",
+  "quality_report.json",
+  "quality_report.md",
+  "result.json",
+  "rules_applied.json",
+  "tables_manifest.json",
+  "validation.json"
+ ],
+ "sources": {
+  "input_root": "/input",
+  "case_json": "case.json",
+  "task_md": "task.md",
+  "dictionary_files": [
+   "data_dictionary.json"
+  ],
+  "rules_files": [
+   "qc_rules.json"
+  ],
+  "tables": [
+   "air_quality_2023.csv",
+   "soil_leachate_2024.csv",
+   "water_quality_2023.csv"
+  ]
+ },
+ "uncertainty": [
+  "unmapped column: 备注"
+ ],
+ "limitations": [
+  "no imputation and no population inference: missing cells stay empty and are counted by subtype",
+  "units are converted only when a factor is known; otherwise the value is flagged and kept in its source unit",
+  "binary spreadsheets are not parsed (standard-library pipeline); they are recorded as skipped",
+  "QC default action is flag-and-keep unless rules specify set_missing/cap/drop",
+  "cleaned tables exclude duplicate rows that were dropped; dropped rows remain in dedupe_log.json and ledgers"
+ ],
+ "skipped": [],
+ "inventory": "inventory.json",
+ "validation_status": "PASS"
+}

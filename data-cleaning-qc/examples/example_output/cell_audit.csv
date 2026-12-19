@@ -1,0 +1,27 @@
+table,row_id,field,raw,cleaned,action,rule,detail,flags,row_kept
+air_quality_2023.csv,air_quality_2023:r3,pm25,１５.０,15,normalize_number,pm25,NFKC/whitespace/thousands/decimal/comma/fullwidth normalisation,text_normalized,true
+soil_leachate_2024.csv,soil_leachate_2024:r1,nitrate,3.0,3,convert_unit,ug/ml->mg/l,factor=1.0,unit_converted,true
+soil_leachate_2024.csv,soil_leachate_2024:r3,nitrate,4.5,4.5,convert_unit,ug/ml->mg/l,factor=1.0,unit_converted,true
+soil_leachate_2024.csv,soil_leachate_2024:r3,phosphate,12.0,12,normalize_number,phosphate,NFKC/whitespace/thousands/decimal/comma/fullwidth normalisation,,true
+soil_leachate_2024.csv,soil_leachate_2024:r4,nitrate,3.0,3,convert_unit,ug/ml->mg/l,factor=1.0,unit_converted,false
+water_quality_2023.csv,water_quality_2023:r1,station, A ,A,normalize_text,station,trim/NBSP/fullwidth/whitespace normalisation,text_normalized;text_normalized,true
+water_quality_2023.csv,water_quality_2023:r1,collection_date,2023/04/01,2023-04-01,normalize_date,format=ymd,,,true
+water_quality_2023.csv,water_quality_2023:r1,phosphate,12.5 µg/mL,12.5,convert_unit,ug/ml->mg/l,factor=1.0,text_normalized;unit_converted,true
+water_quality_2023.csv,water_quality_2023:r1,cod,"1,234.5",1234.5,normalize_number,cod,NFKC/whitespace/thousands/decimal/comma/fullwidth normalisation,,true
+water_quality_2023.csv,water_quality_2023:r2,ph,15.2,15.2,flag_out_of_range,ph,"value 15.2 outside [0.0, 14.0]",out_of_range,true
+water_quality_2023.csv,water_quality_2023:r3,collection_date,2023/04/03,2023-04-03,normalize_date,format=ymd,,,true
+water_quality_2023.csv,water_quality_2023:r3,nitrate,0.03,0.03,flag_below_lod,nitrate,value 0.03 below LOD 0.05,below_lod,true
+water_quality_2023.csv,water_quality_2023:r4,collection_date,2023/04/01,2023-04-01,normalize_date,format=ymd,,,false
+water_quality_2023.csv,water_quality_2023:r4,phosphate,12.5,12.5,convert_unit,ug/ml->mg/l,factor=1.0,unit_converted,false
+water_quality_2023.csv,water_quality_2023:r5,station, b ,B,case_normalize,station,matched allowed value,text_normalized,true
+water_quality_2023.csv,water_quality_2023:r5,station, b ,B,normalize_text,station,trim/NBSP/fullwidth/whitespace normalisation,text_normalized;text_normalized,true
+water_quality_2023.csv,water_quality_2023:r5,collection_date,01/04/2023,2023-04-01,normalize_date,format=dmy,ambiguous,date_ambiguous,true
+water_quality_2023.csv,water_quality_2023:r5,turbidity,2.0,2,normalize_number,turbidity,NFKC/whitespace/thousands/decimal/comma/fullwidth normalisation,,true
+water_quality_2023.csv,water_quality_2023:r6,phosphate,3.4,3.4,convert_unit,ug/ml->mg/l,factor=1.0,unit_converted,true
+water_quality_2023.csv,water_quality_2023:r6,ph,7.0,7,normalize_number,ph,NFKC/whitespace/thousands/decimal/comma/fullwidth normalisation,,true
+water_quality_2023.csv,water_quality_2023:r7,nitrate,120.0,120,normalize_number,nitrate,NFKC/whitespace/thousands/decimal/comma/fullwidth normalisation,,true
+water_quality_2023.csv,water_quality_2023:r7,nitrate,120.0,120,flag_out_of_range,nitrate,"value 120 outside [0.0, 100.0]",number_normalized;out_of_range,true
+water_quality_2023.csv,water_quality_2023:r7,phosphate,2.1,2.1,convert_unit,ug/ml->mg/l,factor=1.0,unit_converted,true
+water_quality_2023.csv,water_quality_2023:r8,collection_date,2023.04.07,2023-04-07,normalize_date,format=ymd,,,true
+water_quality_2023.csv,water_quality_2023:r8,nitrate,６.８,6.8,normalize_number,nitrate,NFKC/whitespace/thousands/decimal/comma/fullwidth normalisation,text_normalized,true
+water_quality_2023.csv,water_quality_2023:r8,phosphate,1.2,1.2,convert_unit,ug/ml->mg/l,factor=1.0,unit_converted,true

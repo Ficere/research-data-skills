@@ -1,0 +1,88 @@
+{
+ "tables": [
+  {
+   "key_fields": [
+    "sample_id"
+   ],
+   "keep_rule": "most_complete",
+   "groups": [],
+   "dropped_total": 0,
+   "tie_break": "most_complete > latest date > later source row (keep_rule=most_complete); identical rows keep the first occurrence; duplicates are logged, not silently deleted",
+   "table": "air_quality_2023.csv"
+  },
+  {
+   "key_fields": [
+    "sample_id"
+   ],
+   "keep_rule": "most_complete",
+   "groups": [
+    {
+     "group": 1,
+     "key_fields": [
+      "sample_id"
+     ],
+     "key_values": {
+      "sample_id": "s-001"
+     },
+     "kept": {
+      "row_id": "soil_leachate_2024:r1",
+      "source_row": 1
+     },
+     "dropped": [
+      {
+       "row_id": "soil_leachate_2024:r4",
+       "source_row": 4,
+       "reason": "duplicate_key_exact",
+       "differing_fields": []
+      }
+     ],
+     "resolution": "identical_rows",
+     "differing_fields": []
+    }
+   ],
+   "dropped_total": 1,
+   "tie_break": "most_complete > latest date > later source row (keep_rule=most_complete); identical rows keep the first occurrence; duplicates are logged, not silently deleted",
+   "table": "soil_leachate_2024.csv"
+  },
+  {
+   "key_fields": [
+    "sample_id"
+   ],
+   "keep_rule": "most_complete",
+   "groups": [
+    {
+     "group": 1,
+     "key_fields": [
+      "sample_id"
+     ],
+     "key_values": {
+      "sample_id": "w-001"
+     },
+     "kept": {
+      "row_id": "water_quality_2023:r1",
+      "source_row": 1
+     },
+     "dropped": [
+      {
+       "row_id": "water_quality_2023:r4",
+       "source_row": 4,
+       "reason": "duplicate_key_conflict",
+       "differing_fields": [
+        "turbidity"
+       ]
+      }
+     ],
+     "resolution": "conflict_kept_most_complete",
+     "differing_fields": [
+      "turbidity"
+     ]
+    }
+   ],
+   "dropped_total": 1,
+   "tie_break": "most_complete > latest date > later source row (keep_rule=most_complete); identical rows keep the first occurrence; duplicates are logged, not silently deleted",
+   "table": "water_quality_2023.csv"
+  }
+ ],
+ "policy": "most_complete",
+ "dropped_total": 2
+}

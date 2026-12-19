@@ -1,0 +1,340 @@
+{
+ "tables": [
+  {
+   "name": "air_quality_2023.csv",
+   "clean_table": "cleaned_tables/air_quality_2023.csv",
+   "sha256": "a12b2d1f296416706485490d9547b8f929c89362374ec750c6bb4dcdf52d221e",
+   "encoding": "utf-8",
+   "encoding_repaired": true,
+   "lossy_decode": false,
+   "delimiter": ",",
+   "rows_in": 3,
+   "rows_out": 3,
+   "rows_dropped": 0,
+   "columns_raw": [
+    "sample_id",
+    "station",
+    "date",
+    "pm2_5 (μg/m3)"
+   ],
+   "columns_canonical": [
+    "sample_id",
+    "station",
+    "collection_date",
+    "pm25"
+   ],
+   "unmapped_columns": [],
+   "missing_columns": [],
+   "field_types": {
+    "sample_id": "string",
+    "station": "string",
+    "collection_date": "date",
+    "pm25": "number"
+   },
+   "key_fields": [
+    "sample_id"
+   ],
+   "column_map": [
+    {
+     "index": 0,
+     "raw": "sample_id",
+     "canonical": "sample_id",
+     "mapped": true,
+     "header_unit": null
+    },
+    {
+     "index": 1,
+     "raw": "station",
+     "canonical": "station",
+     "mapped": true,
+     "header_unit": null
+    },
+    {
+     "index": 2,
+     "raw": "date",
+     "canonical": "collection_date",
+     "mapped": true,
+     "header_unit": null
+    },
+    {
+     "index": 3,
+     "raw": "pm2_5 (μg/m3)",
+     "canonical": "pm25",
+     "mapped": true,
+     "header_unit": "ug/m3"
+    }
+   ],
+   "column_map_order": [
+    "sample_id",
+    "station",
+    "date",
+    "pm2_5 (μg/m3)"
+   ],
+   "qc_flag_counts": {
+    "number_normalized": 1,
+    "text_normalized": 1
+   },
+   "empty_rows_skipped": 0
+  },
+  {
+   "name": "soil_leachate_2024.csv",
+   "clean_table": "cleaned_tables/soil_leachate_2024.csv",
+   "sha256": "99dee823f98e7740265aab1c97deeaa204da7eef2d8d29d2b175509c6dee5708",
+   "encoding": "gb18030",
+   "encoding_repaired": false,
+   "lossy_decode": false,
+   "delimiter": ";",
+   "rows_in": 4,
+   "rows_out": 3,
+   "rows_dropped": 1,
+   "columns_raw": [
+    "sample_id",
+    "site",
+    "sample_date",
+    "nitrate (μg/mL)",
+    "phosphate (mg/L)",
+    "ph",
+    "turbidity",
+    "COD",
+    "备注"
+   ],
+   "columns_canonical": [
+    "sample_id",
+    "station",
+    "collection_date",
+    "nitrate",
+    "phosphate",
+    "ph",
+    "turbidity",
+    "cod",
+    "备注"
+   ],
+   "unmapped_columns": [
+    "备注"
+   ],
+   "missing_columns": [],
+   "field_types": {
+    "sample_id": "string",
+    "station": "string",
+    "collection_date": "date",
+    "nitrate": "number",
+    "phosphate": "number",
+    "ph": "number",
+    "turbidity": "number",
+    "cod": "number",
+    "备注": "string"
+   },
+   "key_fields": [
+    "sample_id"
+   ],
+   "column_map": [
+    {
+     "index": 0,
+     "raw": "sample_id",
+     "canonical": "sample_id",
+     "mapped": true,
+     "header_unit": null
+    },
+    {
+     "index": 1,
+     "raw": "site",
+     "canonical": "station",
+     "mapped": true,
+     "header_unit": null
+    },
+    {
+     "index": 2,
+     "raw": "sample_date",
+     "canonical": "collection_date",
+     "mapped": true,
+     "header_unit": null
+    },
+    {
+     "index": 3,
+     "raw": "nitrate (μg/mL)",
+     "canonical": "nitrate",
+     "mapped": true,
+     "header_unit": "ug/ml"
+    },
+    {
+     "index": 4,
+     "raw": "phosphate (mg/L)",
+     "canonical": "phosphate",
+     "mapped": true,
+     "header_unit": "mg/l"
+    },
+    {
+     "index": 5,
+     "raw": "ph",
+     "canonical": "ph",
+     "mapped": true,
+     "header_unit": null
+    },
+    {
+     "index": 6,
+     "raw": "turbidity",
+     "canonical": "turbidity",
+     "mapped": true,
+     "header_unit": null
+    },
+    {
+     "index": 7,
+     "raw": "COD",
+     "canonical": "cod",
+     "mapped": true,
+     "header_unit": null
+    },
+    {
+     "index": 8,
+     "raw": "备注",
+     "canonical": "备注",
+     "mapped": false,
+     "header_unit": null
+    }
+   ],
+   "column_map_order": [
+    "sample_id",
+    "site",
+    "sample_date",
+    "nitrate (μg/mL)",
+    "phosphate (mg/L)",
+    "ph",
+    "turbidity",
+    "COD",
+    "备注"
+   ],
+   "qc_flag_counts": {
+    "number_normalized": 1,
+    "unit_converted": 2
+   },
+   "empty_rows_skipped": 0
+  },
+  {
+   "name": "water_quality_2023.csv",
+   "clean_table": "cleaned_tables/water_quality_2023.csv",
+   "sha256": "10ec9fa128c6ebdc7fb60b3d13d2fc0c6d684ea201655f45d47efd12d864789e",
+   "encoding": "utf-8-sig",
+   "encoding_repaired": false,
+   "lossy_decode": false,
+   "delimiter": ",",
+   "rows_in": 8,
+   "rows_out": 7,
+   "rows_dropped": 1,
+   "columns_raw": [
+    "sample_id",
+    "site",
+    "sample_date",
+    "nitrate (mg/L)",
+    "phosphate (μg/mL)",
+    "ph",
+    "turbidity (NTU)",
+    "COD (mg/L)"
+   ],
+   "columns_canonical": [
+    "sample_id",
+    "station",
+    "collection_date",
+    "nitrate",
+    "phosphate",
+    "ph",
+    "turbidity",
+    "cod"
+   ],
+   "unmapped_columns": [],
+   "missing_columns": [],
+   "field_types": {
+    "sample_id": "string",
+    "station": "string",
+    "collection_date": "date",
+    "nitrate": "number",
+    "phosphate": "number",
+    "ph": "number",
+    "turbidity": "number",
+    "cod": "number"
+   },
+   "key_fields": [
+    "sample_id"
+   ],
+   "column_map": [
+    {
+     "index": 0,
+     "raw": "sample_id",
+     "canonical": "sample_id",
+     "mapped": true,
+     "header_unit": null
+    },
+    {
+     "index": 1,
+     "raw": "site",
+     "canonical": "station",
+     "mapped": true,
+     "header_unit": null
+    },
+    {
+     "index": 2,
+     "raw": "sample_date",
+     "canonical": "collection_date",
+     "mapped": true,
+     "header_unit": null
+    },
+    {
+     "index": 3,
+     "raw": "nitrate (mg/L)",
+     "canonical": "nitrate",
+     "mapped": true,
+     "header_unit": "mg/l"
+    },
+    {
+     "index": 4,
+     "raw": "phosphate (μg/mL)",
+     "canonical": "phosphate",
+     "mapped": true,
+     "header_unit": "ug/ml"
+    },
+    {
+     "index": 5,
+     "raw": "ph",
+     "canonical": "ph",
+     "mapped": true,
+     "header_unit": null
+    },
+    {
+     "index": 6,
+     "raw": "turbidity (NTU)",
+     "canonical": "turbidity",
+     "mapped": true,
+     "header_unit": "ntu"
+    },
+    {
+     "index": 7,
+     "raw": "COD (mg/L)",
+     "canonical": "cod",
+     "mapped": true,
+     "header_unit": "mg/l"
+    }
+   ],
+   "column_map_order": [
+    "sample_id",
+    "site",
+    "sample_date",
+    "nitrate (mg/L)",
+    "phosphate (μg/mL)",
+    "ph",
+    "turbidity (NTU)",
+    "COD (mg/L)"
+   ],
+   "qc_flag_counts": {
+    "below_lod": 1,
+    "date_ambiguous": 1,
+    "date_unparseable": 1,
+    "number_normalized": 5,
+    "out_of_range": 2,
+    "text_normalized": 3,
+    "unit_converted": 4
+   },
+   "empty_rows_skipped": 0
+  }
+ ],
+ "n_tables": 3,
+ "note": "cleaned_tables/*.csv carry row_id + canonical columns + qc_flags + source_row; source_row is the 0-based row index in the input csv.reader stream (header = 0)"
+}

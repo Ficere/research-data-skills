@@ -1,0 +1,118 @@
+{
+ "source": "SYN dictionary (fictional water/soil/air quality fields)",
+ "fields": [
+  {
+   "name": "sample_id",
+   "label": "Sample ID",
+   "type": "string",
+   "description": "Unique sample identifier",
+   "required": true,
+   "primary_key": true
+  },
+  {
+   "name": "station",
+   "type": "string",
+   "description": "Sampling station",
+   "allowed_values": [
+    "A",
+    "B",
+    "C"
+   ],
+   "synonyms": [
+    "site",
+    "站点"
+   ]
+  },
+  {
+   "name": "collection_date",
+   "type": "date",
+   "description": "Collection date",
+   "synonyms": [
+    "date",
+    "sample_date",
+    "日期"
+   ]
+  },
+  {
+   "name": "nitrate",
+   "type": "number",
+   "unit": "mg/L",
+   "description": "Nitrate-N",
+   "synonyms": [
+    "NO3",
+    "nitrate_mg_l"
+   ],
+   "missing_codes": [
+    "NA",
+    "<LOD",
+    "n.d.",
+    "ND"
+   ],
+   "range": [
+    0,
+    100
+   ]
+  },
+  {
+   "name": "phosphate",
+   "type": "number",
+   "unit": "mg/L",
+   "description": "Phosphate-P",
+   "synonyms": [
+    "PO4",
+    "phosphate_ug_ml"
+   ],
+   "missing_codes": [
+    "NA",
+    "<LOD",
+    "ND"
+   ]
+  },
+  {
+   "name": "ph",
+   "type": "number",
+   "unit": "pH",
+   "description": "pH value",
+   "synonyms": [
+    "pH"
+   ],
+   "range": [
+    0,
+    14
+   ]
+  },
+  {
+   "name": "turbidity",
+   "type": "number",
+   "unit": "NTU",
+   "description": "Turbidity",
+   "synonyms": [
+    "turbidity_ntu"
+   ]
+  },
+  {
+   "name": "cod",
+   "type": "number",
+   "unit": "mg/L",
+   "description": "Chemical oxygen demand",
+   "synonyms": [
+    "COD"
+   ]
+  },
+  {
+   "name": "pm25",
+   "type": "number",
+   "unit": "µg/m3",
+   "description": "PM2.5 mass concentration",
+   "synonyms": [
+    "pm2_5",
+    "PM2.5",
+    "pm2.5"
+   ],
+   "range": [
+    0,
+    500
+   ]
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "issues": [
+  {
+   "level": "file",
+   "code": "mojibake_repaired",
+   "severity": "info",
+   "table": "air_quality_2023.csv",
+   "detail": "text repaired via mojibake(latin1->utf8)",
+   "id": "ISS-0001"
+  },
+  {
+   "level": "file",
+   "code": "header_normalized",
+   "severity": "info",
+   "table": "air_quality_2023.csv",
+   "field": "collection_date",
+   "detail": "header 'date' -> 'collection_date'",
+   "id": "ISS-0002"
+  },
+  {
+   "level": "file",
+   "code": "header_normalized",
+   "severity": "info",
+   "table": "air_quality_2023.csv",
+   "field": "pm25",
+   "detail": "header 'pm2_5 (μg/m3)' -> 'pm25'",
+   "id": "ISS-0003"
+  },
+  {
+   "level": "file",
+   "code": "encoding_normalized",
+   "severity": "info",
+   "table": "soil_leachate_2024.csv",
+   "detail": "input decoded as gb18030; output written as UTF-8",
+   "id": "ISS-0004"
+  },
+  {
+   "level": "file",
+   "code": "header_normalized",
+   "severity": "info",
+   "table": "soil_leachate_2024.csv",
+   "field": "station",
+   "detail": "header 'site' -> 'station'",
+   "id": "ISS-0005"
+  },
+  {
+   "level": "file",
+   "code": "header_normalized",
+   "severity": "info",
+   "table": "soil_leachate_2024.csv",
+   "field": "collection_date",
+   "detail": "header 'sample_date' -> 'collection_date'",
+   "id": "ISS-0006"
+  },
+  {
+   "level": "file",
+   "code": "header_normalized",
+   "severity": "info",
+   "table": "soil_leachate_2024.csv",
+   "field": "nitrate",
+   "detail": "header 'nitrate (μg/mL)' -> 'nitrate'",
+   "id": "ISS-0007"
+  },
+  {
+   "level": "file",
+   "code": "header_normalized",
+   "severity": "info",
+   "table": "soil_leachate_2024.csv",
+   "field": "phosphate",
+   "detail": "header 'phosphate (mg/L)' -> 'phosphate'",
+   "id": "ISS-0008"
+  },
+  {
+   "level": "file",
+   "code": "header_normalized",
+   "severity": "info",
+   "table": "soil_leachate_2024.csv",
+   "field": "cod",
+   "detail": "header 'COD' -> 'cod'",
+   "id": "ISS-0009"
+  },
+  {
+   "level": "file",
+   "code": "unmapped_column",
+   "severity": "warning",
+   "table": "soil_leachate_2024.csv",
+   "field": "备注",
+   "detail": "column not in dictionary; kept as 备注",
+   "id": "ISS-0010"
+  },
+  {
+   "level": "row",
+   "code": "duplicate_dropped",
+   "severity": "info",
+   "table": "soil_leachate_2024.csv",
+   "row_id": "soil_leachate_2024:r4",
+   "detail": "duplicate_key_exact; kept soil_leachate_2024:r1 (identical_rows)",
+   "id": "ISS-0011"
+  },
+  {
+   "level": "file",
+   "code": "header_normalized",
+   "severity": "info",
+   "table": "water_quality_2023.csv",
+   "field": "station",
+   "detail": "header 'site' -> 'station'",
+   "id": "ISS-0012"
+  },
+  {
+   "level": "file",
+   "code": "header_normalized",
+   "severity": "info",
+   "table": "water_quality_2023.csv",
+   "field": "collection_date",
+   "detail": "header 'sample_date' -> 'collection_date'",
+   "id": "ISS-0013"
+  },
+  {
+   "level": "file",
+   "code": "header_normalized",
+   "severity": "info",
+   "table": "water_quality_2023.csv",
+   "field": "nitrate",
+   "detail": "header 'nitrate (mg/L)' -> 'nitrate'",
+   "id": "ISS-0014"
+  },
+  {
+   "level": "file",
+   "code": "header_normalized",
+   "severity": "info",
+   "table": "water_quality_2023.csv",
+   "field": "phosphate",
+   "detail": "header 'phosphate (μg/mL)' -> 'phosphate'",
+   "id": "ISS-0015"
+  },
+  {
+   "level": "file",
+   "code": "header_normalized",
+   "severity": "info",
+   "table": "water_quality_2023.csv",
+   "field": "turbidity",
+   "detail": "header 'turbidity (NTU)' -> 'turbidity'",
+   "id": "ISS-0016"
+  },
+  {
+   "level": "file",
+   "code": "header_normalized",
+   "severity": "info",
+   "table": "water_quality_2023.csv",
+   "field": "cod",
+   "detail": "header 'COD (mg/L)' -> 'cod'",
+   "id": "ISS-0017"
+  },
+  {
+   "level": "cell",
+   "code": "out_of_range",
+   "severity": "warning",
+   "table": "water_quality_2023.csv",
+   "row_id": "water_quality_2023:r2",
+   "field": "ph",
+   "raw": "15.2",
+   "detail": "value 15.2 outside [0.0, 14.0]",
+   "id": "ISS-0018"
+  },
+  {
+   "level": "cell",
+   "code": "below_lod",
+   "severity": "info",
+   "table": "water_quality_2023.csv",
+   "row_id": "water_quality_2023:r3",
+   "field": "nitrate",
+   "raw": "0.03",
+   "detail": "value 0.03 below LOD 0.05",
+   "id": "ISS-0019"
+  },
+  {
+   "level": "cell",
+   "code": "date_ambiguous",
+   "severity": "info",
+   "table": "water_quality_2023.csv",
+   "row_id": "water_quality_2023:r5",
+   "field": "collection_date",
+   "raw": "01/04/2023",
+   "detail": "day/month ambiguous; interpreted as dmy",
+   "id": "ISS-0020"
+  },
+  {
+   "level": "cell",
+   "code": "date_unparseable",
+   "severity": "warning",
+   "table": "water_quality_2023.csv",
+   "row_id": "water_quality_2023:r6",
+   "field": "collection_date",
+   "raw": "2023/13/40",
+   "detail": "date not recognised; left empty",
+   "id": "ISS-0021"
+  },
+  {
+   "level": "cell",
+   "code": "out_of_range",
+   "severity": "warning",
+   "table": "water_quality_2023.csv",
+   "row_id": "water_quality_2023:r7",
+   "field": "nitrate",
+   "raw": "120.0",
+   "detail": "value 120 outside [0.0, 100.0]",
+   "id": "ISS-0022"
+  },
+  {
+   "level": "row",
+   "code": "duplicate_dropped",
+   "severity": "info",
+   "table": "water_quality_2023.csv",
+   "row_id": "water_quality_2023:r4",
+   "detail": "duplicate_key_conflict; kept water_quality_2023:r1 (conflict_kept_most_complete); differing: ['turbidity']",
+   "id": "ISS-0023"
+  },
+  {
+   "level": "global",
+   "code": "config_warning",
+   "severity": "warning",
+   "table": "dictionary/rules",
+   "detail": "workorder forbids imputation",
+   "id": "ISS-0024"
+  },
+  {
+   "level": "global",
+   "code": "config_warning",
+   "severity": "warning",
+   "table": "dictionary/rules",
+   "detail": "workorder forbids inferring population statistics",
+   "id": "ISS-0025"
+  }
+ ],
+ "by_code": {
+  "mojibake_repaired": 1,
+  "header_normalized": 13,
+  "encoding_normalized": 1,
+  "unmapped_column": 1,
+  "duplicate_dropped": 2,
+  "out_of_range": 2,
+  "below_lod": 1,
+  "date_ambiguous": 1,
+  "date_unparseable": 1,
+  "config_warning": 2
+ },
+ "by_severity": {
+  "info": 19,
+  "warning": 6
+ },
+ "total": 25,
+ "note": "cell-level warnings are also in cell_audit.csv / missing_ledger.csv; every issue keeps the raw value and the rule"
+}

@@ -1,0 +1,173 @@
+{
+ "rules": {
+  "canonical_units": {
+   "nitrate": "mg/l",
+   "phosphate": "mg/l",
+   "ph": "ph",
+   "turbidity": "ntu",
+   "cod": "mg/l",
+   "pm25": "ug/m3",
+   "files": "mg/l",
+   "concentrations": "ug/ml"
+  },
+  "conversion_factors": {},
+  "ranges": {
+   "nitrate": {
+    "min": 0.0,
+    "max": 100.0,
+    "action": "flag",
+    "source": "qc_rules.json#ranges.nitrate"
+   },
+   "ph": {
+    "min": 0.0,
+    "max": 14.0,
+    "action": "flag",
+    "source": "qc_rules.json#ranges.ph"
+   },
+   "pm25": {
+    "min": 0.0,
+    "max": 500.0,
+    "action": "flag",
+    "source": "qc_rules.json#ranges.pm25"
+   }
+  },
+  "allowed_values": {
+   "station": {
+    "values": [
+     "A",
+     "B",
+     "C"
+    ],
+    "action": "flag",
+    "source": "data_dictionary.json#[1]"
+   }
+  },
+  "lod": {
+   "nitrate": {
+    "value": 0.05,
+    "action": "flag",
+    "source": "qc_rules.json#lod.nitrate"
+   }
+  },
+  "dedupe_key": [
+   "sample_id"
+  ],
+  "keep_rule": "most_complete",
+  "on_violation": {
+   "default": "flag",
+   "range": "flag",
+   "allowed": "flag",
+   "lod": "flag"
+  },
+  "missing_codes": [
+   "-999",
+   "-9999",
+   "<lod",
+   "n.d.",
+   "n/a",
+   "na",
+   "nd",
+   "—",
+   "未检出"
+  ],
+  "sentinel_values": [
+   "-999",
+   "-999.0",
+   "-9999",
+   "-9999.0",
+   "-99999",
+   "9999",
+   "99999"
+  ],
+  "no_imputation": true,
+  "date_format": null,
+  "decimal_comma": null
+ },
+ "sources": [
+  "qc_rules.json"
+ ],
+ "notes": [
+  "workorder forbids imputation",
+  "workorder forbids inferring population statistics"
+ ],
+ "hints_from_workorder": {
+  "canonical_units": {
+   "files": "mg/l",
+   "concentrations": "ug/ml"
+  },
+  "dedupe_key": [
+   "sample_id",
+   "keep the most complete row"
+  ],
+  "keep": "most_complete",
+  "no_imputation": true,
+  "notes": [
+   "workorder forbids imputation",
+   "workorder forbids inferring population statistics"
+  ]
+ },
+ "applied": {
+  "canonical_units": {
+   "nitrate": "mg/l",
+   "phosphate": "mg/l",
+   "ph": "ph",
+   "turbidity": "ntu",
+   "cod": "mg/l",
+   "pm25": "ug/m3",
+   "files": "mg/l",
+   "concentrations": "ug/ml"
+  },
+  "ranges": {
+   "nitrate": {
+    "min": 0.0,
+    "max": 100.0,
+    "action": "flag",
+    "source": "qc_rules.json#ranges.nitrate"
+   },
+   "ph": {
+    "min": 0.0,
+    "max": 14.0,
+    "action": "flag",
+    "source": "qc_rules.json#ranges.ph"
+   },
+   "pm25": {
+    "min": 0.0,
+    "max": 500.0,
+    "action": "flag",
+    "source": "qc_rules.json#ranges.pm25"
+   }
+  },
+  "allowed_values": {
+   "station": {
+    "values": [
+     "A",
+     "B",
+     "C"
+    ],
+    "action": "flag",
+    "source": "data_dictionary.json#[1]"
+   }
+  },
+  "lod": {
+   "nitrate": {
+    "value": 0.05,
+    "action": "flag",
+    "source": "qc_rules.json#lod.nitrate"
+   }
+  },
+  "dedupe_key": [
+   "sample_id"
+  ],
+  "keep_rule": "most_complete",
+  "on_violation": {
+   "default": "flag",
+   "range": "flag",
+   "allowed": "flag",
+   "lod": "flag"
+  },
+  "unit_conversion_cells": {
+   "ug/ml->mg/l": 8
+  }
+ },
+ "missing_policy": "missing values are recorded with a semantic subtype, left empty in the cleaned table and never imputed"
+}

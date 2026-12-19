@@ -1,0 +1,127 @@
+{
+ "summary": {
+  "tables": 3,
+  "rows_in": 15,
+  "rows_out": 13,
+  "rows_dropped": 2,
+  "columns_total": 21,
+  "cells_total": 95,
+  "cells_missing": 8,
+  "cells_audited": 23,
+  "cells_converted": 6,
+  "cells_flagged": 10,
+  "dedupe_groups": 2,
+  "dup_dropped": 2,
+  "issues_total": 25
+ },
+ "missing_by_status": {
+  "missing_blank": 0,
+  "missing_not_detected": 1,
+  "below_lod": 3,
+  "missing_sentinel": 2,
+  "missing_declared": 1,
+  "missing_unparseable": 1,
+  "missing_rule": 0,
+  "other": 0
+ },
+ "flag_counts": {
+  "number_normalized": 7,
+  "text_normalized": 4,
+  "unit_converted": 6,
+  "out_of_range": 2,
+  "below_lod": 1,
+  "date_ambiguous": 1,
+  "date_unparseable": 1
+ },
+ "action_counts": {
+  "normalize_number": 7,
+  "convert_unit": 6,
+  "normalize_text": 2,
+  "normalize_date": 4,
+  "flag_out_of_range": 2,
+  "flag_below_lod": 1,
+  "case_normalize": 1
+ },
+ "unit_conversions": {
+  "ug/ml->mg/l": 6
+ },
+ "issues_by_code": {
+  "mojibake_repaired": 1,
+  "header_normalized": 13,
+  "encoding_normalized": 1,
+  "unmapped_column": 1,
+  "duplicate_dropped": 2,
+  "out_of_range": 2,
+  "below_lod": 1,
+  "date_ambiguous": 1,
+  "date_unparseable": 1,
+  "config_warning": 2
+ },
+ "issues_by_severity": {
+  "info": 19,
+  "warning": 6
+ },
+ "tables": [
+  {
+   "table": "air_quality_2023.csv",
+   "clean_table": "air_quality_2023",
+   "rows_in": 3,
+   "rows_out": 3,
+   "rows_dropped": 0,
+   "columns": 4,
+   "cells": 12,
+   "cells_missing": 1,
+   "missing_rate": 0.083333,
+   "cells_audited": 1,
+   "cells_converted": 0,
+   "cells_flagged": 1,
+   "encoding": "utf-8",
+   "encoding_repaired": true,
+   "dedupe_groups": 0,
+   "unmapped_columns": [],
+   "missing_columns": []
+  },
+  {
+   "table": "soil_leachate_2024.csv",
+   "clean_table": "soil_leachate_2024",
+   "rows_in": 4,
+   "rows_out": 3,
+   "rows_dropped": 1,
+   "columns": 9,
+   "cells": 27,
+   "cells_missing": 1,
+   "missing_rate": 0.037037,
+   "cells_audited": 3,
+   "cells_converted": 2,
+   "cells_flagged": 2,
+   "encoding": "gb18030",
+   "encoding_repaired": false,
+   "dedupe_groups": 1,
+   "unmapped_columns": [
+    "备注"
+   ],
+   "missing_columns": []
+  },
+  {
+   "table": "water_quality_2023.csv",
+   "clean_table": "water_quality_2023",
+   "rows_in": 8,
+   "rows_out": 7,
+   "rows_dropped": 1,
+   "columns": 8,
+   "cells": 56,
+   "cells_missing": 6,
+   "missing_rate": 0.107143,
+   "cells_audited": 19,
+   "cells_converted": 4,
+   "cells_flagged": 7,
+   "encoding": "utf-8-sig",
+   "encoding_repaired": false,
+   "dedupe_groups": 1,
+   "unmapped_columns": [],
+   "missing_columns": []
+  }
+ ],
+ "no_imputation": true,
+ "consistency_rule": "every count in this report is recomputed from cleaned_tables/*.csv, missing_ledger.csv and cell_audit.csv by verify_outputs.py"
+}

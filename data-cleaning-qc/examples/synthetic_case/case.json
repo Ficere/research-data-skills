@@ -1,0 +1,12 @@
+{
+ "case_id": "SYN-CLEAN-01",
+ "topic": "科研数据清洗与处理（合成示例，非正式案例）",
+ "task_instruction": "读取数据字典、指标级单位/QC 规则与清洗工作单，处理带存储/编码故障的汇总表；不填补缺失、不推断总体统计，交付清洗表、缺失/审计台账、质量报告、重复处置记录与 result.json。",
+ "output_contract": {
+  "case_id": "原样保留",
+  "cleaned_tables": "清洗后的表（UTF-8 CSV）",
+  "missing_ledger": "缺失台账（逐单元格，不填补）",
+  "quality_report": "质量报告（数字与结果表一致）",
+  "dedupe_log": "重复记录处置记录"
+ }
+}

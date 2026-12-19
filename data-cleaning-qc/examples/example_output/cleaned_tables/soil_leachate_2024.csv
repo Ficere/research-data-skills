@@ -1,0 +1,4 @@
+row_id,sample_id,station,collection_date,nitrate,phosphate,ph,turbidity,cod,备注,qc_flags,source_row
+soil_leachate_2024:r1,S-001,A,2024-05-01,3,0.8,7.5,2.1,600,正常,unit_converted,1
+soil_leachate_2024:r2,S-002,B,2024-05-02,,0.9,7.6,2.4,650,缺硝酸盐,,2
+soil_leachate_2024:r3,S-003,A,2024-05-03,4.5,12,7.3,1.9,580,正常,number_normalized;unit_converted,3

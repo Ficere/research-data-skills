@@ -1,0 +1,122 @@
+{
+ "input_root": "/input",
+ "n_files": 8,
+ "roles": {
+  "table": 3,
+  "case": 1,
+  "workorder": 1,
+  "dictionary": 1,
+  "rules": 1,
+  "task": 1
+ },
+ "files": [
+  {
+   "path": "air_quality_2023.csv",
+   "role": "table",
+   "size": 118,
+   "sha256": "a12b2d1f296416706485490d9547b8f929c89362374ec750c6bb4dcdf52d221e",
+   "encoding": "utf-8",
+   "encoding_repaired": true,
+   "lossy": false,
+   "readable": true,
+   "is_text": true,
+   "symlink": false,
+   "error": null
+  },
+  {
+   "path": "case.json",
+   "role": "case",
+   "size": 660,
+   "sha256": "37963aebb96deee25e9ba863ff3aaccd17be2c9fba447275afcf9a1fec833e9a",
+   "encoding": "utf-8",
+   "encoding_repaired": false,
+   "lossy": false,
+   "readable": true,
+   "is_text": true,
+   "symlink": false,
+   "error": null
+  },
+  {
+   "path": "cleaning_workorder.md",
+   "role": "workorder",
+   "size": 417,
+   "sha256": "b8c7e3e90c97cf46d9d744f15f3481b27fa55ed6d5589eb2d6acbbe19ff929b6",
+   "encoding": "utf-8",
+   "encoding_repaired": false,
+   "lossy": false,
+   "readable": true,
+   "is_text": true,
+   "symlink": false,
+   "error": null
+  },
+  {
+   "path": "data_dictionary.json",
+   "role": "dictionary",
+   "size": 1750,
+   "sha256": "54ae9949a3b89057eb602b8cbdb302a95fd003e8bc533cc4d71749cb421a6ddf",
+   "encoding": "utf-8",
+   "encoding_repaired": false,
+   "lossy": false,
+   "readable": true,
+   "is_text": true,
+   "symlink": false,
+   "error": null
+  },
+  {
+   "path": "qc_rules.json",
+   "role": "rules",
+   "size": 650,
+   "sha256": "9178e38337818be29ec2c2f7f58c3b044cfdecb758b797f79cdd6101677d7c3c",
+   "encoding": "utf-8",
+   "encoding_repaired": false,
+   "lossy": false,
+   "readable": true,
+   "is_text": true,
+   "symlink": false,
+   "error": null
+  },
+  {
+   "path": "soil_leachate_2024.csv",
+   "role": "table",
+   "size": 268,
+   "sha256": "99dee823f98e7740265aab1c97deeaa204da7eef2d8d29d2b175509c6dee5708",
+   "encoding": "gb18030",
+   "encoding_repaired": false,
+   "lossy": false,
+   "readable": true,
+   "is_text": true,
+   "symlink": false,
+   "error": null
+  },
+  {
+   "path": "task.md",
+   "role": "task",
+   "size": 49,
+   "sha256": "7e994e42853b2271c4307c47db5d27a5449780de44d077a881c6d74072daa424",
+   "encoding": "utf-8",
+   "encoding_repaired": false,
+   "lossy": false,
+   "readable": true,
+   "is_text": true,
+   "symlink": false,
+   "error": null
+  },
+  {
+   "path": "water_quality_2023.csv",
+   "role": "table",
+   "size": 434,
+   "sha256": "10ec9fa128c6ebdc7fb60b3d13d2fc0c6d684ea201655f45d47efd12d864789e",
+   "encoding": "utf-8-sig",
+   "encoding_repaired": false,
+   "lossy": false,
+   "readable": true,
+   "is_text": true,
+   "symlink": false,
+   "error": null
+  }
+ ],
+ "unreadable": [],
+ "binary": [],
+ "oversize": [],
+ "warnings": []
+}

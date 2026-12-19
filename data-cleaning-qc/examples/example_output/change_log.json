@@ -1,0 +1,58 @@
+{
+ "case_id": "SYN-CLEAN-01",
+ "decisions": [
+  {
+   "what": "imputation",
+   "choice": "none",
+   "why": "workorder/dictionary policy: missing and invalid values are recorded, never filled or inferred"
+  },
+  {
+   "what": "encoding",
+   "choice": "decode utf-8/utf-8-sig/gb18030/big5/cp1252 and repair latin1->utf8 mojibake; output UTF-8",
+   "why": "storage/encoding faults are injected; decoding choice is logged per file"
+  },
+  {
+   "what": "headers",
+   "choice": "map to canonical dictionary names via synonyms/aliases; keep unmapped columns as normalized names",
+   "why": "never drop a column silently"
+  },
+  {
+   "what": "units",
+   "choice": "convert to canonical unit only when a factor is known (rule factor or unit table); otherwise flag and keep source unit value",
+   "why": "wrong conversion is worse than a visible flag"
+  },
+  {
+   "what": "QC violations",
+   "choice": {
+    "default": "flag",
+    "range": "flag",
+    "allowed": "flag",
+    "lod": "flag"
+   },
+   "why": "rule action from dictionary/rules; default flag and keep"
+  },
+  {
+   "what": "dedupe",
+   "choice": "key=['sample_id'], keep=most_complete",
+   "why": "keep one row with a recorded reason, keep the rest in dedupe_log.json"
+  },
+  {
+   "what": "missing semantics",
+   "choice": "blank / not_detected / below_lod / sentinel / declared / unparseable / rule",
+   "why": "'not detected' and 'zero' are different; each subtype is counted"
+  }
+ ],
+ "warnings": [
+  "workorder forbids imputation",
+  "workorder forbids inferring population statistics"
+ ],
+ "skipped": [],
+ "limitations": [
+  "binary spreadsheets are not parsed by the standard-library pipeline (recorded as skipped)",
+  "units without a known conversion factor are flagged, not converted",
+  "ambiguous day/month dates are resolved by rules or default day-first and flagged",
+  "QC default action is flag-and-keep unless the rules say otherwise"
+ ],
+ "unresolved": [],
+ "generated_by": "clean_run.py"
+}

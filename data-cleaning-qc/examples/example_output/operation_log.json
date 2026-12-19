@@ -1,0 +1,89 @@
+{
+ "operations": [
+  {
+   "seq": 1,
+   "op": "discover",
+   "detail": "8 input files classified",
+   "outputs": [
+    "work/discovery.json"
+   ]
+  },
+  {
+   "seq": 2,
+   "op": "parse_dictionary",
+   "detail": "9 fields",
+   "outputs": [
+    "dictionary_resolved.json"
+   ]
+  },
+  {
+   "seq": 3,
+   "op": "parse_rules",
+   "detail": "rules from 1 sources; no_imputation=True",
+   "outputs": [
+    "rules_applied.json"
+   ]
+  },
+  {
+   "seq": 4,
+   "op": "clean_table",
+   "table": "air_quality_2023.csv",
+   "detail": "encoding=utf-8 repaired=True delimiter=',' rows_in=3 rows_out=3",
+   "outputs": [
+    "cleaned_tables/air_quality_2023.csv"
+   ]
+  },
+  {
+   "seq": 5,
+   "op": "clean_table",
+   "table": "soil_leachate_2024.csv",
+   "detail": "encoding=gb18030 repaired=False delimiter=';' rows_in=4 rows_out=3",
+   "outputs": [
+    "cleaned_tables/soil_leachate_2024.csv"
+   ]
+  },
+  {
+   "seq": 6,
+   "op": "dedupe",
+   "table": "soil_leachate_2024.csv",
+   "detail": "groups=1 dropped=1 key=['sample_id'] keep=most_complete",
+   "outputs": [
+    "dedupe_log.json"
+   ]
+  },
+  {
+   "seq": 7,
+   "op": "clean_table",
+   "table": "water_quality_2023.csv",
+   "detail": "encoding=utf-8-sig repaired=False delimiter=',' rows_in=8 rows_out=7",
+   "outputs": [
+    "cleaned_tables/water_quality_2023.csv"
+   ]
+  },
+  {
+   "seq": 8,
+   "op": "dedupe",
+   "table": "water_quality_2023.csv",
+   "detail": "groups=1 dropped=1 key=['sample_id'] keep=most_complete",
+   "outputs": [
+    "dedupe_log.json"
+   ]
+  },
+  {
+   "seq": 9,
+   "op": "assemble",
+   "detail": "tables=3 rows=13 issues=25",
+   "outputs": [
+    "quality_report.md",
+    "quality_report.json",
+    "issues.json",
+    "missing_ledger.csv",
+    "cell_audit.csv",
+    "result.json"
+   ]
+  }
+ ],
+ "n_operations": 9,
+ "deterministic": true,
+ "policy": "no wall-clock timestamps; same input => same outputs"
+}

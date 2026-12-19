@@ -1,0 +1,241 @@
+{
+ "fields": {
+  "sample_id": {
+   "name": "sample_id",
+   "label": "sample_id",
+   "description": "Unique sample identifier",
+   "type": "string",
+   "unit": null,
+   "synonyms": [],
+   "missing_codes": [],
+   "allowed_values": [],
+   "primary_key": true,
+   "required": true,
+   "min": null,
+   "max": null,
+   "lod": null,
+   "source": "data_dictionary.json#[0]"
+  },
+  "station": {
+   "name": "station",
+   "label": "station",
+   "description": "Sampling station",
+   "type": "string",
+   "unit": null,
+   "synonyms": [
+    "site",
+    "站点"
+   ],
+   "missing_codes": [],
+   "allowed_values": [
+    "A",
+    "B",
+    "C"
+   ],
+   "primary_key": false,
+   "required": false,
+   "min": null,
+   "max": null,
+   "lod": null,
+   "source": "data_dictionary.json#[1]"
+  },
+  "collection_date": {
+   "name": "collection_date",
+   "label": "collection_date",
+   "description": "Collection date",
+   "type": "date",
+   "unit": null,
+   "synonyms": [
+    "date",
+    "sample_date",
+    "日期"
+   ],
+   "missing_codes": [],
+   "allowed_values": [],
+   "primary_key": false,
+   "required": false,
+   "min": null,
+   "max": null,
+   "lod": null,
+   "source": "data_dictionary.json#[2]"
+  },
+  "nitrate": {
+   "name": "nitrate",
+   "label": "nitrate",
+   "description": "Nitrate-N",
+   "type": "number",
+   "unit": "mg/l",
+   "synonyms": [
+    "NO3",
+    "nitrate_mg_l"
+   ],
+   "missing_codes": [
+    "NA",
+    "<LOD",
+    "n.d.",
+    "ND"
+   ],
+   "allowed_values": [],
+   "primary_key": false,
+   "required": false,
+   "min": 0.0,
+   "max": 100.0,
+   "lod": null,
+   "source": "data_dictionary.json#[3]"
+  },
+  "phosphate": {
+   "name": "phosphate",
+   "label": "phosphate",
+   "description": "Phosphate-P",
+   "type": "number",
+   "unit": "mg/l",
+   "synonyms": [
+    "PO4",
+    "phosphate_ug_ml"
+   ],
+   "missing_codes": [
+    "NA",
+    "<LOD",
+    "ND"
+   ],
+   "allowed_values": [],
+   "primary_key": false,
+   "required": false,
+   "min": null,
+   "max": null,
+   "lod": null,
+   "source": "data_dictionary.json#[4]"
+  },
+  "ph": {
+   "name": "ph",
+   "label": "ph",
+   "description": "pH value",
+   "type": "number",
+   "unit": "ph",
+   "synonyms": [
+    "pH"
+   ],
+   "missing_codes": [],
+   "allowed_values": [],
+   "primary_key": false,
+   "required": false,
+   "min": 0.0,
+   "max": 14.0,
+   "lod": null,
+   "source": "data_dictionary.json#[5]"
+  },
+  "turbidity": {
+   "name": "turbidity",
+   "label": "turbidity",
+   "description": "Turbidity",
+   "type": "number",
+   "unit": "ntu",
+   "synonyms": [
+    "turbidity_ntu"
+   ],
+   "missing_codes": [],
+   "allowed_values": [],
+   "primary_key": false,
+   "required": false,
+   "min": null,
+   "max": null,
+   "lod": null,
+   "source": "data_dictionary.json#[6]"
+  },
+  "cod": {
+   "name": "cod",
+   "label": "cod",
+   "description": "Chemical oxygen demand",
+   "type": "number",
+   "unit": "mg/l",
+   "synonyms": [
+    "COD"
+   ],
+   "missing_codes": [],
+   "allowed_values": [],
+   "primary_key": false,
+   "required": false,
+   "min": null,
+   "max": null,
+   "lod": null,
+   "source": "data_dictionary.json#[7]"
+  },
+  "pm25": {
+   "name": "pm25",
+   "label": "pm25",
+   "description": "PM2.5 mass concentration",
+   "type": "number",
+   "unit": "ug/m3",
+   "synonyms": [
+    "pm2_5",
+    "PM2.5",
+    "pm2.5"
+   ],
+   "missing_codes": [],
+   "allowed_values": [],
+   "primary_key": false,
+   "required": false,
+   "min": 0.0,
+   "max": 500.0,
+   "lod": null,
+   "source": "data_dictionary.json#[8]"
+  }
+ },
+ "order": [
+  "sample_id",
+  "station",
+  "collection_date",
+  "nitrate",
+  "phosphate",
+  "ph",
+  "turbidity",
+  "cod",
+  "pm25"
+ ],
+ "aliases": {
+  "sample_id": "sample_id",
+  "station": "station",
+  "site": "station",
+  "站点": "station",
+  "collection_date": "collection_date",
+  "date": "collection_date",
+  "sample_date": "collection_date",
+  "sample/date": "collection_date",
+  "日期": "collection_date",
+  "nitrate": "nitrate",
+  "no3": "nitrate",
+  "nitrate_mg_l": "nitrate",
+  "nitrate/mg/l": "nitrate",
+  "phosphate": "phosphate",
+  "po4": "phosphate",
+  "phosphate_ug_ml": "phosphate",
+  "phosphate/ug/ml": "phosphate",
+  "ph": "ph",
+  "turbidity": "turbidity",
+  "turbidity_ntu": "turbidity",
+  "turbidity/ntu": "turbidity",
+  "cod": "cod",
+  "pm25": "pm25",
+  "pm2_5": "pm25",
+  "pm2/5": "pm25",
+  "pm2.5": "pm25"
+ },
+ "key_fields": [
+  "sample_id"
+ ],
+ "missing_codes": [
+  "<LOD",
+  "NA",
+  "ND",
+  "n.d."
+ ],
+ "sources": [
+  "data_dictionary.json"
+ ],
+ "warnings": [],
+ "rules": {
+  "field_name": "canonical snake_case; header aliases from synonyms/aliases",
+  "type": "number|date|string|bool inferred from dictionary or sampled values",
+  "missing": "missing codes recorded per field and merged into rules"
+ }
+}
